@@ -1,0 +1,3312 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-03T22:12:05.856Z",
+  "counts": {
+    "raw": 271,
+    "deduped": 267,
+    "kept": 267
+  },
+  "sources": [
+    {
+      "key": "hackernews",
+      "ok": true,
+      "status": 200,
+      "count": 24,
+      "error": null,
+      "ms": 475
+    },
+    {
+      "key": "show_hn",
+      "ok": true,
+      "status": 200,
+      "count": 10,
+      "error": null,
+      "ms": 1263
+    },
+    {
+      "key": "lobsters",
+      "ok": true,
+      "status": 200,
+      "count": 25,
+      "error": null,
+      "ms": 1388
+    },
+    {
+      "key": "github_trending",
+      "ok": true,
+      "status": 200,
+      "count": 16,
+      "error": null,
+      "ms": 2642
+    },
+    {
+      "key": "simonwillison",
+      "ok": true,
+      "status": 200,
+      "count": 30,
+      "error": null,
+      "ms": 1129
+    },
+    {
+      "key": "google_news_ai",
+      "ok": true,
+      "status": 200,
+      "count": 15,
+      "error": null,
+      "ms": 1678
+    },
+    {
+      "key": "google_news_ai_zh",
+      "ok": true,
+      "status": 200,
+      "count": 10,
+      "error": null,
+      "ms": 1372
+    },
+    {
+      "key": "google_news_onhold",
+      "ok": true,
+      "status": 200,
+      "count": 5,
+      "error": null,
+      "ms": 1236
+    },
+    {
+      "key": "google_news_retraction",
+      "ok": true,
+      "status": 200,
+      "count": 3,
+      "error": null,
+      "ms": 1228
+    },
+    {
+      "key": "infodocket",
+      "ok": true,
+      "status": 200,
+      "count": 10,
+      "error": null,
+      "ms": 1488
+    },
+    {
+      "key": "scholarly_kitchen",
+      "ok": true,
+      "status": 200,
+      "count": 15,
+      "error": null,
+      "ms": 1229
+    },
+    {
+      "key": "retraction_watch",
+      "ok": true,
+      "status": 200,
+      "count": 10,
+      "error": null,
+      "ms": 1149
+    },
+    {
+      "key": "doaj_added",
+      "ok": true,
+      "status": 200,
+      "count": 68,
+      "error": null,
+      "ms": 1882
+    },
+    {
+      "key": "doaj_blog",
+      "ok": true,
+      "status": 200,
+      "count": 3,
+      "error": null,
+      "ms": 2039
+    },
+    {
+      "key": "stm_assoc",
+      "ok": true,
+      "status": 200,
+      "count": 2,
+      "error": null,
+      "ms": 1638
+    },
+    {
+      "key": "openai_news",
+      "ok": true,
+      "status": 200,
+      "count": 8,
+      "error": null,
+      "ms": 1144
+    },
+    {
+      "key": "deepmind_blog",
+      "ok": true,
+      "status": 200,
+      "count": 4,
+      "error": null,
+      "ms": 1201
+    },
+    {
+      "key": "hf_blog",
+      "ok": true,
+      "status": 200,
+      "count": 6,
+      "error": null,
+      "ms": 1175
+    },
+    {
+      "key": "deepseek_models",
+      "ok": true,
+      "status": 200,
+      "count": 0,
+      "error": null,
+      "ms": 1053
+    },
+    {
+      "key": "deepseek_status",
+      "ok": true,
+      "status": 200,
+      "count": 2,
+      "error": null,
+      "ms": 1984
+    },
+    {
+      "key": "github_changelog",
+      "ok": true,
+      "status": 200,
+      "count": 5,
+      "error": null,
+      "ms": 1256
+    }
+  ],
+  "items": [
+    {
+      "id": "3deb104ec62e03db",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "snippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "score": 8,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "9be28865355161ec",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "snippet": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "score": 8,
+      "tags": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "329cf3e5d618c485",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "snippet": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog .",
+      "score": 7,
+      "tags": [
+        "copilot"
+      ]
+    },
+    {
+      "id": "16fbff5f4704da8a",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "WebGPU - Futhark on your GPU in your browser",
+      "url": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
+      "publishedAt": "2026-12-03T17:57:20.000Z",
+      "snippet": "Comments",
+      "score": 7,
+      "tags": [
+        "browser"
+      ]
+    },
+    {
+      "id": "9686bec7572b5278",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "publishedAt": "2026-12-03T17:15:40.000Z",
+      "snippet": "ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompilation process that fully leverages the capabilities of our set-theoretic type system to output JS that is 15x faster to validate, 21x smaller and 63x quicker to start than Zod 4. in our internal tests, agents have generally been successful in one shotting a migration, so testing it out on a branch is cheap! would love to hear your thoughts and answer any questions.",
+      "score": 7,
+      "tags": [
+        "library",
+        "show hn"
+      ]
+    },
+    {
+      "id": "5f1e603bc76b8bc0",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Claude wrote 80 % of Anthropic code last year; AI-led training needs speed limit: APAC Policy Head",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUW9TTWpiYXdCVXNRd1duRnBzbHY1Wk4tUkk5QnVHNFV6enViSW15TnNDNk1LVjRTTHd0YUxnY3VtdnNTcUNvVUpRMF9RZGcyTzBMajM0YkFuNG51RzNzWUFBa3VuRlZ2ZU5LWkhvTWotbU5PVDd3Y1dLVldkaWtaeVdKcTBzV0lTNkE2eG93SlBTcjFTMmN4WXFlRkRtWHBYSnY0cTA1S2xuRnY1aHZ4QnJUOUZQVkp6LU5aR1RHendlVEpFbjhYRWZXLTJVSnFWY013R1lJcU9XTGFIMXhWU1dBZ1dJZGphLWlvS3NkWE5uemZuQ2pTcWQ3VmzSAYICQVVfeXFMTnZCTGhaaUFkS2x5YXlMN1NmX25CNTJPYVB4bFZwNWlTeHNLNmJoektJaEt3UzhtdVZ3T2JvbGc5cmdBa1lCdDNMV3hnWmZPeVJqRmhtRzA3WDN1MFROdzBmX1ZBQ0lkWG1XVHV0MmdZMzRLelJhX1NQNlJnTHZiNmgwdHpUUGNlenRPV3JUZjFtQ3ZaczNQNUg4YjJzM2NnS3lKZVRSQjRKQTl6VGJnMzVxZEFMM25DSW9MMlg0MWtlTFJvVkZkUU9neTZIcXhVTWtiNUpSVGZDZDFNcVh5dXhMT0RoU2E0clhyZkVzLUNJd2lSeU9SSVZWWEZMZFpqMGJ3?oc=5",
+      "publishedAt": "2026-12-03T15:46:46.000Z",
+      "snippet": "Claude wrote 80 % of Anthropic code last year; AI-led training needs speed limit: APAC Policy Head ET Enterprise AI",
+      "score": 7,
+      "tags": [
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "id": "d1168dae89a49811",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "港股大模型概念短线走高，MINIMAX涨逾15%，智谱涨逾5%",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91dkwxMHRIbU11cy0yeWttcDI2TURMdzdZVi1jeS1LTno2YWl6OC1aemNSSFR5N3J4ZUJ3Ul9HREdRbGhpcmlXdlk3eUJLeGxKZTdXNFBQNjlTb0FqWEVSNkZwbw?oc=5",
+      "publishedAt": "2026-12-03T14:36:31.000Z",
+      "snippet": "港股大模型概念短线走高，MINIMAX涨逾15%，智谱涨逾5% 东方财富",
+      "score": 7,
+      "tags": [
+        "智谱",
+        "大模型"
+      ]
+    },
+    {
+      "id": "368999dc3b99d6b5",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "url": "https://github.com/hyscaler/HyScribe",
+      "publishedAt": "2026-12-03T12:28:00.000Z",
+      "snippet": "",
+      "score": 7,
+      "tags": [
+        "rust",
+        "show hn"
+      ]
+    },
+    {
+      "id": "702f3f34385b3000",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "snippet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "score": 7,
+      "tags": []
+    },
+    {
+      "id": "1cae02a9142e2694",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "snippet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "score": 7,
+      "tags": []
+    },
+    {
+      "id": "374a62d121ebc5ea",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "url": "https://github.com/dellarb/registreasy",
+      "publishedAt": "2026-12-03T04:53:34.000Z",
+      "snippet": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup.",
+      "score": 7,
+      "tags": [
+        "cli",
+        "show hn"
+      ]
+    },
+    {
+      "id": "acf7f483d482a221",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "snippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "score": 7,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "5c8325f010a57f56",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "An author has published 137 letters this year. Now two journals are investigating",
+      "url": "https://retractionwatch.com/2026/12/02/journals-investigating-letters-to-editor-vijayasimha/",
+      "publishedAt": "2026-12-02T17:51:45.000Z",
+      "snippet": "Is publishing a letter to the editor every other day, on average, for the first nine months of 2026 a lot? One researcher thinks so. A professor at a university in India, who wishes to remain anonymous for fear of professional retaliation, contacted Retraction Watch about Mulavagili Vijayasimha and his frequent coauthor, Mulavagili Srikanth, after … Continue reading An author has published 137 letters this year. Now two journals are investigating",
+      "score": 7,
+      "tags": [
+        "retraction"
+      ]
+    },
+    {
+      "id": "8560e601a9a394c2",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "snippet": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "score": 7,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "d5a90074d23b15a8",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "snippet": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "score": 7,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "cc6a9f80d82692ba",
+      "domain": "ai",
+      "source": "deepseek_status",
+      "title": "DeepSeek 平台服务不可用 （DeepSeek Platform Service is not available）",
+      "url": "https://status.deepseek.com/incidents/7325565294107",
+      "publishedAt": "2026-12-01T07:16:07.000Z",
+      "snippet": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored.",
+      "score": 7,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "d4adb5a24faf01a2",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
+      "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
+      "publishedAt": "2026-12-03T20:56:06.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "27b03824e3d8f8a4",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "publishedAt": "2026-12-03T20:30:54.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "e6940a7470e91d3a",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "Focused issue timeline in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+      "publishedAt": "2026-12-03T20:26:56.000Z",
+      "snippet": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "5e7cd51e2ef59204",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon",
+      "url": "https://www.infodocket.com/2026/12/03/nih-directors-statement-on-nih-support-of-preprints-draft-policy-coming-soon/",
+      "publishedAt": "2026-12-03T19:52:47.000Z",
+      "snippet": "Here’s the Full Text of the Statement Released Today: Sharing research results throughout the research lifecycle is critical to advancing science and ensuring maximum transparency for the American public. Today, I am announcing that NIH will soon issue a draft policy proposing that all NIH-supported researchers share research results through eligible preprint servers to promote […] The post NIH Director’s Statement on NIH Support of Preprints; Draft Policy Coming Soon appeared first on Library Journal infoDOCKET .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "92d07e49b43dbbef",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp/",
+      "publishedAt": "2026-12-03T19:04:00.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "c6d92503786f3629",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report)",
+      "url": "https://www.infodocket.com/2026/12/03/what-are-people-asking-chatgpt-researchers-examine-millions-of-conversations-state-of-prompt-report/",
+      "publishedAt": "2026-12-03T18:57:24.000Z",
+      "snippet": "From Rutgers University: More than 1 in 5 ChatGPT conversations analyzed by Rutgers researchers touched on health-related topics, including emotional support. The researchers, who examined how people use artificial intelligence (AI) in their daily lives, also found people rarely challenge the generative AI chatbot’s answers to questions involving politics, government and law. In an analysis […] The post What Are People Asking ChatGPT? Researchers Examine Millions of Conversations (State of Prompt Report) appeared first on Library Journal infoDOCKET .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "8942f1de8e001e2e",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+      "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
+      "publishedAt": "2026-12-03T18:47:42.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "6922056e4aca24d6",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "publishedAt": "2026-12-03T18:37:43.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "7fb9de086e11b26d",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "MiniMax M4 vs Claude Opus 5.5: Price and Benchmarks",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aTjhyaDNOMEplNmlrTlJyc2ZmZHdiRGE5WDlLVnFHZER3UlJKSFo1azlzMXRnVjlLTnlOaEswZXZERVk2SFAwWEtnUWlkV1JMQzZBNE40Y0pKOXN3TWFjU3pmY1N5UngxV2diNg?oc=5",
+      "publishedAt": "2026-12-03T17:57:27.000Z",
+      "snippet": "MiniMax M4 vs Claude Opus 5.5: Price and Benchmarks OrcaRouter",
+      "score": 6,
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "id": "248509d7bcad9de8",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "A Correctness Approach for Modern Systems Software",
+      "url": "https://brooker.co.za/blog/2026/11/30/correctness",
+      "publishedAt": "2026-12-03T17:31:16.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "a0d6628e53911ffb",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "2027 Gem Fellowship: Applications are Open",
+      "url": "https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/",
+      "publishedAt": "2026-12-03T17:22:52.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "2192c3332bcac6c9",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Why x86 is unfathomably bloated",
+      "url": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
+      "publishedAt": "2026-12-03T17:15:25.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "6d2f1d10273edf62",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "SHA-256 Git repositories are now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+      "publishedAt": "2026-12-03T17:11:20.000Z",
+      "snippet": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "79c8475ea49ce998",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Mistral is unveiling a physics AI model that simulates car crashes in seconds",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzWk9lQ3Q5ZnE0T0ZrUmF5TmVnTXpPNWFDQVZpWFJHNFlnTElUc2RfaGNNZ0pjeDlDTWVSTEZiUzd1WTYwRzh3SzRzTGlHb0NEMjItM1BHZUlPTVYtMzVlWmV5QTZjVldpSDAxbGlDdndqM3I0YTR0RWpmOA?oc=5",
+      "publishedAt": "2026-12-03T16:59:10.000Z",
+      "snippet": "Mistral is unveiling a physics AI model that simulates car crashes in seconds Quartz",
+      "score": 6,
+      "tags": [
+        "mistral"
+      ]
+    },
+    {
+      "id": "dcf2ff6e4a9be9d1",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "Hugo, Camus… GTA? French National Library (BnF) Expands Collection",
+      "url": "https://www.infodocket.com/2026/12/03/hugo-camus-gta-french-national-library-bnf-expands-collection/",
+      "publishedAt": "2026-12-03T16:14:52.000Z",
+      "snippet": "From Agence France Presse (AFP): Sketches and other documents used during the creation of global video game phenomenon “GTA VI” are set to join original manuscripts from France’s best-known authors and other literary treasures in the French National Library, the institution announced Thursday. The developer of Grand Theft Auto VI, Rockstar Games, has agreed to […] The post Hugo, Camus… GTA? French National Library (BnF) Expands Collection appeared first on Library Journal infoDOCKET .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "f4924cdb01cbb85c",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Behind the tools that made Thief and System Shock",
+      "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
+      "publishedAt": "2026-12-03T16:12:53.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "bc1ee5a595ea4d0b",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "publishedAt": "2026-12-03T16:04:45.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "336fdff6cd8c2ad9",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "1a44571c5d0288c6",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "The Demise of Deno",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "publishedAt": "2026-12-03T15:23:49.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "5e48ea25209b14ef",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Mistral unveils new AI model for car crash simulation",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
+      "publishedAt": "2026-12-03T14:50:23.000Z",
+      "snippet": "Mistral unveils new AI model for car crash simulation Reuters",
+      "score": 6,
+      "tags": [
+        "mistral"
+      ]
+    },
+    {
+      "id": "5ce3f9c7e4701189",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "An email, calendar, and contacts all-in-one engine is exciting, actually",
+      "url": "https://ergaster.org/thoughts/pimalaya-first-stable-release/",
+      "publishedAt": "2026-12-03T14:40:39.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "501d9f5bdfed0140",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkVpYWdiZmhXX2kzZDIxdkFpRkg1eVowLUVlam9PUnRmZjFWYms1dWNpLXkyRC14Z1hOTExJUnBDb09NX25UMkt6clF6QzdPSGZQVTh0Ri04WnUyeTMtR3YtMTZZcmhHSkk5NEI2dVE5NFlDRVRNZHZ3V2tIWUdETHZ5VloxbUltRkpCWW90QjVZMDdlMTBUamgwTFpDMzBGeDJwbnlSTHE?oc=5",
+      "publishedAt": "2026-12-03T14:27:00.000Z",
+      "snippet": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model WSJ",
+      "score": 6,
+      "tags": [
+        "mistral"
+      ]
+    },
+    {
+      "id": "5010623a77c86f0a",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "publishedAt": "2026-12-03T14:15:12.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "show hn"
+      ]
+    },
+    {
+      "id": "4f6d0cd816df9492",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "publishedAt": "2026-12-03T14:02:25.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "mistral"
+      ]
+    },
+    {
+      "id": "8eedfe63c70df23f",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Art-e (1308-2698)",
+      "url": "https://doaj.org/toc/1308-2698?rss=",
+      "publishedAt": "2026-12-03T14:00:51.000Z",
+      "snippet": "Published by Süleyman Demirel University Added to DOAJ on 3 Dec 2026 LCC Subject Category: Fine Arts",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "d34dfd5e2595c484",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "1.1.1.1 is a palindrome",
+      "url": "https://cachebag.sh/journal/palindrome/",
+      "publishedAt": "2026-12-03T13:56:27.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "67bd57eb841b172c",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "publishedAt": "2026-12-03T13:20:42.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "749ebebda3f9ea55",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "I realized that Mitos looks like an appealing successor to Helix",
+      "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
+      "publishedAt": "2026-12-03T13:05:37.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "505d65562dd29f5f",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "Markers of Trust and Authority in Online Academic Sources (New Report From STM)",
+      "url": "https://www.infodocket.com/2026/12/03/markers-of-trust-and-authority-in-online-academic-sources-new-report-from-stm/",
+      "publishedAt": "2026-12-03T12:44:59.000Z",
+      "snippet": "From STM: New research commissioned by STM explores how researchers assess trust and authority as they discover and interact with research content online. Fifteen in-depth researcher interviews were conducted by Keen Design, an independent UX Design agency, between February and April 2026. The study finds that researchers navigate scholarly information through a combination of rapid […] The post Markers of Trust and Authority in Online Academic Sources (New Report From STM) appeared first on Library Journal infoDOCKET .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "b196dda3a37c53fe",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "tabnet: an intranet you join by opening a tab",
+      "url": "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
+      "publishedAt": "2026-12-03T11:25:04.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "6eca9688ab83579a",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "NixOS 26.11 released",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "publishedAt": "2026-12-03T10:40:52.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "2f3858c9da316745",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "İZÜ Eğitim Dergisi (2667-7938)",
+      "url": "https://doaj.org/toc/2667-7938?rss=",
+      "publishedAt": "2026-12-03T10:37:52.000Z",
+      "snippet": "Published by İstanbul Sabahattin Zaim Üniversitesi Added to DOAJ on 3 Dec 2026 LCC Subject Category: Education: Education (General)",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "f78e3613ee8e5846",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/03/the-questions-that-defined-scholarly-communication-in-2026-and-the-ones-we-carry-into-2027/",
+      "publishedAt": "2026-12-03T10:30:12.000Z",
+      "snippet": "Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected. The post The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027 appeared first on The Scholarly Kitchen .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "97ce69a2ef3fe602",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "千问办公登顶，办公Agent跑出“第二主战场”",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkeW84QmlLQjFPa2ZrdmJmaHhwSUx3TGtueV9ldVNqYW1vSFA4cDJYTDdrUzl3d1JmVklzbWgxWFlULXVtVk1RenVTNGk?oc=5",
+      "publishedAt": "2026-12-03T09:41:49.000Z",
+      "snippet": "千问办公登顶，办公Agent跑出“第二主战场” 凤凰网科技",
+      "score": 6,
+      "tags": [
+        "千问"
+      ]
+    },
+    {
+      "id": "bf9eab63284e1f79",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "SlowMist Finds Fake Qwen Model on Ollama Concealing Malware",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmZnVHc5SXBXS21kbUhxR3NJYnJOamVZMjlvRXZ3SXdYd25Ua1AtenpzMWtSX3Y4YjJRR29KdTd5SW5qSW9tRjNMZEZtU1RBajFSNXN0VjIzSTBLRk55R0pkejVVSkk3c1hUa002ZUJqdklhWWtPTnBZM0QwbjdybmhaLUcwR0x5dnprT0JvNm91VmxldmFpNzFDMGxjTm5TWnR3ZzRlelkzRU5JN2ZULXVkOUJ4aE80MDl3WEJkaw?oc=5",
+      "publishedAt": "2026-12-03T08:35:49.000Z",
+      "snippet": "SlowMist Finds Fake Qwen Model on Ollama Concealing Malware TradingView",
+      "score": 6,
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "235b5a045f28a547",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Saga (2985-8933)",
+      "url": "https://doaj.org/toc/2985-8933?rss=",
+      "publishedAt": "2026-12-03T08:31:08.000Z",
+      "snippet": "Published by Media Digital Publikasi Indonesia Added to DOAJ on 3 Dec 2026 LCC Subject Category: Science: Mathematics: Instruments and machines: Electronic computers. Computer science",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "c355f683cb7e068c",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Frontiers of Multidisciplinary Research (3139-6844)",
+      "url": "https://doaj.org/toc/3139-6844?rss=",
+      "publishedAt": "2026-12-03T08:11:15.000Z",
+      "snippet": "Published by Directorate of Research, SRM Institute of Science and Technology Added to DOAJ on 3 Dec 2026 LCC Subject Category: Technology: Engineering (General). Civil engineering (General) | Medicine",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "629ff86d5cafd40d",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "publishedAt": "2026-12-03T08:07:51.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "show hn"
+      ]
+    },
+    {
+      "id": "7da8bc8d6fd11a6d",
+      "domain": "publishing",
+      "source": "stm_assoc",
+      "title": "New STM research highlights how researchers assess trust and authority online",
+      "url": "https://stm-assoc.org/new-stm-research-highlights-how-researchers-assess-trust-and-authority-online/",
+      "publishedAt": "2026-12-03T08:00:32.000Z",
+      "snippet": "New research commissioned by STM explores how researchers assess trust and authority as they discover and interact with research content online. Fifteen in-depth researcher interviews were conducted by Keen Design, an independent UX Design agency, between February and April 2026. The study finds that researchers navigate scholarly information through a combination of rapid authority recognition... The post New STM research highlights how researchers assess trust and authority online appeared first on STM Association .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "b1fb73919575aea9",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "腾讯加码力推混元HY4：外部模型额度压至10%，2027全员默认混元",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RNVBpcTBmR2p3N3R0MzZ1eFVSeDNhc0toYmNmSU5najFja3NKQ200R2pjbzhZVW5JNmFFV0FUdGQ1OE9UMjhiWg?oc=5",
+      "publishedAt": "2026-12-03T07:48:16.000Z",
+      "snippet": "腾讯加码力推混元HY4：外部模型额度压至10%，2027全员默认混元 财联社",
+      "score": 6,
+      "tags": [
+        "混元"
+      ]
+    },
+    {
+      "id": "c8adea526030c8ce",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Elaris Computing Nexus (3105-9082)",
+      "url": "https://doaj.org/toc/3105-9082?rss=",
+      "publishedAt": "2026-12-03T07:14:08.000Z",
+      "snippet": "Published by Elaris Publications Limited Added to DOAJ on 3 Dec 2026 LCC Subject Category: Science: Mathematics: Instruments and machines: Electronic computers. Computer science | Technology: Electrical engineering. Electronics. Nuclear engineering: Electronics: Computer engineering. Computer hardware",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "9de17495d12a47ae",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Proof-Oriented Programming in Verus vs. Lean",
+      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "publishedAt": "2026-12-03T05:08:23.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "d6e3af2188d0664b",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "publishedAt": "2026-12-03T05:06:41.000Z",
+      "snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "6133c0663f33c663",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "publishedAt": "2026-12-03T05:01:31.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "00126c2abc88955b",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027",
+      "url": "https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/",
+      "publishedAt": "2026-12-03T04:20:00.000Z",
+      "snippet": "From the Ingram Content Group Release: Ingram Industries today confirmed that it is exploring the sale of Ingram Content Group (“Ingram”), a global leader in book wholesaling, print-on-demand, distribution, and digital services for the publishing industry. The process is targeted to be completed in the second half of 2027. Ingram Content Group is on solid […] The post Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027 appeared first on Library Journal infoDOCKET .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "a641443d01e6772b",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "publishedAt": "2026-12-03T03:49:09.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "5789905690a287e4",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "HTML esoterica - en-GB vs en_GB",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "publishedAt": "2026-12-03T02:49:30.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "4d40d64fc742df64",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "A Collision for 38-Step SHA-256",
+      "url": "https://eprint.iacr.org/2026/2913",
+      "publishedAt": "2026-12-03T01:33:01.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "280b51e2599d1417",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "publishedAt": "2026-12-02T23:59:03.000Z",
+      "snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "2c3d52d137e8592c",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "NixOS specialisations",
+      "url": "https://nobe4.fr/posts/nixos-specialisations/",
+      "publishedAt": "2026-12-02T22:38:34.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "35a4a0c48f0b5ca8",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "publishedAt": "2026-12-02T22:25:01.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "57fe2960deb87ff3",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "publishedAt": "2026-12-02T20:28:54.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "openai",
+        "anthropic",
+        "release"
+      ]
+    },
+    {
+      "id": "8e188fa8690f7f8a",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "publishedAt": "2026-12-02T20:09:05.000Z",
+      "snippet": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal. This new column ordering is reflected in the URL, but is also be saved to localStorage so that when you return to a table it remembers your preferences. Related rows are displayed using a label. Datasette defaults to using a name or column table, but this release introduces the ability to configure a template like {first_name} {last_name} which brings in label data from more than one column. The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows. Here's a short video showing how the new column sorting interface works: Tags: datasette",
+      "score": 6,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "fe0fe63b5bbb8381",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "snippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "6383ca6eab666f50",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "publishedAt": "2026-12-01T23:08:10.000Z",
+      "snippet": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+      "score": 6,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "b2597c37368d6111",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "publishedAt": "2026-12-01T21:53:09.000Z",
+      "snippet": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty",
+      "score": 6,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "854f585f23d9655d",
+      "domain": "ai",
+      "source": "deepmind_blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "publishedAt": "2026-12-01T17:01:46.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "4df5dccad74009e3",
+      "domain": "ai",
+      "source": "deepmind_blog",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "snippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "e242aee21f4578e0",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin",
+      "url": "https://retractionwatch.com/2026/12/01/in-referees-we-trust-history-peer-review-baldwin/",
+      "publishedAt": "2026-12-01T15:24:29.000Z",
+      "snippet": "For many researchers submitting their work to journals in 2026, peer review as we know it seems as old as science itself. But the truth, as is often the case, is much more complicated, as historian Melinda Baldwin recounts in In Referees We Trust?, published earlier this fall by MIT Press. And the reasons why … Continue reading The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "53136d89ef4107cf",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "publishedAt": "2026-12-01T00:04:32.000Z",
+      "snippet": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "score": 6,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "ddeb044c2ceed521",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "hugging face"
+      ]
+    },
+    {
+      "id": "e079f3a28e0e1d93",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "publishedAt": "2026-11-30T19:57:27.000Z",
+      "snippet": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "score": 6,
+      "tags": [
+        "anthropic",
+        "claude"
+      ]
+    },
+    {
+      "id": "e8758a548e5ff54e",
+      "domain": "publishing",
+      "source": "google_news_onhold",
+      "title": "Clarivate Puts Surgery Journal Group on Hold",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0aUV4RWxNc2M5Mm9wZFJNQ2NkcHdvZUI5X005ZGp6VmdJbHpBN09XNlVKcl9lNGQ3b1ppM3VBM3RTOUJKb0VZeFZOclVKcE1RN2dNM094TDNfNnozVXdNLVBKNEdkZUxlTWlVREt2WXhnS3NqSmNldGFuZw?oc=5",
+      "publishedAt": "2026-11-29T20:02:35.000Z",
+      "snippet": "Clarivate Puts Surgery Journal Group on Hold CASRAI",
+      "score": 6,
+      "tags": [
+        "on hold",
+        "clarivate"
+      ]
+    },
+    {
+      "id": "ec01e7924fbcb735",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "Weekend reads: Hallucinated references may be a thing of the past; ADA opens EIC applications after boycott; Report on retractions re-released after corrections",
+      "url": "https://retractionwatch.com/2026/11/28/weekend-reads-hallucinated-references-may-be-a-thing-of-the-past-ada-opens-eic-applications-after-boycott-report-on-retractions-re-released-after-corrections/",
+      "publishedAt": "2026-11-28T11:00:00.000Z",
+      "snippet": "If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: In case you missed the news, the Hijacked Journal Checker now has more than 450 entries. The Retraction Watch Database has over 68,000 retractions. Our list of COVID-19 retractions … Continue reading Weekend reads: Hallucinated references may be a thing of the past; ADA opens EIC applications after boycott; Report on retractions re-released after corrections",
+      "score": 6,
+      "tags": [
+        "retraction"
+      ]
+    },
+    {
+      "id": "43d450479133370f",
+      "domain": "publishing",
+      "source": "google_news_onhold",
+      "title": "Cureus Delisted From Web of Science: What Changed",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nOEhhV0VsS3daek1aallzdkxtNHVpM2plaHpxZ2xsQkFEVHA1YkN0OVpYZTR2LTdwbVc2aHNyWHFnbEluV2txNlNiQU1TSTJ1a0hsaTRoYUhYVG5YcE5FaDI3a3gyZWZtR0laRw?oc=5",
+      "publishedAt": "2026-11-28T02:11:04.000Z",
+      "snippet": "Cureus Delisted From Web of Science: What Changed CASRAI",
+      "score": 6,
+      "tags": [
+        "delisted",
+        "web of science"
+      ]
+    },
+    {
+      "id": "73359b8ba723faa5",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "publishedAt": "2026-11-27T23:57:17.000Z",
+      "snippet": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . Tags: datasette-charts , datasette , visualization , datasette-lite",
+      "score": 6,
+      "tags": [
+        "claude",
+        "release"
+      ]
+    },
+    {
+      "id": "77ca513483da1e69",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "Third retraction for former marine ecologist could ‘reopen wounds’ in decade-long scientific dispute",
+      "url": "https://retractionwatch.com/2026/11/25/third-retraction-former-marine-ecologist-ocean-acidification-fish-behavior/",
+      "publishedAt": "2026-11-25T17:14:45.000Z",
+      "snippet": "Sandra Binning feels like she’s “being dragged back 10 years to a time in our careers that was honestly very, very difficult.” A fish ecologist at the University of Montreal, Binning was part of a group of scientists who attempted to replicate findings that flipped the field of marine behavior on its axis: Increased carbon … Continue reading Third retraction for former marine ecologist could ‘reopen wounds’ in decade-long scientific dispute",
+      "score": 6,
+      "tags": [
+        "retraction"
+      ]
+    },
+    {
+      "id": "9a0e69c38e5bfa40",
+      "domain": "ai",
+      "source": "deepseek_status",
+      "title": "DeepSeek API 性能下降（DeepSeek API Degraded Performance）",
+      "url": "https://status.deepseek.com/incidents/7297926596703",
+      "publishedAt": "2026-11-25T01:10:00.000Z",
+      "snippet": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: DeepSeek V4 Pro API服务(API Service)",
+      "score": 6,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "5da9f0667cdf81ce",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "Weekend reads: Academy urges faster retractions; Spain’s ‘number 1’ emerging scientist loses papers; NIH asks if Fauci secretly wrote COVID paper",
+      "url": "https://retractionwatch.com/2026/11/21/weekend-reads-academy-urges-faster-retractions-spains-number-1-emerging-scientist-loses-papers-nih-asks-if-fauci-secretly-wrote-covid-paper/",
+      "publishedAt": "2026-11-21T11:00:00.000Z",
+      "snippet": "If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: In case you missed the news, the Hijacked Journal Checker now has more than 450 entries. The Retraction Watch Database has over 68,000 retractions. Our list of COVID-19 retractions … Continue reading Weekend reads: Academy urges faster retractions; Spain’s ‘number 1’ emerging scientist loses papers; NIH asks if Fauci secretly wrote COVID paper",
+      "score": 6,
+      "tags": [
+        "retraction"
+      ]
+    },
+    {
+      "id": "3180a066bc8d1069",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "publishedAt": null,
+      "snippet": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [Python] 1418 stars today",
+      "score": 6,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "a85ad9dc3cf901dd",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "publishedAt": null,
+      "snippet": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [HTML] 761 stars today",
+      "score": 6,
+      "tags": [
+        "copilot",
+        "stars"
+      ]
+    },
+    {
+      "id": "b53474953b86ff01",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "publishedAt": "2026-12-03T20:58:47.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "71282fc2c5e56486",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONFo0aHJSQzhOOVlPdHgtaDVoZjVsQkhCVi1PWlpKbkwybGtubnRMQUZRTnczR29FUmRLM2JEOFRQWHcwSi1obXdDN2F5MkxTQ25BVFdKTTVrM2ctdmJmWVJqTXdSS3FkRDJ5T09IRUdSNXdNVFFqTm5pMHRja19KYWstM0w3U2RBVGdfU01nRmNYS1kwX3hwT0h0RWxPMy1TbEZCVnhReEVqYlV6eWF2WTlNYnpKMHBIZVFDaFdyVFJmbHJrN3l5MkFXRQ?oc=5",
+      "publishedAt": "2026-12-03T20:39:22.000Z",
+      "snippet": "DeepSeek May Halt Open-Weight Release of Frontier Models Over Cyber Risks PYMNTS.com",
+      "score": 5,
+      "tags": [
+        "deepseek",
+        "release"
+      ]
+    },
+    {
+      "id": "2a885e337bdf8fa8",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+      "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+      "publishedAt": "2026-12-03T18:54:06.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "562269b01d0127c0",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "DeepSeek may withhold some AI models from open-source release",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SdGNZcmNjYnlEUHF4cFk1X3hlZFdtYUFobVhEM1UxdUt3UEJuVVZVb245MThnNkRXRVVLVEdCZHhsZTZiVG5zVlZYRWZVOVFGWEJUaTBRVG03RlN5cGZ1MEJZeHE0MW5JYU5ZT2l1WlA?oc=5",
+      "publishedAt": "2026-12-03T18:42:06.000Z",
+      "snippet": "DeepSeek may withhold some AI models from open-source release Quartz",
+      "score": 5,
+      "tags": [
+        "deepseek",
+        "release"
+      ]
+    },
+    {
+      "id": "5f0c7290203cea6a",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax M4：2.74T 参数，每百万 token 仅需 0.80 美元",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0za0ttVGJTV3dZQjl0RHRWUm9IQ3FFVHhvdjZNY1dNQkwwdHhNZS1MaFNkSXhaQ3ZrZk1FeHdNb2t5by1tWVA1M0Vjb20zVzVIQ2o1YmxmTEhGRm82R05xaXZpYW9Udw?oc=5",
+      "publishedAt": "2026-12-03T18:22:40.000Z",
+      "snippet": "MiniMax M4：2.74T 参数，每百万 token 仅需 0.80 美元 OrcaRouter",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "c82729e9e5e156ef",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "publishedAt": "2026-12-03T17:59:50.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "dabdd3395befc3fc",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "DeepSeek model release safety policy explained",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDQweU5oczZPSGJmWGMyajIxeDB3SEZVVG9jb3FwWDVBalFGZ1UtbFhXcExiMElzMUFnOFY1UTY1Sk9xUUlZdVFndjFMYnZoVC1MZHd4RDFGOU1YTUhuenRJU1hOV1VHMUFwNlczYmV3aVZXUml4RXdUczk5bEFyUWJiTnpkZXFLREhLV3hBb3VLZkpLVGhB?oc=5",
+      "publishedAt": "2026-12-03T17:53:14.000Z",
+      "snippet": "DeepSeek model release safety policy explained NeoTeo",
+      "score": 5,
+      "tags": [
+        "deepseek",
+        "release"
+      ]
+    },
+    {
+      "id": "253a9d089b98d40f",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax发布M4 API，输入每百万token仅0.80美元，权重尚未放出",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGdPSjJmamw5UUh1eU9pWGtwQk9oS1FWYVBPUl9iZE1FMjNqT1lqbFFtc1BFMURJeWlEUTNBR2N2OXU2MWRhNEktMFdzdzdLNzl3V0JBZ1QwT2phSnVwOXNYRi16bHBQZFplSU5rbEJOdklXWFZHcThKbXVPbE1oX2dYRjRZek56VHhPVnpR?oc=5",
+      "publishedAt": "2026-12-03T17:50:19.000Z",
+      "snippet": "MiniMax发布M4 API，输入每百万token仅0.80美元，权重尚未放出 Pasquale Pillitteri",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "4f80497b028f0dff",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax M4 对比 GLM-5.5：只有一个模型有价目表",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NU041cEgtM3NobVJNZ19WUHJpN2ZFNkROSFpELTh5MUJVSWY5VTQ4VVFkYy0tS2Y3RkF5b1h4dm1BTXdieGYtdWJfYjRjaTg3NzRERzlLbUJPYkR6eTFvTWZEcFBCc2FWcnc?oc=5",
+      "publishedAt": "2026-12-03T16:51:02.000Z",
+      "snippet": "MiniMax M4 对比 GLM-5.5：只有一个模型有价目表 OrcaRouter",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "ea2e199437d0861c",
+      "domain": "github",
+      "source": "hackernews",
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "publishedAt": "2026-12-03T16:37:44.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "fa860da4b2d490fc",
+      "domain": "github",
+      "source": "hackernews",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "publishedAt": "2026-12-03T15:52:34.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "6e2b021967de41f0",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "All software sucks (2007)",
+      "url": "https://harmful.cat-v.org/software/",
+      "publishedAt": "2026-12-03T13:16:56.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "e35e80f6173db175",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "publishedAt": "2026-12-03T12:26:38.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "a199eb44cf23b6db",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax、月之暗面开始招聘具身智能人才",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2U3cVpkTzV0dS1QbDV1blh5eGloNUs2Yl9lYV9PVVo5LTBtczFUQTdnYjBsXzlLX2tXejNLazN3dnJUZUdBUTk4NUFSSHVIa3ZkcE85aHh4Q1h4Y25GSjh5LUlFNmpCdXZaSGp1dVpsQ2psd1FwbFBqelBSMk1aZjBQZGttU292TWljdQ?oc=5",
+      "publishedAt": "2026-12-03T09:03:00.000Z",
+      "snippet": "MiniMax、月之暗面开始招聘具身智能人才 Sohu",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "e2dcf235c2c2be5b",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org/",
+      "publishedAt": "2026-12-03T08:18:38.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "32a664d98254f441",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "消息称MiniMax、月之暗面开始招聘具身智能人才",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xWTE1THcxLUwyd292Wm9VVENadlBndFhxTUY2ai1VX0dQbWhWUjkyUHlCSFd4Z3BQRzVZRVdxYXNtSVk5R2R2RjAwRlU?oc=5",
+      "publishedAt": "2026-12-03T07:35:11.000Z",
+      "snippet": "消息称MiniMax、月之暗面开始招聘具身智能人才 凤凰网科技",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "08f2ab467783d3d6",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "Jeff Dean's startup raises $1.2B",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "publishedAt": "2026-12-03T04:29:02.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "5a7f5b49bf7679eb",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Sanders Declares a National Emergency on AI",
+      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+      "publishedAt": "2026-12-03T01:34:12.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "a35a5f01beb8bcc5",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "publishedAt": "2026-12-03T00:23:12.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "42f91a1dcff7809e",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Neomedieval (3020-6146)",
+      "url": "https://doaj.org/toc/3020-6146?rss=",
+      "publishedAt": "2026-12-02T21:39:27.000Z",
+      "snippet": "Published by Servicio de publicaciones. Universidad Rey Juan Carlos Added to DOAJ on 2 Dec 2026 LCC Subject Category: History (General) and history of Europe: History (General): Medieval history | Language and Literature",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "284177c0015e0342",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "The New York Times is shutting down their API",
+      "url": "https://news.ycombinator.com/item?id=50736332",
+      "publishedAt": "2026-12-02T21:16:21.000Z",
+      "snippet": "From an email sent to developers: Hello, We appreciate your interest in our independent journalism. Unfortunately, we have decided to sunset our APIs as part of our commitment to protecting our intellectual property from unauthorized and unlicensed use. What this means for developers: • Effective today, we are no longer accepting new registrations through our Developer Portal. • Those with existing keys, including you if you are receiving this message, will have their accounts deleted starting on January 4, 2027. • Once your account is deleted, your API key will no longer function, impacting any project that utilizes the API key. If you are interested in seeking permission to use our journalism for commercial purposes, you can contact us here. We invite you to continue engaging with journalism from The New York Times through our official web address: nytimes.com. Best, The New York Times",
+      "score": 5,
+      "tags": [
+        "api"
+      ]
+    },
+    {
+      "id": "4118e0dcc8ecb434",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools/",
+      "publishedAt": "2026-12-02T20:40:38.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": [
+        "show hn"
+      ]
+    },
+    {
+      "id": "ee7f119b8ca9db47",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "Urban Libraries Council (ULC) Releases 2026 Library Insights Report",
+      "url": "https://www.infodocket.com/2026/12/02/urban-libraries-council-ulc-releases-2026-library-insights-report/",
+      "publishedAt": "2026-12-02T20:32:32.000Z",
+      "snippet": "From ULC: The Urban Libraries Council’s 2026 Library Insights Report draws on 2025 data from a record 126 member libraries, which together logged nearly 248 million visits, 388 million physical checkouts, and 415 million e-resources accessed. It analyzes data on budgets, staffing, operations, visitors, and programs, with snapshots on Al, summer reading, and library space […] The post Urban Libraries Council (ULC) Releases 2026 Library Insights Report appeared first on Library Journal infoDOCKET .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "c452233dabf91a64",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "url": "https://scene.p10node.org/en",
+      "publishedAt": "2026-12-02T19:43:26.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": [
+        "show hn"
+      ]
+    },
+    {
+      "id": "c24ef5b326bab3eb",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Studia z Historii Społeczno-Gospodarczej XIX i XX Wieku (2080-8313, 2450-6796)",
+      "url": "https://doaj.org/toc/2450-6796?rss=",
+      "publishedAt": "2026-12-02T18:39:56.000Z",
+      "snippet": "Published by Lodz University Press Added to DOAJ on 2 Dec 2026 LCC Subject Category: History (General) and history of Europe | Social Sciences",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "af4fe9977064ef92",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Rocznik Naukowy Kujawsko-Pomorskiej Szkoły Wyższej w Bydgoszczy (1896-5903, 2450-3274)",
+      "url": "https://doaj.org/toc/2450-3274?rss=",
+      "publishedAt": "2026-12-02T18:35:45.000Z",
+      "snippet": "Published by Kujawy and Pomorze University in Bydgoszcz Added to DOAJ on 2 Dec 2026 LCC Subject Category: Education: Education (General) | Social Sciences: Sociology (General)",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "3da6ed8ff9d18f12",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Przegląd Archiwalno-Historyczny (2391-890X, 2720-4774)",
+      "url": "https://doaj.org/toc/2720-4774?rss=",
+      "publishedAt": "2026-12-02T18:34:18.000Z",
+      "snippet": "Published by State Archive in Poznań in Adam Mickiewicz University in Poznań Added to DOAJ on 2 Dec 2026 LCC Subject Category: Auxiliary sciences of history | History (General) and history of Europe | Bibliography. Library science. Information resources",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "44d4cd5c113d5947",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Organon (0078-6500, 2657-5337)",
+      "url": "https://doaj.org/toc/2657-5337?rss=",
+      "publishedAt": "2026-12-02T18:33:16.000Z",
+      "snippet": "Published by L. & A. Birkenmajer Institute for the History of Science, Polish Academy of Sciences Added to DOAJ on 2 Dec 2026 LCC Subject Category: Philosophy. Psychology. Religion: Philosophy (General) | Social Sciences",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "ba1c8b6f7f40eca5",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "snippet": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "93f375eab10a70d4",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Российский журнал информационных технологий в спорте (2949-6349)",
+      "url": "https://doaj.org/toc/2949-6349?rss=",
+      "publishedAt": "2026-12-02T18:10:22.000Z",
+      "snippet": "Published by Russian Association of Computer Sciences in Sport Added to DOAJ on 2 Dec 2026 LCC Subject Category: Medicine: Internal medicine: Special situations and conditions: Sports medicine | Technology: Technology (General): Industrial engineering. Management engineering: Information technology",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "040f5b0facdc3a2b",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "publishedAt": "2026-12-02T16:31:54.000Z",
+      "snippet": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "f248a652eb6df127",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "publishedAt": "2026-12-02T16:29:47.000Z",
+      "snippet": "Comments",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "cdaaec070894c20f",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "BMJ Connections Mental Health (2977-7798)",
+      "url": "https://doaj.org/toc/2977-7798?rss=",
+      "publishedAt": "2026-12-02T16:04:49.000Z",
+      "snippet": "Published by BMJ Publishing Group Added to DOAJ on 27 Nov 2026 LCC Subject Category: Medicine: Internal medicine: Neurosciences. Biological psychiatry. Neuropsychiatry: Neurology. Diseases of the nervous system: Psychiatry | Philosophy. Psychology. Religion: Psychology",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "84810e192777b49c",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "publishedAt": "2026-12-02T15:51:19.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": [
+        "show hn"
+      ]
+    },
+    {
+      "id": "558daadb2aee16f3",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+      "url": "https://pryzmera.com/",
+      "publishedAt": "2026-12-02T15:27:15.000Z",
+      "snippet": "In September of 2021, my father told me he was struggling to open PDFs. As part of his job, he had to view many PDFs with millions of vector paths that were generated by CAD software, and we could not find any PDF viewer that would render them at more than a few frames per second. I thought that if we simply converted those paths into triangles the GPU could just blast through them. Today, after more than 5 years and 3 iterations in 3 different languages, I would like to share with you the 3rd iteration of my PDF viewer: Named \"Pryzmera\", I wrote it by hand with the goal to render those CAD PDFs at interactive frame rates, and with the intention to make every feature as fast as I could possibly imagine it to be. When Pryzmera opens a document, it first starts by interpreting each page. As a page is interpreted, it generates small clipping & tessellation jobs that run in parallel. Clipping & tessellation is performed by Pryzmera's own tessellator and produces the initial geometry for the page. This geometry is then collected and jointly optimized to produce a final GPU representation that mostly consists of colored/textured triangles. The representation is completely static, which in turn makes rendering performance (FPS) almost static, even when the view changes (e.g. panning/zooming/rotating). Once the representation is uploaded to the GPU, rendering a page typically requires only 3-4 draw calls. On my machine (GTX1080/i7-5820k), Pryzmera can render my father's CAD PDFs at hundreds (and sometimes thousands) of frames per second. Compared to Adobe Acrobat: - Loading is about 2-10x faster (depending on how Acrobat is feeling on the day) - Rendering is about 1200-5700x faster (depending on Pryzmera's graphics settings) - Text search is about 100x faster (although it's hard to measure Acrobat's performance here) - And this trend continues...…",
+      "score": 5,
+      "tags": [
+        "show hn"
+      ]
+    },
+    {
+      "id": "d37ae7d732121144",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "publishedAt": "2026-12-02T15:06:47.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "37c1147f43fcb821",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
+      "publishedAt": "2026-12-02T13:42:13.000Z",
+      "snippet": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
+      "score": 5,
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "c4d4c4817d1f7222",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Continuwuity v26.11.0",
+      "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+      "publishedAt": "2026-12-02T13:26:41.000Z",
+      "snippet": "Comments",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "35b64e07f91651de",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Ask the Chefs: How Do You Stay Informed and Access Information Networks?",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/",
+      "publishedAt": "2026-12-02T10:30:13.000Z",
+      "snippet": "Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally? The post Ask the Chefs: How Do You Stay Informed and Access Information Networks? appeared first on The Scholarly Kitchen .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "a7e4cdad71d22d5b",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Code like a Viking (Hávamál programming language)",
+      "url": "https://joisig.com/code-like-a-viking",
+      "publishedAt": "2026-12-02T10:27:45.000Z",
+      "snippet": "A puzzle programming language where programs look like Hávamál, in the specific metre with alliteration required. Designed as a fun way to do Advent of Code style puzzles. Make it work, make it a poem, make it beautiful.",
+      "score": 5,
+      "tags": [
+        "show hn"
+      ]
+    },
+    {
+      "id": "7dd3439a20afe3d3",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "publishedAt": "2026-12-02T07:16:08.000Z",
+      "snippet": "Comments",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "090b7c67e4b42ba4",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Media Didaktika: Jurnal Ilmiah Pendidikan dan Pembelajaran (2459-9611, 2579-5023)",
+      "url": "https://doaj.org/toc/2579-5023?rss=",
+      "publishedAt": "2026-12-02T00:20:30.000Z",
+      "snippet": "Published by Postgraduate Program, Islamic University Darul Ulum Lamongan Added to DOAJ on 2 Dec 2026 LCC Subject Category: Education: Theory and practice of education",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "034442edf20e8369",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "7a291f489d841af2",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "publishedAt": "2026-12-01T23:59:01.000Z",
+      "snippet": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "100344a3100e1b06",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "The Journal of Anti Money Laundering and Countering the Financing of Terrorism (2963-220X, 2964-626X)",
+      "url": "https://doaj.org/toc/2964-626X?rss=",
+      "publishedAt": "2026-12-01T23:45:16.000Z",
+      "snippet": "Published by Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK) Added to DOAJ on 1 Dec 2026 LCC Subject Category: Law: Law in general. Comparative and uniform law. Jurisprudence: Comparative law. International uniform law: Public finance",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "5f1ea414e7bca4f5",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Mabini Review (2012-2144, 2546-0714)",
+      "url": "https://doaj.org/toc/2546-0714?rss=",
+      "publishedAt": "2026-12-01T23:28:51.000Z",
+      "snippet": "Published by Polytechnic University of the Philippines Added to DOAJ on 1 Dec 2026 LCC Subject Category: Social Sciences",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "9c489400acb0c456",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of Natural Science Review (3006-7804)",
+      "url": "https://doaj.org/toc/3006-7804?rss=",
+      "publishedAt": "2026-12-01T23:24:09.000Z",
+      "snippet": "Published by Kabul University Added to DOAJ on 1 Dec 2026 LCC Subject Category: Agriculture",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "5ee9a4e4325597f0",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "publishedAt": "2026-12-01T20:48:54.000Z",
+      "snippet": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people. Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular. Under the new model you can now host private data within that PDS that is attached to a \"space\" - effectively a group that other users can become members of, which gives them permission to read that data from your PDS. This is more of a platform to build things on than an end-user feature, but it's going to be very interesting to see what people build with it. Tags: bluesky",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "1a3bc41ed10a1ff7",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of Scientific and Technological Innovations (3126-3038, 3134-2329)",
+      "url": "https://doaj.org/toc/3134-2329?rss=",
+      "publishedAt": "2026-12-01T18:49:23.000Z",
+      "snippet": "Published by Pensoft Publishers in Ho Chi Minh City University of Industry and Trade Added to DOAJ on 1 Dec 2026 LCC Subject Category: Science: Science (General) | Technology: Technology (General)",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "23b04a79ee88d683",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "Assessing Collections for Bibliodiversity (New Report From Ithaka S+R)",
+      "url": "https://www.infodocket.com/2026/12/01/assessing-collections-for-bibliodiversity-new-report-from-ithaka-sr/",
+      "publishedAt": "2026-12-01T17:30:59.000Z",
+      "snippet": "New from Ithaka S+R. From the Introduction to the Report: Academic libraries build collections in the context of their parent institutions, primarily to support their research, teaching, and learning missions. They also serve a broader societal role by documenting and preserving cultural and scientific heritage to ensure that collections reflect a wide range of perspectives, […] The post Assessing Collections for Bibliodiversity (New Report From Ithaka S+R) appeared first on Library Journal infoDOCKET .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "7000fbdd463be669",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "publishedAt": "2026-12-01T16:10:18.000Z",
+      "snippet": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "76276e19a123ba6b",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "cb9f823a6004f0cd",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "The State of Open Data 2026: Turning Progress into Community Practice (New Report From Springer Nature and Digital Science)",
+      "url": "https://www.infodocket.com/2026/12/01/the-state-of-open-data-2026-turning-progress-into-community-practice-new-report-from-springer-nature-and-digital-science/",
+      "publishedAt": "2026-12-01T12:21:59.000Z",
+      "snippet": "From a Joint Release: A new report analyzing more than 44,000 articles published in Nature Communications shows researchers are more than twice as likely to share data where communities have made sharing an established part of research practice.[1] The State of Open Data 2026: Turning Progress into Community Practice has been published today, produced in […] The post The State of Open Data 2026: Turning Progress into Community Practice (New Report From Springer Nature and Digital Science) appeared first on Library Journal infoDOCKET .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "8b218b9e287efe96",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/01/a-fracture-emerges-in-the-open-access-consensus-open-1-0-vs-open-2-0/",
+      "publishedAt": "2026-12-01T10:30:45.000Z",
+      "snippet": "A new and more restrictive vision of open access is now competing with the original one. Which will win? The post A Fracture Emerges in the Open Access Consensus: Open 1.0 vs. Open 2.0 appeared first on The Scholarly Kitchen .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "fbe2dbcc20ab7005",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Туберкульоз, легеневі хвороби, ВІЛ-інфекція (2220-5071, 2522-1094)",
+      "url": "https://doaj.org/toc/2522-1094?rss=",
+      "publishedAt": "2026-12-01T06:54:36.000Z",
+      "snippet": "Published by Private Enterprise INPOL LTM in Bogomolets National Medical University Added to DOAJ on 1 Dec 2026 LCC Subject Category: Medicine",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "fe2f89134b29509a",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "Springer Nature journal retracts error-ridden cancer biology paper cited nearly 200 times",
+      "url": "https://retractionwatch.com/2026/11/30/springer-nature-journal-retracts-error-ridden-cancer-biology-paper-cited-nearly-200-times/",
+      "publishedAt": "2026-11-30T21:11:19.000Z",
+      "snippet": "When Jennifer Byrne looked at a recently retracted paper on a common form of liver cancer, SMMC-7721, the main cell line used in the study, jumped out at her. As a cancer biologist, Byrne is deeply familiar with contaminated and faulty cancer cell lines, and this one is widely known to be erroneous. The cell … Continue reading Springer Nature journal retracts error-ridden cancer biology paper cited nearly 200 times",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "12e9fc32bd9277a9",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers",
+      "url": "https://retractionwatch.com/2026/11/30/electrophoresis-porn-images-from-erectile-dysfunction-study-appear-in-23-unrelated-papers/",
+      "publishedAt": "2026-11-30T11:29:04.000Z",
+      "snippet": "The Journal of Cellular Biochemistry has retracted a 2019 study on erectile dysfunction in diabetic rats for using images that appear in “many different articles by different author groups.” And 19 of those 23 different articles – in 10 journals, on subjects including breast cancer, osteoporosis, lung disease, brain tumors, and cervical cancer – have … Continue reading ‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "e092c2a5d3f5764f",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "publishedAt": "2026-11-29T22:28:22.000Z",
+      "snippet": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "50d26f3cc8e0f026",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "snippet": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "797cbe921c54ec76",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "publishedAt": "2026-11-28T02:50:55.000Z",
+      "snippet": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "a70ab1b5c7141c8c",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "‘Shameless cheating’: Near-identical version of handwriting essay published years later",
+      "url": "https://retractionwatch.com/2026/11/27/shameless-cheating-near-identical-version-of-handwriting-essay-published-years-later/",
+      "publishedAt": "2026-11-27T11:00:00.000Z",
+      "snippet": "Jane Medwell received a message from a student one day in June of this year: Did Medwell know her 2007 paper on handwriting had been republished? That was news to her. Medwell read the paper and found it was nearly identical to hers – except this one was published under a different name, in a … Continue reading ‘Shameless cheating’: Near-identical version of handwriting essay published years later",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "f859d529581994cf",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "publishedAt": "2026-11-27T00:26:17.000Z",
+      "snippet": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "8a10cb0979b934fb",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Quoting Jack Despain Zhou",
+      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+      "publishedAt": "2026-11-26T15:09:31.000Z",
+      "snippet": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
+      "score": 5,
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "id": "a825b51a2d42363d",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-charts 0.3a0",
+      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+      "publishedAt": "2026-11-25T18:16:50.000Z",
+      "snippet": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build annotated charts for you. Here's what I got on the agent.datasette.io demo for this prompt: Show a chart comparing Simon's tagged content about LLMs with his tagged content about Datasette, with annotations Tags: datasette , visualization , datasette-charts",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "f911f5487c7fd898",
+      "domain": "publishing",
+      "source": "google_news_onhold",
+      "title": "Is Scopus Peer Reviewed? What Indexing Covers",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1NmZsUGZPTlFrYnlNMjJuMGJ4T2E5NVNkSk1yWEh2T2xjZmFKYlpNbXFUbU5YbjktS2E2aFJsSHpEOG5MTDRwblJDcWdlbW91QjRTMjZseXhrbUZ0QlE?oc=5",
+      "publishedAt": "2026-11-25T06:04:26.000Z",
+      "snippet": "Is Scopus Peer Reviewed? What Indexing Covers CASRAI",
+      "score": 5,
+      "tags": [
+        "scopus"
+      ]
+    },
+    {
+      "id": "36eb2cfcd6ac2069",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "Guest post: 20 years later, reflections on the retracted Lancet case report about codeine use and breastfeeding",
+      "url": "https://retractionwatch.com/2026/11/24/guest-post-parvaz-madadi-reflections-lancet-case-report-codeine-breastfeeding/",
+      "publishedAt": "2026-11-24T15:53:59.000Z",
+      "snippet": "In 2005, Parvaz Madadi was a graduate student in pharmacology and toxicology at Western University in London, Ontario, studying under Gideon Koren, a once-renowned pediatrician and pharmacologist who would later resign and lose his medical license amid misconduct allegations. Madadi started working with Koren just before the publication of the now-retracted 2006 case report in … Continue reading Guest post: 20 years later, reflections on the retracted Lancet case report about codeine use and breastfeeding",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "bdfe516ecee37502",
+      "domain": "ai",
+      "source": "deepmind_blog",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "publishedAt": "2026-11-24T13:07:53.000Z",
+      "snippet": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "14c32c23011266ee",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-charts 0.2a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
+      "publishedAt": "2026-11-24T06:07:19.000Z",
+      "snippet": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible. Following a link to a chart opens it with the suggestions collapsed for that visit. On table pages the panel now sits below the \"4,235 rows where country = CHN\" line. The \"Data\" table under each chart has been replaced by Copy TSV and Copy CSV buttons. Removed the \"Chart this data\" item from the table, view and query action menus. More space between lines in chart tooltips. Tags: datasette , visualization , datasette-charts",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "181570ebd7522cd4",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-charts 0.2a0",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
+      "publishedAt": "2026-11-24T04:24:29.000Z",
+      "snippet": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday . Today it's gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Download the video (MP4) I prompt Datasette Agent to \"Use #stats to show sqlite-utils downloads over time as a chart\" - where typing \"#stats\" opens a table search box. It shows me a chart inline in the chat, and when I click \"Open in the chart builder\" it opens the chart in a panel along with the table page. I use the table page to switch to a chart of \"datasette\", then when I ask the agent \"what does the chart show?\" it notices that I changed the content in the panel and describes the new Datasette chart to me. Here's a Markdown export of the chat from the video. Tags: datasette-agent , datasette , visualization , datasette-charts , sqlite",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "5f3c19d79847a441",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-agent 0.7a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
+      "publishedAt": "2026-11-24T03:45:57.000Z",
+      "snippet": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fix some bugs with the much more exciting datasette-charts 0.2a0 release . Tags: datasette-agent , datasette",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "ca05e7a652db9065",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Ladybird's first alpha release",
+      "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+      "publishedAt": "2026-11-23T21:46:35.000Z",
+      "snippet": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in from Ladybird's even more ambitious predecessor project SerenityOS . This morning the Ladybird project released their first alpha , which means you can now install the browser (on macOS or Linux) without having to compile it yourself! I've been trying it out today, and it's very impressive. It feels fast, the UI is lightweight and intuitive, and most of the websites I've tried to load in it have worked as they should. It looks like this (showing my video-compressor tool): Here's the process tree after I opened six tabs in one window and another tab in a second window (generated by this script , thanks Claude): Ladybird (72925) [240 MB] └── Hub (72926) [61 MB] ├── RequestServer (72927) [29 MB] ├── ProcessReaper (72928) [1 MB] ├── Compositor (72930) [123 MB] ├── RequestServer (72953) [36 MB] ├── WebContent (72984) [819 MB] ├── MediaServer (73006) [118 MB] ├── VideoDecoderServer (73007) [20 MB] ├── WebContent (73052) [144 MB] ├── WebContent (73057) [73 MB] ├── WebContent (73073) [166 MB] ├── WebContent (73094) [70 MB] ├── WebContent (73112) [116 MB] ├── RequestServer (73113) [27 MB] └── WebContent (73185) [60 MB] Ladybird runs different tabs in different processes, an isolation mechanism used by most browsers (well, technically Chrome uses a process-per-site). I tried Ladybird against several of my more advanced tool examples - like the video-compressor shown above, which runs ffmpeg compiled to WebAssembly. I had it resize its own screenshot using my image-resize tool . It happily runs my Pyodide REPL (Python compiled to WebAssembly) too.…",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "c87aa8a81942f9b7",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "llm-glm 0.1",
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "publishedAt": "2026-11-23T20:19:15.000Z",
+      "snippet": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "875060338ff11b2f",
+      "domain": "ai",
+      "source": "deepmind_blog",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "publishedAt": "2026-11-23T16:59:40.000Z",
+      "snippet": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "86934186bb9e4c28",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "Two publishers investigating studies claiming to predict blood type from fingerprints",
+      "url": "https://retractionwatch.com/2026/11/23/two-publishers-investigating-studies-claiming-to-predict-blood-type-from-fingerprints/",
+      "publishedAt": "2026-11-23T13:07:29.000Z",
+      "snippet": "The shape of your fingerprint can predict your blood type — at least, it can according to more than a dozen conference papers and journal articles published since 2023. But those papers seem to rely on fingerprint images that never included any information on the print owner’s blood type, researchers in Australia say. The papers … Continue reading Two publishers investigating studies claiming to predict blood type from fingerprints",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "92573c332d338a58",
+      "domain": "publishing",
+      "source": "google_news_onhold",
+      "title": "Hirsch Index in Scopus: Tracking & Calculation",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iNGtTMEFZeFE4M255bTRGc25Db0VESXQtVWVUNHRJQ2llYjh3S2pEYWY5cEQ4cERmcEJldHN2YmE0TUtzSmdDQW5IZzlRdnp4VXhuRW05Nk4?oc=5",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "snippet": "Hirsch Index in Scopus: Tracking & Calculation CASRAI",
+      "score": 5,
+      "tags": [
+        "scopus"
+      ]
+    },
+    {
+      "id": "1f02700348645e5b",
+      "domain": "publishing",
+      "source": "google_news_retraction",
+      "title": "新动向！中央巡视组刚进驻31所高校，为什么论文“无痕撤稿”被推上审判台？评职称背后的“大生意”",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fTWM2ZmYxUVNVaGdkVDh0QW8tMWhtQ2JOOE53Z3JTV0JiQTQtNHFiUzVHWnEtZGVvb3ZobEcxcnNEY0VNVS1LVG4tSC1YVzdTUG84?oc=5",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "snippet": "新动向！中央巡视组刚进驻31所高校，为什么论文“无痕撤稿”被推上审判台？评职称背后的“大生意” Sohu",
+      "score": 5,
+      "tags": [
+        "撤稿"
+      ]
+    },
+    {
+      "id": "01030c59b964ab9f",
+      "domain": "publishing",
+      "source": "google_news_retraction",
+      "title": "第一作者明码标价！IEEE一天撤稿1417篇",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HdGVsMW5iN1hud0Q3WDMtcERIeldYaktMOC1qcFVacGNZTkI0VFNaekJxalR5azNtbmw0Qm0xbkRzaF81ZDhqTDRsdkYzYmNoc0tn?oc=5",
+      "publishedAt": "2026-11-10T08:00:00.000Z",
+      "snippet": "第一作者明码标价！IEEE一天撤稿1417篇 Sohu",
+      "score": 5,
+      "tags": [
+        "撤稿"
+      ]
+    },
+    {
+      "id": "28287fd132d7da4c",
+      "domain": "publishing",
+      "source": "google_news_onhold",
+      "title": "Is 94% Revenue Growth at Coursera (NYSE:COUR) Really Organic as Clarivate (NYSE:CLVT), SmartRent (NYSE:SMRT) and SCWorx (NASDAQ:WORX) Trade as Penny Stocks?",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNclE2NnRLRmplRllSYVdkNkZCN1NleGpvYkJlNGVieVFZdEFSY3k0QmVxcTVNMVlCTC0xUk1pdzJaUk5GcDBpVmN6d284MWxBZEJLSzNvcDB5R3E1Ul9jSDJqLTNDMjlTaVFpS3lwN244SmwwTDBfb2w3eGhMSVN5alJJXzhJcnlJdHF5dVVaclV2dXo5by1Wb3RsR3BqR0hqUE9RTmxBV21JVkU2V1BYcGZ1UHdvR2l6bDVCeGZVUGlPN3BqdFNwcnNSM3diMXRQNWhlTTJHc0FiV0NZMzV1dlpwRlZmS0VrQzZnOHJGZjVxdFBOQi1FVjl2Q3RHVVhTS0NlbGFBcjloZw?oc=5",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "snippet": "Is 94% Revenue Growth at Coursera (NYSE:COUR) Really Organic as Clarivate (NYSE:CLVT), SmartRent (NYSE:SMRT) and SCWorx (NASDAQ:WORX) Trade as Penny Stocks? kalkine.ca",
+      "score": 5,
+      "tags": [
+        "clarivate"
+      ]
+    },
+    {
+      "id": "3517f80a1ebb1658",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "publishedAt": null,
+      "snippet": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. [TypeScript] 969 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "3b240d3ecbe7d455",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "publishedAt": null,
+      "snippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. [Python] 512 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "420e52b47a4cbc98",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "publishedAt": null,
+      "snippet": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. [Shell] 399 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "6c14ebbef11d9339",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "publishedAt": null,
+      "snippet": "Cursor plugin specification and official plugins [TypeScript] 287 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "768cda9a02e7b173",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "publishedAt": null,
+      "snippet": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. [Python] 687 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "828729b7e7ea7960",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "publishedAt": null,
+      "snippet": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [TypeScript] 493 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "a93540752dcfa8ea",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "publishedAt": null,
+      "snippet": "The only downloader you need. 下载器的集大成者。 [Python] 834 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "cc19411e7fbe3580",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "publishedAt": null,
+      "snippet": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ [Python] 588 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "cfd2851c47d6fcff",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "publishedAt": null,
+      "snippet": "An agentic skills framework & software development methodology that works. [Shell] 906 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "d941cdc9a6e3a84c",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "publishedAt": null,
+      "snippet": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [Python] 702 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "eeefafad213d944f",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "Tracer-Cloud/opensre",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "publishedAt": null,
+      "snippet": "The open-source agent for CI/CD reliability. [Python] 366 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "ef998ace46fb90d9",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "toeverything/AFFiNE",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "publishedAt": null,
+      "snippet": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. [TypeScript] 448 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "3864a9bb83f68e79",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "OpenAI Reports Rising Evaluation Awareness Across Model Generations",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjV0Ql9pRnFQNHVNWGlRTGs0dUxlU28zSVY4TWctd0g3V1hzamUxZUxjLXlwVi1nRERfTDlJLVBWX2hoeVZtanF0YWZsdFE0S1pBWUI3ZW9nUlBCaUpNNlQ2NkpEaDJlMFdacWlqR0g2RFNva3BWMTVvcTlmVUYtN0F0Y2VhUmtKeW5TbFQwV0NvTzQ?oc=5",
+      "publishedAt": "2026-12-03T20:17:04.000Z",
+      "snippet": "OpenAI Reports Rising Evaluation Awareness Across Model Generations Unite.AI",
+      "score": 4,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "5b2dbb2e6b1a3e6f",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "【焦点复盘】三大指数全天缩量反弹，全市场超3800股飘红，DeepSeek开源引爆华为算力链",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBWWVVSEVOZTNUMVFHUzVLZWM0ODJrSHhxelFkZzFIZ3Jack9qSngyd1JCTHRCV1hOMThPQzZZcTVRWGdRZnlHbQ?oc=5",
+      "publishedAt": "2026-12-03T17:52:48.000Z",
+      "snippet": "【焦点复盘】三大指数全天缩量反弹，全市场超3800股飘红，DeepSeek开源引爆华为算力链 财联社",
+      "score": 4,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "028db177f4a0ff81",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax M4 对比 DeepSeek V4.1 Pro：只有一款有价格",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43UU9CUnpmNmNJSmtzVkRma29QN0gyaVM2eDAwMll4eXRVNnZzUGRFUHh3c0lwSmQyV2lLSEd5WmRCUU5XaE51QzlMaklyZkxnRjJUand0TmNXMUJLbnpuSlpGeWs0VDlHSHhySVhiRmFYVm5nQlEw?oc=5",
+      "publishedAt": "2026-12-03T17:49:24.000Z",
+      "snippet": "MiniMax M4 对比 DeepSeek V4.1 Pro：只有一款有价格 OrcaRouter",
+      "score": 4,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "df8364c11ff7a2fd",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzIzM0RpNGFWa0Y5WDZKZlJoOWZrb0t1N2ZCVXVvSUJveWFWNEhPNWlOLTFUV2JDMDd2UUhVLUZzYjk2QnVUMHZHN0FDak5yc2I1SjN4YVVpRVE4MUhBdnJZRVlzb2Uyby04dWV5VUQwS1lxVUhncEJsc2V4Q2RjNTVmWFVKS1dfVUlUUG5aMTVZbEc5eVRMandYUjVwTzZjVUlVckR1UW9wbDNu?oc=5",
+      "publishedAt": "2026-12-03T17:24:00.000Z",
+      "snippet": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks Financial News London",
+      "score": 4,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "218725c2a7224cb7",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "AI Historian: OpenAI Model Unlocks 200-Year-Old Mystery - hi-Tech.ua",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSG1iNWhybjZSbWN2ak1EeFNqZXZwSV9PS21rMFhnZTJBYzRYTlVLVXg4NXBPb2VmV0NBWXJwNVZaVFRteHktUzZiXzJuT2x2WE9EUU5UcmdXZU5JTVBLVEtPSmNYbkxnTVRRWGx3X2pNRWVDMGdRcEJGaHJydEVmd093MA?oc=5",
+      "publishedAt": "2026-12-03T17:07:03.000Z",
+      "snippet": "AI Historian: OpenAI Model Unlocks 200-Year-Old Mystery hi-Tech.ua",
+      "score": 4,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "23e4657f9af60824",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Chinese AI Labs Turn To Google Gemini For Model Distillation",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGdkV2xaZ2RrblFFcERHRDdiZ2d3WE9KN3VtcFJSak5NLWhoa29SX25DcXFjZzIxLUhkMW92UDZVUkxMeU1Pa3ZLaVphMlBjbXdNRVV1TkZwNEwwcF9OTXU2S2d6NjlZU0xBMVRqS1RaWDJaMWlRWUpEd0FaRnhHSnlFWUh6T3IwWnhSWkg3V0x5TkdqOS1BSWtJYw?oc=5",
+      "publishedAt": "2026-12-03T14:42:24.000Z",
+      "snippet": "Chinese AI Labs Turn To Google Gemini For Model Distillation Dataconomy",
+      "score": 4,
+      "tags": [
+        "gemini"
+      ]
+    },
+    {
+      "id": "df0725c7a1b3feea",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Google DeepMind Open-Sources CellGemma to Predict How Cells Respond to Drugs",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3NfQUtOZExGSGlvRHFXcTBLSGdQZzZab19tQ21mOXZ1emhpUE1aU0h4ak82XzFVQ2ljWk5RcFRvX2ZYWV9lRmxtdk1HLVQ1V1dJQXkxdi1kb3I2X1UwYlJhdVhmYVJ5NHhxLUhqTlVqdzdJTFh0WVZtLXlTSGR2U3MteUxmNUZpVDh4b1hhOW4wempkNnZmYUhVa2phaDRkUjJjUA?oc=5",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "snippet": "Google DeepMind Open-Sources CellGemma to Predict How Cells Respond to Drugs Technology Org",
+      "score": 4,
+      "tags": [
+        "deepmind"
+      ]
+    },
+    {
+      "id": "2e070fc515881895",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "The Uberization of Software",
+      "url": "https://lsrx.net/blog/the-uberization-of-software",
+      "publishedAt": "2026-12-02T20:32:14.000Z",
+      "snippet": "",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "cd5cfcf9bf188425",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "publishedAt": "2026-12-02T19:24:41.000Z",
+      "snippet": "",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "aa503f5f813cef1b",
+      "domain": "github",
+      "source": "hackernews",
+      "title": "Truss: A programming language optimized for agent-written software",
+      "url": "https://github.com/finiteloop/truss",
+      "publishedAt": "2026-12-02T18:51:35.000Z",
+      "snippet": "",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "8dd012ebf70bfc3b",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "NPM crossed 1T monthly downloads in September",
+      "url": "https://jonchurch.com/npm-global-trend/",
+      "publishedAt": "2026-12-02T18:45:29.000Z",
+      "snippet": "",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "92d99a13bd926090",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Ergonomía, Investigación y Desarrollo (2452-4859)",
+      "url": "https://doaj.org/toc/2452-4859?rss=",
+      "publishedAt": "2026-11-30T21:18:50.000Z",
+      "snippet": "Published by Universidad de Concepción Added to DOAJ on 30 Nov 2026 LCC Subject Category: Science: Human anatomy | Science: Physiology | Medicine: Public aspects of medicine | Social Sciences: Industries. Land use. Labor: Labor. Work. Working class",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "0964c7848805af02",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of the Royal Society Interface (1742-5662)",
+      "url": "https://doaj.org/toc/1742-5662?rss=",
+      "publishedAt": "2026-11-30T21:00:13.000Z",
+      "snippet": "Published by The Royal Society Added to DOAJ on 26 Nov 2026 LCC Subject Category: Science: Science (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "a0564afbb9a6a9c1",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Interface Focus (2042-8898, 2042-8901)",
+      "url": "https://doaj.org/toc/2042-8901?rss=",
+      "publishedAt": "2026-11-30T20:59:00.000Z",
+      "snippet": "Published by The Royal Society Added to DOAJ on 26 Nov 2026 LCC Subject Category: Science: Physics | Science: Biology (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "b2284dada91a63f3",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Notes & Records of the Royal Society of London (0035-9149, 1743-0178)",
+      "url": "https://doaj.org/toc/1743-0178?rss=",
+      "publishedAt": "2026-11-30T20:57:00.000Z",
+      "snippet": "Published by The Royal Society Added to DOAJ on 26 Nov 2026 LCC Subject Category: Medicine: Medicine (General): History of medicine. Medical expeditions | Science: Natural history (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "90c329b086f3f524",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Philosophical Transactions - Royal Society. Mathematical, Physical and Engineering Sciences (1364-503X, 1471-2962)",
+      "url": "https://doaj.org/toc/1471-2962?rss=",
+      "publishedAt": "2026-11-30T20:56:01.000Z",
+      "snippet": "Published by The Royal Society Added to DOAJ on 26 Nov 2026 LCC Subject Category: Science: Mathematics | Technology",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "d93b3712cb443345",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Proceedings - Royal Society. Biological Sciences (1471-2954)",
+      "url": "https://doaj.org/toc/1471-2954?rss=",
+      "publishedAt": "2026-11-30T20:53:13.000Z",
+      "snippet": "Published by The Royal Society Added to DOAJ on 26 Nov 2026 LCC Subject Category: Science: Biology (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "fdabcc2e6c09ffc1",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Philosophical Transactions - Royal Society. Biological Sciences (0962-8436, 1471-2970)",
+      "url": "https://doaj.org/toc/1471-2970?rss=",
+      "publishedAt": "2026-11-30T20:52:05.000Z",
+      "snippet": "Published by The Royal Society Added to DOAJ on 29 Nov 2026 LCC Subject Category: Science: Biology (General): Life",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "24bfc8aa2dec8408",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Proceedings - Royal Society. Mathematical, Physical and Engineering Sciences (1364-5021, 1471-2946)",
+      "url": "https://doaj.org/toc/1471-2946?rss=",
+      "publishedAt": "2026-11-30T20:42:14.000Z",
+      "snippet": "Published by The Royal Society Added to DOAJ on 30 Nov 2026 LCC Subject Category: Science: Mathematics | Science: Physics",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "b84c3454947074de",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Spoznaja (3029-3766)",
+      "url": "https://doaj.org/toc/3029-3766?rss=",
+      "publishedAt": "2026-11-30T17:07:24.000Z",
+      "snippet": "Published by Faculty of Philosophy, University of Zenica Added to DOAJ on 30 Nov 2026 LCC Subject Category: Social Sciences: Social sciences (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "7cd2c60836346fdc",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Hu'nan Zhongyiyao Daxue xuebao (1674-070X)",
+      "url": "https://doaj.org/toc/1674-070X?rss=",
+      "publishedAt": "2026-11-30T15:40:32.000Z",
+      "snippet": "Published by Editorial Office of Journal of Hunan University of Chinese Medicine in Hunan University of Chinese Medicine Added to DOAJ on 30 Nov 2026 LCC Subject Category: Medicine",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "c725385d98f7f9d8",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "华北水利水电大学学报. 自然科学版 (2096-6792)",
+      "url": "https://doaj.org/toc/2096-6792?rss=",
+      "publishedAt": "2026-11-30T15:25:27.000Z",
+      "snippet": "Published by Editorial Office of Journal of North China University of Water Resources and Electric Power in North China University of Water Resources and Electric Power Added to DOAJ on 30 Nov 2026 LCC Subject Category: Technology: Hydraulic engineering | Technology: Engineering (General). Civil engineering (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "2579041b47fa81ca",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Ревматология (1310-0505, 2738-831X)",
+      "url": "https://doaj.org/toc/2738-831X?rss=",
+      "publishedAt": "2026-11-30T14:27:29.000Z",
+      "snippet": "Published by Bulgarian Society for Rheumatology Added to DOAJ on 30 Nov 2026 LCC Subject Category: Medicine",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "5654024c8d32a0f9",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Energy & Environment Nexus (3070-0582)",
+      "url": "https://doaj.org/toc/3070-0582?rss=",
+      "publishedAt": "2026-11-30T13:54:18.000Z",
+      "snippet": "Published by Maximum Academic Press in Southeast University Added to DOAJ on 30 Nov 2026 LCC Subject Category: Geography. Anthropology. Recreation: Environmental sciences | Technology: Mechanical engineering and machinery: Renewable energy sources",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "78142093f0bb79f9",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Deep Resources Engineering (2949-9305)",
+      "url": "https://doaj.org/toc/2949-9305?rss=",
+      "publishedAt": "2026-11-30T13:42:23.000Z",
+      "snippet": "Published by KeAi Communications Co., Ltd. in Northeastern University Added to DOAJ on 30 Nov 2026 LCC Subject Category: Technology: Engineering (General). Civil engineering (General): Engineering geology. Rock mechanics. Soil mechanics. Underground construction",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "5256614f039f1a8f",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Impact (2519-0288, 2617-5576)",
+      "url": "https://doaj.org/toc/2617-5576?rss=",
+      "publishedAt": "2026-11-30T10:52:37.000Z",
+      "snippet": "Published by Africa International University Added to DOAJ on 30 Nov 2026 LCC Subject Category: Philosophy. Psychology. Religion: Doctrinal Theology | Philosophy. Psychology. Religion: Practical Theology: Practical religion. The Christian life: Moral theology | Philosophy. Psychology. Religion: Christianity",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "93f79206f8a458c7",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/30/from-taxonomy-to-practice-developing-a-guide-to-scholarly-alternative-text/",
+      "publishedAt": "2026-11-30T10:30:27.000Z",
+      "snippet": "STM has released a guide for scholarly publishers, authors, and service providers to make scholarly images accessible. The post From Taxonomy to Practice: Developing a Guide to Scholarly Alternative Text appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "8befa80f526991a6",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Repertorio Científico - Universidad Estatal a Distancia (1021-6294, 2215-5651)",
+      "url": "https://doaj.org/toc/2215-5651?rss=",
+      "publishedAt": "2026-11-30T10:16:00.000Z",
+      "snippet": "Published by Universidad Estatal a Distancia (UNED) Added to DOAJ on 30 Nov 2026 LCC Subject Category: Science | Medicine",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "97c9771d3a8230dc",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Uskonto, Katsomus ja Kasvatus (2737-0259, 2737-0968)",
+      "url": "https://doaj.org/toc/2737-0968?rss=",
+      "publishedAt": "2026-11-30T10:09:03.000Z",
+      "snippet": "Published by Uskonnon, katsomuksen ja kasvatuksen tutkimusseura ry Added to DOAJ on 30 Nov 2026 LCC Subject Category: Philosophy. Psychology. Religion: Religions. Mythology. Rationalism: Religion (General) | Education: Education (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "579f234eaa06b689",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "International Journal of Mechanical Engineering and Robotics Research (2278-0149)",
+      "url": "https://doaj.org/toc/2278-0149?rss=",
+      "publishedAt": "2026-11-30T08:26:41.000Z",
+      "snippet": "Published by Engineering and Technology Publishing Added to DOAJ on 30 Nov 2026 LCC Subject Category: Technology: Mechanical engineering and machinery: Control engineering systems. Automatic machinery (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "fa17063d16562986",
+      "domain": "publishing",
+      "source": "stm_assoc",
+      "title": "Making scholarly images more accessible: STM publishes updated alt-text guide",
+      "url": "https://stm-assoc.org/making-scholarly-images-more-accessible-stm-publishes-updated-alt-text-guide/",
+      "publishedAt": "2026-11-30T08:00:07.000Z",
+      "snippet": "STM has published an updated Alt Text Writing Guide for Scientific and Scholarly Images, developed by the Alt Text Accessibility Task & Finish Group. Following community consultation earlier this year, the updated guide incorporates feedback from across the scholarly publishing community to provide practical guidance for publishers and authors creating image descriptions for people using assistive... The post Making scholarly images more accessible: STM publishes updated alt-text guide appeared first on STM Association .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "56959179aa8c3837",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Jurnal Pendidikan Usia Dini (1693-1602, 2503-0566)",
+      "url": "https://doaj.org/toc/2503-0566?rss=",
+      "publishedAt": "2026-11-30T07:55:32.000Z",
+      "snippet": "Published by Universitas Negeri Jakarta Added to DOAJ on 30 Nov 2026 LCC Subject Category: Education: Special aspects of education",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "4198983e977fb0cd",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "ILN Journal: Indian Literary Narratives (3048-6920)",
+      "url": "https://doaj.org/toc/3048-6920?rss=",
+      "publishedAt": "2026-11-30T07:04:32.000Z",
+      "snippet": "Published by Myrtle Publishing Added to DOAJ on 30 Nov 2026 LCC Subject Category: Language and Literature: English language | Language and Literature: English literature",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "e28a7fc6b1bc9750",
+      "domain": "publishing",
+      "source": "doaj_blog",
+      "title": "The story behind the journal: Encounters in Translation",
+      "url": "https://blog.doaj.org/2026/11/30/the-story-behind-the-journal-encounters-in-translation/",
+      "publishedAt": "2026-11-30T03:55:40.000Z",
+      "snippet": "Encounters in Translation is a biannual, Diamond open access journal with a transdisciplinary focus on translation. Co-founding Editor and Director of Publication Julie Boéri discusses the journal’s community-supported, multilingual approach to research that actively challenges the limitations of current open science platforms and publishing models. Can you tell us about Encounters in Translation and your...",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "91ebd1f63a70ef86",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Ekalaya (2987-0763)",
+      "url": "https://doaj.org/toc/2987-0763?rss=",
+      "publishedAt": "2026-11-30T02:27:57.000Z",
+      "snippet": "Published by CV. Kalimasada Group Added to DOAJ on 30 Nov 2026 LCC Subject Category: Social Sciences: Finance",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "2a9527adde12e9ba",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "غرب‌پژوهی (3116-2002)",
+      "url": "https://doaj.org/toc/3116-2002?rss=",
+      "publishedAt": "2026-11-30T00:11:06.000Z",
+      "snippet": "Published by Islamic Azad University, Central Tehran Branch Added to DOAJ on 29 Nov 2026 LCC Subject Category: Political science: International relations",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "418adfd3a39e5a38",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Cognitive Insight in Education (3110-1895)",
+      "url": "https://doaj.org/toc/3110-1895?rss=",
+      "publishedAt": "2026-11-30T00:05:42.000Z",
+      "snippet": "Published by Lia Center of Research and Education Added to DOAJ on 30 Nov 2026 LCC Subject Category: Education: Theory and practice of education",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "54ecffd44c07b493",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "snippet": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. And on fears of AI takeover (at 1:04:49 : The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen. And human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on. If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening.…",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "139a831378c2a5d7",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "‘Atiqot (2948-040X)",
+      "url": "https://doaj.org/toc/2948-040X?rss=",
+      "publishedAt": "2026-11-29T21:56:45.000Z",
+      "snippet": "Published by Israel Antiquities Authority Added to DOAJ on 29 Nov 2026 LCC Subject Category: Auxiliary sciences of history: Archaeology",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "084505adf0db8bab",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Archives of Basic and Applied Medicine (2360-9680, 2384-6232)",
+      "url": "https://doaj.org/toc/2384-6232?rss=",
+      "publishedAt": "2026-11-29T21:26:08.000Z",
+      "snippet": "Published by Faculty of Basic Medical Scienecs, University of Ibadan in University of Ibadan Added to DOAJ on 29 Nov 2026 LCC Subject Category: Medicine",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "0f54f821bfa5102f",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "نقد و نظر در فلسفه و کلام (3116-2029)",
+      "url": "https://doaj.org/toc/3116-2029?rss=",
+      "publishedAt": "2026-11-29T20:24:38.000Z",
+      "snippet": "Published by Islamic Sciences and Culture Academy Added to DOAJ on 29 Nov 2026 LCC Subject Category: Philosophy. Psychology. Religion: Philosophy (General) | Philosophy. Psychology. Religion: Islam. Bahai Faith. Theosophy, etc.: Islam",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "a87e53e845e38f35",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "فرآیند و کارکرد گیاهی (2322-2727, 2383-3688)",
+      "url": "https://doaj.org/toc/2383-3688?rss=",
+      "publishedAt": "2026-11-29T20:13:59.000Z",
+      "snippet": "Published by Iranin Society Of Plant Physiology Added to DOAJ on 29 Nov 2026 LCC Subject Category: Agriculture: Plant culture | Agriculture: Agriculture (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "6b66f79019e09f6f",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Financial Technology and Innovation (2836-5372)",
+      "url": "https://doaj.org/toc/2836-5372?rss=",
+      "publishedAt": "2026-11-29T19:44:24.000Z",
+      "snippet": "Published by American Scientific Publishing Group (ASPG) Added to DOAJ on 29 Nov 2026 LCC Subject Category: Social Sciences: Finance",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "b5b598573dc5d935",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "نشریه سوخت و احتراق (2008-3629, 2008-3637)",
+      "url": "https://doaj.org/toc/2008-3637?rss=",
+      "publishedAt": "2026-11-29T19:30:38.000Z",
+      "snippet": "Published by Iranian Combustion Institute Added to DOAJ on 29 Nov 2026 LCC Subject Category: Social Sciences: Industries. Land use. Labor: Special industries and trades: Energy industries. Energy policy. Fuel trade",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "b9d627a74c705018",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "عمران و پروژه (2676-511X)",
+      "url": "https://doaj.org/toc/2676-511X?rss=",
+      "publishedAt": "2026-11-29T14:27:47.000Z",
+      "snippet": "Published by cmpress Added to DOAJ on 29 Nov 2026 LCC Subject Category: Technology: Engineering (General). Civil engineering (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "5c1213f6aa56345b",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "FMDB Transactions on Sustainable Computer Letters (2994-5305)",
+      "url": "https://doaj.org/toc/2994-5305?rss=",
+      "publishedAt": "2026-11-29T14:05:04.000Z",
+      "snippet": "Published by Fernando Martins De Bulhão (FMDB) Publishing Company Added to DOAJ on 29 Nov 2026 LCC Subject Category: Science: Mathematics: Instruments and machines: Electronic computers. Computer science",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "5f61fdb5089d2822",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "مطالعات شبه قاره (2008-5710, 2538-5062)",
+      "url": "https://doaj.org/toc/2538-5062?rss=",
+      "publishedAt": "2026-11-29T13:57:12.000Z",
+      "snippet": "Published by University of Sistan and Baluchestan Added to DOAJ on 29 Nov 2026 LCC Subject Category: History (General) and history of Europe: History of Asia | Language and Literature: Indo-Iranian languages and literature",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "36abd6c8f7c024df",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "بررسی­‌های مدیریت رسانه (2821-1774)",
+      "url": "https://doaj.org/toc/2821-1774?rss=",
+      "publishedAt": "2026-11-29T13:52:48.000Z",
+      "snippet": "Published by University of Tehran Press Added to DOAJ on 29 Nov 2026 LCC Subject Category: Language and Literature: Philology. Linguistics: Communication. Mass media",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "59851f6c8c9a789e",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "مطالعات صلح (3116-0719)",
+      "url": "https://doaj.org/toc/3116-0719?rss=",
+      "publishedAt": "2026-11-29T13:51:31.000Z",
+      "snippet": "Published by Iranian Peace Studies Association Added to DOAJ on 29 Nov 2026 LCC Subject Category: Political science",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "96d63bcb3d148c5f",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Амурский медицинский журнал (2311-5068, 3033-831X)",
+      "url": "https://doaj.org/toc/3033-831X?rss=",
+      "publishedAt": "2026-11-29T13:16:35.000Z",
+      "snippet": "Published by Amur State Medical Academy Added to DOAJ on 29 Nov 2026 LCC Subject Category: Medicine: Medicine (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "8c1a4ca6dfe450a0",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of Community Systems for Health (3035-692X)",
+      "url": "https://doaj.org/toc/3035-692X?rss=",
+      "publishedAt": "2026-11-29T08:09:48.000Z",
+      "snippet": "Published by Umeå University Added to DOAJ on 29 Nov 2026 LCC Subject Category: Medicine: Public aspects of medicine",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "946444dfe93aba22",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Polyglot (3110-0619)",
+      "url": "https://doaj.org/toc/3110-0619?rss=",
+      "publishedAt": "2026-11-29T01:31:30.000Z",
+      "snippet": "Published by Lia Center of Research and Education Added to DOAJ on 29 Nov 2026 LCC Subject Category: Language and Literature",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "6b24e41db1c82ad3",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Al-Ishlah (1693-7449, 2685-6581)",
+      "url": "https://doaj.org/toc/2685-6581?rss=",
+      "publishedAt": "2026-11-29T01:24:27.000Z",
+      "snippet": "Published by Institut Agama Islam Negeri Parepare Added to DOAJ on 29 Nov 2026 LCC Subject Category: Education",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "32db13c5daaea46b",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Juwara (2797-2097, 2797-2119)",
+      "url": "https://doaj.org/toc/2797-2119?rss=",
+      "publishedAt": "2026-11-29T01:17:02.000Z",
+      "snippet": "Published by Yayasan Pendidikan dan Pengembangan Harapan Ananda Added to DOAJ on 29 Nov 2026 LCC Subject Category: Education",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "b9ba7abaf1b39d03",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Jurnal Kesehatan Dr. Soebandi (2302-7932, 2527-7529)",
+      "url": "https://doaj.org/toc/2527-7529?rss=",
+      "publishedAt": "2026-11-29T01:12:49.000Z",
+      "snippet": "Published by Lembaga Penelitian Dan Pengabdian Masyarakat Universitas dr. Soebandi in Universitas dr Soebandi Added to DOAJ on 29 Nov 2026 LCC Subject Category: Medicine: Medicine (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "d3f22cc8919810b7",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "snippet": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town.…",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "a81181317bc71eae",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "BMJ Connections Surgery (2978-1809)",
+      "url": "https://doaj.org/toc/2978-1809?rss=",
+      "publishedAt": "2026-11-27T20:00:01.000Z",
+      "snippet": "Published by BMJ Publishing Group Ltd Added to DOAJ on 27 Nov 2026 LCC Subject Category: Medicine: Surgery",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "be6307a7aef92a05",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "مجلة كلية التربية فى العلوم الإنسانية والأدبية (2356-9964, 2735-3370)",
+      "url": "https://doaj.org/toc/2735-3370?rss=",
+      "publishedAt": "2026-11-27T11:39:02.000Z",
+      "snippet": "Published by Ain Shams University, Faculty of Education Added to DOAJ on 27 Nov 2026 LCC Subject Category: Education: Education (General) | Philosophy. Psychology. Religion: Psychology",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "98bd83f491adf171",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of Health Professions Education and Innovation (3009-7673)",
+      "url": "https://doaj.org/toc/3009-7673?rss=",
+      "publishedAt": "2026-11-27T11:25:15.000Z",
+      "snippet": "Published by Egyptian Society for Medical Education (ESME) Added to DOAJ on 27 Nov 2026 LCC Subject Category: Medicine: Medicine (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "63b2eb204994f47e",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Zagazig Veterinary Journal (1110-1458, 2357-075X)",
+      "url": "https://doaj.org/toc/2357-075X?rss=",
+      "publishedAt": "2026-11-27T11:12:26.000Z",
+      "snippet": "Published by Zagazig University, Faculty of Veterinary Medicine Added to DOAJ on 27 Nov 2026 LCC Subject Category: Agriculture: Animal culture: Veterinary medicine",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "a1fb9f056ace6887",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Parasitologists United Journal (1687-7942, 2090-2646)",
+      "url": "https://doaj.org/toc/2090-2646?rss=",
+      "publishedAt": "2026-11-27T10:56:20.000Z",
+      "snippet": "Published by Egyptian Parasitologists United Society Added to DOAJ on 27 Nov 2026 LCC Subject Category: Medicine: Internal medicine: Infectious and parasitic diseases",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "41d8f8c7e60b3a3c",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "The Egyptian Journal of Surgery (1110-1121, 1687-7624)",
+      "url": "https://doaj.org/toc/1687-7624?rss=",
+      "publishedAt": "2026-11-27T10:39:16.000Z",
+      "snippet": "Published by The Egyptian Society of Surgeons Added to DOAJ on 27 Nov 2026 LCC Subject Category: Medicine: Surgery",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "02923a5064a79423",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Ivy Enber Scientific Journal (2833-227X)",
+      "url": "https://doaj.org/toc/2833-227X?rss=",
+      "publishedAt": "2026-11-27T09:44:59.000Z",
+      "snippet": "Published by Ivy Enber Christian University Added to DOAJ on 27 Nov 2026 LCC Subject Category: Social Sciences: Social sciences (General) | Medicine: Public aspects of medicine",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "8b340a8291a5f5c4",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of Peace and Diplomacy (2710-0502, 2959-0272)",
+      "url": "https://doaj.org/toc/2959-0272?rss=",
+      "publishedAt": "2026-11-27T09:40:45.000Z",
+      "snippet": "Published by Diplomatic Insight Publishers Pvt Ltd Added to DOAJ on 27 Nov 2026 LCC Subject Category: Political science: International relations",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "5f9e2f7383bbcab0",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "مجله علوم پزشکی پارس (2717-0284)",
+      "url": "https://doaj.org/toc/2717-0284?rss=",
+      "publishedAt": "2026-11-27T08:54:32.000Z",
+      "snippet": "Published by Jahrom University of Medical Sciences Added to DOAJ on 27 Nov 2026 LCC Subject Category: Medicine: Medicine (General)",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "62024fe14a7118a8",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "International Journal of Gravitation and Theoretical Physics (3083-5313)",
+      "url": "https://doaj.org/toc/3083-5313?rss=",
+      "publishedAt": "2026-11-27T08:28:10.000Z",
+      "snippet": "Published by Scilight Press Pty Ltd Added to DOAJ on 27 Nov 2026 LCC Subject Category: Science: Physics",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "daf0d6c5a8e263ab",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "Now Available For 22 European Nations: Public Libraries and Information: 2025 Factsheets",
+      "url": "https://www.infodocket.com/2026/11/26/public-libraries-and-information-2025-factsheets-now-available-for-22-european-nations/",
+      "publishedAt": "2026-11-26T17:15:23.000Z",
+      "snippet": "From PL2030: The new edition of the PL2030 Factsheets, built on 2025 data, is out. Each country’s factsheet has two parts: the first presents key data on public libraries, while the second draws on the European Parliament’s Flash Eurobarometer Social Media Survey 2025 to show where people in Europe get their information on social and […] The post Now Available For 22 European Nations: Public Libraries and Information: 2025 Factsheets appeared first on Library Journal infoDOCKET .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "a7a5da90cc7db6cc",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+      "publishedAt": "2026-11-26T06:08:25.000Z",
+      "snippet": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck. sqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy! It's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync: The core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most. Update : Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released. Tags: backups , sqlite",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "51ee2a8f0bf577c2",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+      "publishedAt": "2026-11-26T05:08:46.000Z",
+      "snippet": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn't have too much glare on the screen. You can see how dirty my screen is, too! Photography for a newspaper is photo journalism, and they take it seriously. (Thankfully I did not have a visible stain on my shirt.) Tags: photography , new-york-times , hacker-news , journalism",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "cbdb3cbc6ee475dc",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Quoting Scott Aaronson",
+      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+      "publishedAt": "2026-11-25T23:26:32.000Z",
+      "snippet": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. — Scott Aaronson Tags: mathematics , llms , ai , generative-ai",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "c0d5f397bbbf11a8",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "New Report From Open Knowledge Foundation and Wikimedia Foundation: “Safeguarding the Digital Future: Recognizing Open Knowledge Systems as Critical Digital Infrastructure”",
+      "url": "https://www.infodocket.com/2026/11/25/new-report-from-open-knowledge-foundation-safeguarding-the-digital-future-recognizing-open-knowledge-systems-as-critical-digital-infrastructure/",
+      "publishedAt": "2026-11-25T15:34:38.000Z",
+      "snippet": "From the OKFN and Wikimedia Foundation: This resource was produced by the Open Knowledge Foundation (OKFN) and the Global Advocacy team from the Wikimedia Foundation (WMF) with the aim of influencing public policies around the globe. The policy report calls for governments to formally recognise, and protect eligible OKSs with CDI status.This resource was produced […] The post New Report From Open Knowledge Foundation and Wikimedia Foundation: “Safeguarding the Digital Future: Recognizing Open Knowledge Systems as Critical Digital Infrastructure” appeared first on Library Journal infoDOCKET .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "a77ed35331854774",
+      "domain": "publishing",
+      "source": "doaj_blog",
+      "title": "DOAJ and FECYT collaborate to support open access journals published in Spain",
+      "url": "https://blog.doaj.org/2026/11/25/doaj-and-fecyt-collaborate-to-support-open-access-journals-published-in-spain/",
+      "publishedAt": "2026-11-25T04:51:40.000Z",
+      "snippet": "DOAJ and the Spanish Foundation for Science and Technology (FECYT) are collaborating to support open access journals in Spain. Through financial backing, dedicated workshops, and shared metadata standards, the partnership aims to elevate editorial practices and enhance the international reach of Spanish publications. DOAJ and the Spanish Foundation for Science and Technology (FECYT) are working...",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "71b6787f7c1ae0f9",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Three LLM inflection points in twelve months",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "publishedAt": "2026-11-24T23:02:07.000Z",
+      "snippet": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, November 24th 2026, is the one year anniversary of the release of Claude Opus 4.5 . With hindsight, this was a consequential model. In the Opus 4.5 announcement, Anthropic said: Testers noted that Claude Opus 4.5 handles ambiguity and reasons about tradeoffs without hand-holding. They told us that, when pointed at a complex, multi-system bug, Opus 4.5 figures out the fix. They said that tasks that were near-impossible for Sonnet 4.5 just a few weeks ago are now within reach. This held up. Claude Code was 9 months old at that point, having been introduced alongside Claude 3.7 Sonnet on February 24th, 2025. Opus 4.5 was the first model I had used with Claude Code where the default result was generally the right thing. I hadn't been using Claude Code as a daily driver because it didn't feel reliable enough - I had to correct it often enough that it didn't feel like a clear accelerant. The new Opus changed that. For most of the coding problems I faced on a daily basis, Opus would get them right . It was clearly faster than working through the problems myself. Also in November, OpenAI released GPT-5.1 Instant, GPT-5.1 Thinking, GPT-5.1-Codex, and GPT-5.1-Codex-Max. These had a similar effect on their Codex coding agent: it became reliably useful for many of my coding tasks. The timing was convenient, because the December holidays were upon us. A lot of people, myself included, spent December tinkering with these new tools to see what they could do. By January we were ready to use them for our actual work.…",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "74166f21e4e972e1",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+      "publishedAt": "2026-11-24T16:53:59.000Z",
+      "snippet": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library . It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicted that it would prove its hypothesis if examined and, in the end, it did. Not only that, but this new source turns out to be a major find on its own that will be of significant interest to both Canadian and fur trade historians. Here's the digitized sketchbook . Astra found a diary reference reference to a visit by the vicomte de Chabot dated five days before a date mentioned in the sketchbook at a nearby river, and suggested that Chabot's journal of his travels (only available by order from Cleveland State University) might confirm that the sketchbook was his work. Are historians due for a round of Deep Blue ? Mark thinks it will be mild: But if the experience of mathematics is any guide, we can also anticipate that sometime next spring or summer we’ll face a sort of crisis of confidence as we struggle to understand how to respond to agentic systems that can do things human historians cannot. To be fair, that crisis will almost certainly be less profound for us than it is for math. The problem in mathematics, of course, is that solving hard math problems was the whole game. Historians, on the other hand, constantly reinterpret the past in light of an evolving present; we don’t chase a single universal truth. We also (in the ideal at least) write books and articles that are closer to works of philosophy and literature than they are to scientific tracts. Humanity is thus something of a requirement for the production of historical literature.…",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "3ed4671f6622d059",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+      "publishedAt": "2026-11-23T23:40:49.000Z",
+      "snippet": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count. This is the second mention of looped transformers I've seen in the past week - the first was Inkling 2 Mini from Thinking Machines Lab on November 20th, who said: Inkling 2 Mini is a looped transformer, running the middle layers of the model three times for every token. This allows the model to apply more reasoning and reach the right answer with fewer tokens, especially on tasks such as agentic coding that depend on reasoning quality. GLM 5.4 is not yet available as open weights: We plan to open-source the model weights responsibly after completing necessary safety hardening. I tried it out using the Z.ai API, for which I had to sign up for their Coding Plan subscription because 5.4 cannot currently be accessed through the regular API. It turns out both coding plan and regular API share the same OpenAI-compatible Responses API (at https://api.z.ai/api/v1 ), and the API key for the coding plan worked with that and gave me access to the new model. I built a llm-glm plugin , then realized that llm-zai by Tommy Hughes already exists! I've shipped mine purely because llm-zai doesn't yet support the new model, but I'll likely retire mine once that plugin catches up. Here are pelicans for GLM-5.4 on low, high, and max. This is the max one: I realized I never ran pelicans for GLM-5.3, so here those are for the same effort levels. They look similar in quality to 5.4. It's interesting how GLM 5.1 and GLM 5.2 produced radically different pelicans from other models.…",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "99e2a31b526aca7d",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Be Thankful for What You’ve Got",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/23/be-thankful-for-what-youve-got/",
+      "publishedAt": "2026-11-23T10:30:49.000Z",
+      "snippet": "We are out of office for the US holiday, and to make up for it, we offer a fantastic cover of a classic soul song. The post Be Thankful for What You’ve Got appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "9a8649b24a91a76c",
+      "domain": "publishing",
+      "source": "doaj_blog",
+      "title": "Choosing a suitable taxonomy for a global index",
+      "url": "https://blog.doaj.org/2026/11/23/choosing-a-suitable-taxonomy-for-a-global-index/",
+      "publishedAt": "2026-11-23T04:07:32.000Z",
+      "snippet": "DOAJ is adopting a new subject classification system for its journals to better meet the needs of its diverse user community; better represent the 23,000 journals indexed; and improve discoverability, usability, and accessibility of the journals and their metadata. Information management consultant Amanda Stevens is helping them evaluate options, select a new taxonomy, and migrate...",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "63016e4c81b89fe4",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/20/ai-training-is-copyright-infringement-what-publishers-need-to-know-about-thomson-reuters-v-ross-intelligence/",
+      "publishedAt": "2026-11-20T10:30:24.000Z",
+      "snippet": "[T]he Third Circuit’s opinion supports the position that the more the AI is marketed as solving research challenges, the less transformative it becomes with respect to STM content. The post AI Training is Copyright Infringement: What Publishers Need to Know about Thomson Reuters v ROSS Intelligence appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "81fea424513dd3f9",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Guest Post — Building a Taxonomy of Bots",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/19/guest-post-building-a-taxonomy-of-bots/",
+      "publishedAt": "2026-11-19T10:30:59.000Z",
+      "snippet": "To tame the bots hitting scholarly platforms, we must first name them. Today’s post proposes a bot taxonomy to support the community’s need to measure robotic traffic. The post Guest Post — Building a Taxonomy of Bots appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "9edfc8bf861cdcec",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Guest Post — African Knowledge Production in the Global North: The African Journals Initiative",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/18/guest-post-african-knowledge-production-in-the-global-north-the-african-journals-initiative/",
+      "publishedAt": "2026-11-18T10:30:32.000Z",
+      "snippet": "Today's guest post shares personal experiences with scholarly publishing in Africa from a recent graduate in publishing studies. The post Guest Post — African Knowledge Production in the Global North: The African Journals Initiative appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "2320f244a19b1498",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Just-in-Time Synthesis: A New Approach to an Old Genre",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/17/just-in-time-synthesis/",
+      "publishedAt": "2026-11-17T10:30:59.000Z",
+      "snippet": "A commissioned review article and a just-in-time generated overview answer the same reader need; what differs is how each is made and whether a reader can tell enough about it to trust it.​​​​ The post Just-in-Time Synthesis: A New Approach to an Old Genre appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "24f3c90f5bccf4c7",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Guest Post — Beyond the Download: What Counts as Scholarly Content Use in the Age of AI?",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/16/guest-post-beyond-the-download-what-counts-as-scholarly-content-use-in-the-age-of-ai/",
+      "publishedAt": "2026-11-16T10:30:27.000Z",
+      "snippet": "New usage metrics are needed to represent AI assistants intermediating researchers and content. What should count, and what can those numbers tell us about the value of research? The post Guest Post — Beyond the Download: What Counts as Scholarly Content Use in the Age of AI? appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "44a5caceea4a4ca9",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "The Anatomy of “Harm”: An Interview with IFRRO CEO Anita Huss-Ekerhult on AI and Copyright",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/13/the-anatomy-of-harm-an-interview-with-ifrro-ceo-anita-huss-ekerhult-on-ai-and-copyright/",
+      "publishedAt": "2026-11-13T10:30:53.000Z",
+      "snippet": "Across different creative sectors, existing studies point to measurable and, in some cases, already quantified economic and commercial harm. At the same time, a market for AI licensing is already an established and growing commercial reality and this is continually undermined by unauthorized use. The post The Anatomy of “Harm”: An Interview with IFRRO CEO Anita Huss-Ekerhult on AI and Copyright appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "4caf424c6c76b679",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Digital Humanities Research Infrastructures: An Interview with Barbara McGillivray",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/12/digital-humanities-research-infrastructures-an-interview-with-barbara-mcgillivray/",
+      "publishedAt": "2026-11-12T10:30:39.000Z",
+      "snippet": "An interview with Barbara McGillivray about the Journal of Open Humanities Data, which “features peer reviewed publications describing humanities data or techniques with high potential for reuse.” The post Digital Humanities Research Infrastructures: An Interview with Barbara McGillivray appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "31ca96914b14ad04",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Guest Post — The Hidden Work of Integrating Scholarly Publishing",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/11/guest-post-the-hidden-work-of-integrating-scholarly-publishing/",
+      "publishedAt": "2026-11-11T10:30:17.000Z",
+      "snippet": "As scholarly publishing becomes increasingly interconnected, are we paying enough attention to its operational sustainability? The post Guest Post — The Hidden Work of Integrating Scholarly Publishing appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "4429958d1ecf3749",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Libraries, Publishers, and the Users We Both Serve",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/10/ai-and-the-users-we-serve/",
+      "publishedAt": "2026-11-10T10:30:34.000Z",
+      "snippet": "Libraries and publishers can claim agency in the AI age by once again investigating and deeply understanding how our users work. The post Libraries, Publishers, and the Users We Both Serve appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "b6ec28e802d2baf9",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Guest Post — We Have Enough Declarations. Now What? A Critique from Inside Diamond OA",
+      "url": "https://scholarlykitchen.sspnet.org/2026/11/09/guest-post-we-have-enough-declarations-now-what-a-critique-from-inside-diamond-oa/",
+      "publishedAt": "2026-11-09T10:30:54.000Z",
+      "snippet": "The Diamond OA community has built a declaration machine that runs in parallel with the under-resourced publishing machine it claims to serve, and the gap between them grows wider with every new communiqué. The post Guest Post — We Have Enough Declarations. Now What? A Critique from Inside Diamond OA appeared first on The Scholarly Kitchen .",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "db76bbf6df27b69a",
+      "domain": "publishing",
+      "source": "google_news_retraction",
+      "title": "青海一高校教师论文被同事两次冒用，校方通报：李某某等4人学术不端，已处理",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjMHZwdUJjbV82RzVHVUZuUjZWR2ZPU0VpQXZFZ3licUMzOFRINkdLa0hRTEpFcUxZV19vNmxpMU92SFVJTHAzTTR0ZURvdGRlVTVXZzFR?oc=5",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "snippet": "青海一高校教师论文被同事两次冒用，校方通报：李某某等4人学术不端，已处理 wap.xinmin.cn",
+      "score": 4,
+      "tags": []
+    },
+    {
+      "id": "81ada4a5277f3fad",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "publishedAt": null,
+      "snippet": "The official NGINX Open Source repository. [C] 119 stars today",
+      "score": 4,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "d96d67a4929c0335",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "publishedAt": null,
+      "snippet": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference [C++] 128 stars today",
+      "score": 4,
+      "tags": [
+        "stars"
+      ]
+    }
+  ]
+}
