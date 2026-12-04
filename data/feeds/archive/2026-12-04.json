@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T22:12:05.856Z",
+  "generatedAt": "2026-12-04T05:25:11.830Z",
   "counts": {
-    "raw": 271,
-    "deduped": 267,
-    "kept": 267
+    "raw": 276,
+    "deduped": 273,
+    "kept": 273
   },
   "sources": [
     {
       "key": "hackernews",
       "ok": true,
       "status": 200,
-      "count": 24,
+      "count": 23,
       "error": null,
-      "ms": 475
+      "ms": 323
     },
     {
       "key": "show_hn",
@@ -21,7 +21,7 @@
       "status": 200,
       "count": 10,
       "error": null,
-      "ms": 1263
+      "ms": 1179
     },
     {
       "key": "lobsters",
@@ -29,7 +29,7 @@
       "status": 200,
       "count": 25,
       "error": null,
-      "ms": 1388
+      "ms": 1469
     },
     {
       "key": "github_trending",
@@ -37,7 +37,7 @@
       "status": 200,
       "count": 16,
       "error": null,
-      "ms": 2642
+      "ms": 2377
     },
     {
       "key": "simonwillison",
@@ -45,7 +45,7 @@
       "status": 200,
       "count": 30,
       "error": null,
-      "ms": 1129
+      "ms": 1104
     },
     {
       "key": "google_news_ai",
@@ -53,7 +53,7 @@
       "status": 200,
       "count": 15,
       "error": null,
-      "ms": 1678
+      "ms": 1649
     },
     {
       "key": "google_news_ai_zh",
@@ -61,7 +61,7 @@
       "status": 200,
       "count": 10,
       "error": null,
-      "ms": 1372
+      "ms": 1392
     },
     {
       "key": "google_news_onhold",
@@ -69,7 +69,7 @@
       "status": 200,
       "count": 5,
       "error": null,
-      "ms": 1236
+      "ms": 1267
     },
     {
       "key": "google_news_retraction",
@@ -77,7 +77,7 @@
       "status": 200,
       "count": 3,
       "error": null,
-      "ms": 1228
+      "ms": 1190
     },
     {
       "key": "infodocket",
@@ -85,7 +85,7 @@
       "status": 200,
       "count": 10,
       "error": null,
-      "ms": 1488
+      "ms": 1274
     },
     {
       "key": "scholarly_kitchen",
@@ -93,7 +93,7 @@
       "status": 200,
       "count": 15,
       "error": null,
-      "ms": 1229
+      "ms": 1116
     },
     {
       "key": "retraction_watch",
@@ -101,15 +101,15 @@
       "status": 200,
       "count": 10,
       "error": null,
-      "ms": 1149
+      "ms": 1110
     },
     {
       "key": "doaj_added",
       "ok": true,
       "status": 200,
-      "count": 68,
+      "count": 73,
       "error": null,
-      "ms": 1882
+      "ms": 1975
     },
     {
       "key": "doaj_blog",
@@ -117,7 +117,7 @@
       "status": 200,
       "count": 3,
       "error": null,
-      "ms": 2039
+      "ms": 2165
     },
     {
       "key": "stm_assoc",
@@ -125,7 +125,7 @@
       "status": 200,
       "count": 2,
       "error": null,
-      "ms": 1638
+      "ms": 1882
     },
     {
       "key": "openai_news",
@@ -133,7 +133,7 @@
       "status": 200,
       "count": 8,
       "error": null,
-      "ms": 1144
+      "ms": 1120
     },
     {
       "key": "deepmind_blog",
@@ -141,7 +141,7 @@
       "status": 200,
       "count": 4,
       "error": null,
-      "ms": 1201
+      "ms": 1115
     },
     {
       "key": "hf_blog",
@@ -149,7 +149,7 @@
       "status": 200,
       "count": 6,
       "error": null,
-      "ms": 1175
+      "ms": 1135
     },
     {
       "key": "deepseek_models",
@@ -157,15 +157,15 @@
       "status": 200,
       "count": 0,
       "error": null,
-      "ms": 1053
+      "ms": 1061
     },
     {
       "key": "deepseek_status",
       "ok": true,
       "status": 200,
-      "count": 2,
+      "count": 3,
       "error": null,
-      "ms": 1984
+      "ms": 1998
     },
     {
       "key": "github_changelog",
@@ -173,10 +173,36 @@
       "status": 200,
       "count": 5,
       "error": null,
-      "ms": 1256
+      "ms": 1131
     }
   ],
   "items": [
+    {
+      "id": "7a5c5411eecb9fc8",
+      "domain": "ai",
+      "source": "deepseek_status",
+      "title": "DeepSeek 网页/Chat 性能下降（DeepSeek Web/Chat Degraded Performance）",
+      "url": "https://status.deepseek.com/incidents/7337214859312",
+      "publishedAt": "2026-12-03T22:28:17.000Z",
+      "snippet": "Status: Resolved 本次问题已解决，服务已恢复。 The incident has been resolved and service has been restored. Affected components: 对话服务(Chatservice)",
+      "score": 8,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "386e2480a92021ff",
+      "domain": "publishing",
+      "source": "retraction_watch",
+      "title": "Group gets second retraction of work on cardiac stem cell therapy",
+      "url": "https://retractionwatch.com/2026/12/03/second-retraction-cardiac-stem-cell-therapy/",
+      "publishedAt": "2026-12-03T21:14:27.000Z",
+      "snippet": "A BMC journal has retracted a study that appeared to show the benefits of cardiac stem cell therapy. The move comes over a year after a scientific sleuth first raised concerns about the study’s medical interventions and data discrepancies — and just months after some of the same authors had another paper retracted. The 2023 … Continue reading Group gets second retraction of work on cardiac stem cell therapy",
+      "score": 8,
+      "tags": [
+        "retraction"
+      ]
+    },
     {
       "id": "3deb104ec62e03db",
       "domain": "ai",
@@ -205,6 +231,59 @@
       ]
     },
     {
+      "id": "1f37f191d24cb501",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "《股市简讯》中国AI模型商智谱劲扬13.8%，跟随MiniMax和Anthropic的强势",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zM1BseWFfUmxqeHhvajVoQ0ZMd284eGJfQ05QRFFhb3BXdW5ranVxaVZTdXh2M1diNTZ4ZC1Xb3lEWl9lYVNScGstTWh1TEVUUVdWNjZZbVgwTEJTNlVkRW1RWElWRGtvcmwybVNoOWZoVDhSOGxSOA?oc=5",
+      "publishedAt": "2026-12-04T01:46:00.000Z",
+      "snippet": "《股市简讯》中国AI模型商智谱劲扬13.8%，跟随MiniMax和Anthropic的强势 TradingView",
+      "score": 7,
+      "tags": [
+        "anthropic",
+        "智谱"
+      ]
+    },
+    {
+      "id": "2520856c68adbee6",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "publishedAt": "2026-12-04T01:29:34.000Z",
+      "snippet": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
+      "score": 7,
+      "tags": [
+        "copilot"
+      ]
+    },
+    {
+      "id": "707b979c6447e08a",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "snippet": "",
+      "score": 7,
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "fed64682694bb810",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "publishedAt": "2026-12-03T23:47:58.000Z",
+      "snippet": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
+      "score": 7,
+      "tags": [
+        "copilot"
+      ]
+    },
+    {
       "id": "329cf3e5d618c485",
       "domain": "github",
       "source": "github_changelog",
@@ -215,6 +294,32 @@
       "score": 7,
       "tags": [
         "copilot"
+      ]
+    },
+    {
+      "id": "d61127cfed3bb536",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+      "publishedAt": "2026-12-03T19:21:28.000Z",
+      "snippet": "Comments",
+      "score": 7,
+      "tags": [
+        "library"
+      ]
+    },
+    {
+      "id": "9e90cb279c3ab421",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "publishedAt": "2026-12-03T19:04:57.000Z",
+      "snippet": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
+      "score": 7,
+      "tags": [
+        "release"
       ]
     },
     {
@@ -237,7 +342,7 @@
       "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
       "url": "https://arktype.io/docs/blog/3.0",
       "publishedAt": "2026-12-03T17:15:40.000Z",
-      "snippet": "ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompilation process that fully leverages the capabilities of our set-theoretic type system to output JS that is 15x faster to validate, 21x smaller and 63x quicker to start than Zod 4. in our internal tests, agents have generally been successful in one shotting a migration, so testing it out on a branch is cheap! would love to hear your thoughts and answer any questions.",
+      "snippet": "ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompilation process that fully leverages the capabilities of our set-theoretic type system to output JS that is 15x faster to validate, 21x smaller and 63x quicker to start than Zod 4. in our internal tests, agents have generally been successful in one shotting a migration, so testing it out on a branch is cheap! would love to hear your thoughts and answer any questions. thanks, David",
       "score": 7,
       "tags": [
         "library",
@@ -256,20 +361,6 @@
       "tags": [
         "anthropic",
         "claude"
-      ]
-    },
-    {
-      "id": "d1168dae89a49811",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "港股大模型概念短线走高，MINIMAX涨逾15%，智谱涨逾5%",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91dkwxMHRIbU11cy0yeWttcDI2TURMdzdZVi1jeS1LTno2YWl6OC1aemNSSFR5N3J4ZUJ3Ul9HREdRbGhpcmlXdlk3eUJLeGxKZTdXNFBQNjlTb0FqWEVSNkZwbw?oc=5",
-      "publishedAt": "2026-12-03T14:36:31.000Z",
-      "snippet": "港股大模型概念短线走高，MINIMAX涨逾15%，智谱涨逾5% 东方财富",
-      "score": 7,
-      "tags": [
-        "智谱",
-        "大模型"
       ]
     },
     {
@@ -307,20 +398,6 @@
       "snippet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "score": 7,
       "tags": []
-    },
-    {
-      "id": "374a62d121ebc5ea",
-      "domain": "vibe_coding",
-      "source": "show_hn",
-      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-      "url": "https://github.com/dellarb/registreasy",
-      "publishedAt": "2026-12-03T04:53:34.000Z",
-      "snippet": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup.",
-      "score": 7,
-      "tags": [
-        "cli",
-        "show hn"
-      ]
     },
     {
       "id": "acf7f483d482a221",
@@ -386,6 +463,168 @@
       "tags": [
         "deepseek"
       ]
+    },
+    {
+      "id": "cb55eb60ea383c8d",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "实测 MiniMax M4，国产大模型的反围剿",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeXNnLXhac1c5bERpWGVDWTMybFhJR3FPekJnU1loazBiUGZZOXJRS1V0LXhaUGZWYXRnaHhkb25mWWZ5ck9kamU2eGptN2ZLamJQQjFSaXpWVDZKb2ZHbDRKOFg5VFRrMnoxc2xJYmltRXVWUC14NURNcmJ0LXpYZmFBbW1lcGdLZVBNVg?oc=5",
+      "publishedAt": "2026-12-04T04:45:27.000Z",
+      "snippet": "实测 MiniMax M4，国产大模型的反围剿 Sohu",
+      "score": 6,
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "65630e539f30b802",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "publishedAt": "2026-12-04T04:33:51.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "b35fd6de9a17f655",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of Social Sciences and Humanities Research in Asia (JSHRA) (2774-1044, 2822-0986)",
+      "url": "https://doaj.org/toc/2822-0986?rss=",
+      "publishedAt": "2026-12-04T03:22:07.000Z",
+      "snippet": "Published by Prince of Songklay University Added to DOAJ on 4 Dec 2026 LCC Subject Category: Social Sciences",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "7c246e28456e5ed6",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Mistral Previews Crashtral Model for Vehicle Crash Simulation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDU3VFFIY2U3ZHptbGVDejFVZjJwUFVBZG1ZZ1J1RzYySVo1YUxyNVlpY0tkZ2NuSmJFM3pqQjR4OU12LVdTcm9CdjI3WTNGeEIyMXN3TFphSHhfSXdGQ0NCcHA3Qjl5ejR2U1hIRlVrb1FGcVlZaXBjeHFFSklfY3ROa0J4dw?oc=5",
+      "publishedAt": "2026-12-04T03:20:32.000Z",
+      "snippet": "Mistral Previews Crashtral Model for Vehicle Crash Simulation CASRAI",
+      "score": 6,
+      "tags": [
+        "mistral"
+      ]
+    },
+    {
+      "id": "e6a51595e642cfbb",
+      "domain": "github",
+      "source": "github_changelog",
+      "title": "Pull request Overview updates for comments and reviews",
+      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+      "publishedAt": "2026-12-04T00:30:02.000Z",
+      "snippet": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "e9feffab6e1cd008",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "publishedAt": "2026-12-04T00:23:05.000Z",
+      "snippet": "",
+      "score": 6,
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "id": "6a18d11961681168",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "publishedAt": "2026-12-03T23:59:21.000Z",
+      "snippet": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "d4bfc8eb1503a50c",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "IJIR (Indonesian Journal of International Relations) (2657-165X, 2548-4109)",
+      "url": "https://doaj.org/toc/2548-4109?rss=",
+      "publishedAt": "2026-12-03T23:49:19.000Z",
+      "snippet": "Published by Asosiasi Ilmu Hubungan Internasional Indonesia Added to DOAJ on 3 Dec 2026 LCC Subject Category: Political science: International relations",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "c8daffb967ed37bb",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Global South Review (2685-7782, 2685-7790)",
+      "url": "https://doaj.org/toc/2685-7790?rss=",
+      "publishedAt": "2026-12-03T23:39:41.000Z",
+      "snippet": "Published by Institute of International Studies (IIS) Added to DOAJ on 3 Dec 2026 LCC Subject Category: Political science: International relations",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "4649a03e571dd043",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Agrár- és Környezetjog (3058-0447, 1788-6171)",
+      "url": "https://doaj.org/toc/1788-6171?rss=",
+      "publishedAt": "2026-12-03T23:35:24.000Z",
+      "snippet": "Published by Faculty of Law of the University of Miskolc in CEDR - Hungarian Association of Agricultural Law Added to DOAJ on 3 Dec 2026 LCC Subject Category: Agriculture | Law: Law in general. Comparative and uniform law. Jurisprudence: Comparative law. International uniform law: Environmental law",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "4c36eb37d36a5424",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "国产大模型出海：流量已经到手，钱呢？",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VdGI2U2xTbkIxRFEzdEFUbTJLWDhLTi0xUmlMOWRWWWQxbC1halhiT2dIWGZ0WTdNUnl6c3RvLURkLUNpWkQzaTVIWHlMdlJvTi1GLUFFSVdEMFlEVU84NU5lZw?oc=5",
+      "publishedAt": "2026-12-03T23:11:13.000Z",
+      "snippet": "国产大模型出海：流量已经到手，钱呢？ 东方财富",
+      "score": 6,
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "27f6f574a6461ee1",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Przegląd Psychologiczny (0048-5675)",
+      "url": "https://doaj.org/toc/0048-5675?rss=",
+      "publishedAt": "2026-12-03T23:10:41.000Z",
+      "snippet": "Published by Wydawnictwo Uniwersytetu Warmińsko-Mazurskiego w Olsztynie in Polskie Towarzystwo Psychologiczne Added to DOAJ on 3 Dec 2026 LCC Subject Category: Philosophy. Psychology. Religion: Psychology",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "5668df1f42e7605e",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "publishedAt": "2026-12-03T22:42:18.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "9995811396b1dec4",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "publishedAt": "2026-12-03T22:33:57.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
     },
     {
       "id": "d4adb5a24faf01a2",
@@ -478,36 +717,12 @@
       "tags": []
     },
     {
-      "id": "7fb9de086e11b26d",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "MiniMax M4 vs Claude Opus 5.5: Price and Benchmarks",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aTjhyaDNOMEplNmlrTlJyc2ZmZHdiRGE5WDlLVnFHZER3UlJKSFo1azlzMXRnVjlLTnlOaEswZXZERVk2SFAwWEtnUWlkV1JMQzZBNE40Y0pKOXN3TWFjU3pmY1N5UngxV2diNg?oc=5",
-      "publishedAt": "2026-12-03T17:57:27.000Z",
-      "snippet": "MiniMax M4 vs Claude Opus 5.5: Price and Benchmarks OrcaRouter",
-      "score": 6,
-      "tags": [
-        "claude"
-      ]
-    },
-    {
       "id": "248509d7bcad9de8",
       "domain": "vibe_coding",
       "source": "lobsters",
       "title": "A Correctness Approach for Modern Systems Software",
       "url": "https://brooker.co.za/blog/2026/11/30/correctness",
       "publishedAt": "2026-12-03T17:31:16.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "a0d6628e53911ffb",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "2027 Gem Fellowship: Applications are Open",
-      "url": "https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/",
-      "publishedAt": "2026-12-03T17:22:52.000Z",
       "snippet": "Comments",
       "score": 6,
       "tags": []
@@ -520,17 +735,6 @@
       "url": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
       "publishedAt": "2026-12-03T17:15:25.000Z",
       "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "6d2f1d10273edf62",
-      "domain": "github",
-      "source": "github_changelog",
-      "title": "SHA-256 Git repositories are now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "publishedAt": "2026-12-03T17:11:20.000Z",
-      "snippet": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
       "score": 6,
       "tags": []
     },
@@ -627,19 +831,6 @@
       "tags": []
     },
     {
-      "id": "501d9f5bdfed0140",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkVpYWdiZmhXX2kzZDIxdkFpRkg1eVowLUVlam9PUnRmZjFWYms1dWNpLXkyRC14Z1hOTExJUnBDb09NX25UMkt6clF6QzdPSGZQVTh0Ri04WnUyeTMtR3YtMTZZcmhHSkk5NEI2dVE5NFlDRVRNZHZ3V2tIWUdETHZ5VloxbUltRkpCWW90QjVZMDdlMTBUamgwTFpDMzBGeDJwbnlSTHE?oc=5",
-      "publishedAt": "2026-12-03T14:27:00.000Z",
-      "snippet": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model WSJ",
-      "score": 6,
-      "tags": [
-        "mistral"
-      ]
-    },
-    {
       "id": "5010623a77c86f0a",
       "domain": "vibe_coding",
       "source": "show_hn",
@@ -723,6 +914,19 @@
       "tags": []
     },
     {
+      "id": "f0905b1cbcc505b9",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Anthropic Training Delayed 6+ Weeks: What Experts Say",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEMzWm1TNjRuVHl5aGlMelhoVU1LeFpvaVdaVGREcU5TcXZPYWZubmtKVTNJbFRvLWtzbEhkdjA0M0gwNnJ3LVJZRVR4SUUtVXk2SzRpM1hZTlpONDBWdUtFa2V5YzVMVDJWX0ZLQVlWVmo4d0RfaHFqWTRtZTNGc0dxVnFIcTV5WXQ3aVowZXA3YnpGS0NpTUM4R2ZkTjVETVE?oc=5",
+      "publishedAt": "2026-12-03T12:36:41.000Z",
+      "snippet": "Anthropic Training Delayed 6+ Weeks: What Experts Say shattered.io",
+      "score": 6,
+      "tags": [
+        "anthropic"
+      ]
+    },
+    {
       "id": "b196dda3a37c53fe",
       "domain": "vibe_coding",
       "source": "lobsters",
@@ -765,32 +969,6 @@
       "snippet": "Conversations about artificial intelligence, research integrity, peer review, open access, and publishing infrastructure often appear to be happening separately. Yet, when viewed together, they reveal something more connected. The post The Questions That Defined Scholarly Communication in 2026, and The Ones We Carry into 2027 appeared first on The Scholarly Kitchen .",
       "score": 6,
       "tags": []
-    },
-    {
-      "id": "97ce69a2ef3fe602",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "千问办公登顶，办公Agent跑出“第二主战场”",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkeW84QmlLQjFPa2ZrdmJmaHhwSUx3TGtueV9ldVNqYW1vSFA4cDJYTDdrUzl3d1JmVklzbWgxWFlULXVtVk1RenVTNGk?oc=5",
-      "publishedAt": "2026-12-03T09:41:49.000Z",
-      "snippet": "千问办公登顶，办公Agent跑出“第二主战场” 凤凰网科技",
-      "score": 6,
-      "tags": [
-        "千问"
-      ]
-    },
-    {
-      "id": "bf9eab63284e1f79",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "SlowMist Finds Fake Qwen Model on Ollama Concealing Malware",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmZnVHc5SXBXS21kbUhxR3NJYnJOamVZMjlvRXZ3SXdYd25Ua1AtenpzMWtSX3Y4YjJRR29KdTd5SW5qSW9tRjNMZEZtU1RBajFSNXN0VjIzSTBLRk55R0pkejVVSkk3c1hUa002ZUJqdklhWWtPTnBZM0QwbjdybmhaLUcwR0x5dnprT0JvNm91VmxldmFpNzFDMGxjTm5TWnR3ZzRlelkzRU5JN2ZULXVkOUJ4aE80MDl3WEJkaw?oc=5",
-      "publishedAt": "2026-12-03T08:35:49.000Z",
-      "snippet": "SlowMist Finds Fake Qwen Model on Ollama Concealing Malware TradingView",
-      "score": 6,
-      "tags": [
-        "qwen"
-      ]
     },
     {
       "id": "235b5a045f28a547",
@@ -839,19 +1017,6 @@
       "tags": []
     },
     {
-      "id": "b1fb73919575aea9",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "腾讯加码力推混元HY4：外部模型额度压至10%，2027全员默认混元",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RNVBpcTBmR2p3N3R0MzZ1eFVSeDNhc0toYmNmSU5najFja3NKQ200R2pjbzhZVW5JNmFFV0FUdGQ1OE9UMjhiWg?oc=5",
-      "publishedAt": "2026-12-03T07:48:16.000Z",
-      "snippet": "腾讯加码力推混元HY4：外部模型额度压至10%，2027全员默认混元 财联社",
-      "score": 6,
-      "tags": [
-        "混元"
-      ]
-    },
-    {
       "id": "c8adea526030c8ce",
       "domain": "publishing",
       "source": "doaj_added",
@@ -863,128 +1028,17 @@
       "tags": []
     },
     {
-      "id": "9de17495d12a47ae",
+      "id": "374a62d121ebc5ea",
       "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "Proof-Oriented Programming in Verus vs. Lean",
-      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-      "publishedAt": "2026-12-03T05:08:23.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "d6e3af2188d0664b",
-      "domain": "ai",
-      "source": "simonwillison",
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "publishedAt": "2026-12-03T05:06:41.000Z",
-      "snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "6133c0663f33c663",
-      "domain": "ai",
-      "source": "hf_blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "publishedAt": "2026-12-03T05:01:31.000Z",
-      "snippet": "",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "00126c2abc88955b",
-      "domain": "publishing",
-      "source": "infodocket",
-      "title": "Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027",
-      "url": "https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/",
-      "publishedAt": "2026-12-03T04:20:00.000Z",
-      "snippet": "From the Ingram Content Group Release: Ingram Industries today confirmed that it is exploring the sale of Ingram Content Group (“Ingram”), a global leader in book wholesaling, print-on-demand, distribution, and digital services for the publishing industry. The process is targeted to be completed in the second half of 2027. Ingram Content Group is on solid […] The post Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027 appeared first on Library Journal infoDOCKET .",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "a641443d01e6772b",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
-      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-      "publishedAt": "2026-12-03T03:49:09.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "5789905690a287e4",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "HTML esoterica - en-GB vs en_GB",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-      "publishedAt": "2026-12-03T02:49:30.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "4d40d64fc742df64",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "A Collision for 38-Step SHA-256",
-      "url": "https://eprint.iacr.org/2026/2913",
-      "publishedAt": "2026-12-03T01:33:01.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "280b51e2599d1417",
-      "domain": "ai",
-      "source": "simonwillison",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "publishedAt": "2026-12-02T23:59:03.000Z",
-      "snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "2c3d52d137e8592c",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "NixOS specialisations",
-      "url": "https://nobe4.fr/posts/nixos-specialisations/",
-      "publishedAt": "2026-12-02T22:38:34.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "35a4a0c48f0b5ca8",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "publishedAt": "2026-12-02T22:25:01.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "57fe2960deb87ff3",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "publishedAt": "2026-12-02T20:28:54.000Z",
-      "snippet": "",
+      "source": "show_hn",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "url": "https://github.com/dellarb/registreasy",
+      "publishedAt": "2026-12-03T04:53:34.000Z",
+      "snippet": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup.",
       "score": 6,
       "tags": [
-        "openai",
-        "anthropic",
-        "release"
+        "cli",
+        "show hn"
       ]
     },
     {
@@ -1069,32 +1123,6 @@
       "snippet": "For many researchers submitting their work to journals in 2026, peer review as we know it seems as old as science itself. But the truth, as is often the case, is much more complicated, as historian Melinda Baldwin recounts in In Referees We Trust?, published earlier this fall by MIT Press. And the reasons why … Continue reading The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin",
       "score": 6,
       "tags": []
-    },
-    {
-      "id": "53136d89ef4107cf",
-      "domain": "ai",
-      "source": "simonwillison",
-      "title": "datasette 1.0a45",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "publishedAt": "2026-12-01T00:04:32.000Z",
-      "snippet": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
-      "score": 6,
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "id": "ddeb044c2ceed521",
-      "domain": "ai",
-      "source": "hf_blog",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "publishedAt": "2026-11-30T22:15:02.000Z",
-      "snippet": "",
-      "score": 6,
-      "tags": [
-        "hugging face"
-      ]
     },
     {
       "id": "e079f3a28e0e1d93",
@@ -1192,26 +1220,13 @@
       ]
     },
     {
-      "id": "5da9f0667cdf81ce",
-      "domain": "publishing",
-      "source": "retraction_watch",
-      "title": "Weekend reads: Academy urges faster retractions; Spain’s ‘number 1’ emerging scientist loses papers; NIH asks if Fauci secretly wrote COVID paper",
-      "url": "https://retractionwatch.com/2026/11/21/weekend-reads-academy-urges-faster-retractions-spains-number-1-emerging-scientist-loses-papers-nih-asks-if-fauci-secretly-wrote-covid-paper/",
-      "publishedAt": "2026-11-21T11:00:00.000Z",
-      "snippet": "If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: In case you missed the news, the Hijacked Journal Checker now has more than 450 entries. The Retraction Watch Database has over 68,000 retractions. Our list of COVID-19 retractions … Continue reading Weekend reads: Academy urges faster retractions; Spain’s ‘number 1’ emerging scientist loses papers; NIH asks if Fauci secretly wrote COVID paper",
-      "score": 6,
-      "tags": [
-        "retraction"
-      ]
-    },
-    {
       "id": "3180a066bc8d1069",
       "domain": "github",
       "source": "github_trending",
       "title": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "publishedAt": null,
-      "snippet": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [Python] 1418 stars today",
+      "snippet": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [Python] 1422 stars today",
       "score": 6,
       "tags": [
         "stars"
@@ -1224,12 +1239,92 @@
       "title": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "publishedAt": null,
-      "snippet": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [HTML] 761 stars today",
+      "snippet": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [HTML] 759 stars today",
       "score": 6,
       "tags": [
         "copilot",
         "stars"
       ]
+    },
+    {
+      "id": "2a18391d1e9bbc1e",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "高端算力受限，国产模型如何逼近海外前沿？MiniMax发布开源旗舰M4",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxNmVQRUJqTWF0T1ZvM05LbnQyaWJwNGxXbzdyYmhkQmpRMld2VVBrTnVmYVFNN1FwX2FoVG1mcVU1Q3hOdV90QWFyVUg3ek1UUkNYM2lacW56TEtuaVE?oc=5",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "snippet": "高端算力受限，国产模型如何逼近海外前沿？MiniMax发布开源旗舰M4 上观新闻",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "9251b3b38eb2d76c",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publishedAt": "2026-12-04T02:12:12.000Z",
+      "snippet": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "c647f85a71641aca",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
+      "publishedAt": "2026-12-04T01:51:48.000Z",
+      "snippet": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap VentureBeat",
+      "score": 5,
+      "tags": [
+        "gemini",
+        "qwen"
+      ]
+    },
+    {
+      "id": "c03e51589550a8c1",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "publishedAt": "2026-12-04T00:55:48.000Z",
+      "snippet": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "ff35907bfd6b604b",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1MS2VWeTNROWtiQ1Bkc05VZHBfN3JaUEItQ1dpNEZ5NHNvTVRKeFJ1cFNkYUVfcmR6dWpUYVRaWUtVSUk?oc=5",
+      "publishedAt": "2026-12-04T00:24:25.000Z",
+      "snippet": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机 爱范儿",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "bc778538abe53b59",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "publishedAt": "2026-12-03T21:41:18.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "9d90edc82e4c97c0",
+      "domain": "github",
+      "source": "hackernews",
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "publishedAt": "2026-12-03T21:20:34.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
     },
     {
       "id": "b53474953b86ff01",
@@ -1257,13 +1352,24 @@
       ]
     },
     {
+      "id": "6353c07068859dc8",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "publishedAt": "2026-12-03T20:12:29.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
       "id": "2a885e337bdf8fa8",
       "domain": "vibe_coding",
       "source": "hackernews",
-      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+      "title": "Huang says he had security clearance but did not report his affair",
       "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
       "publishedAt": "2026-12-03T18:54:06.000Z",
-      "snippet": "",
+      "snippet": "https://archive.ph/6Yopp",
       "score": 5,
       "tags": []
     },
@@ -1280,17 +1386,6 @@
         "deepseek",
         "release"
       ]
-    },
-    {
-      "id": "5f0c7290203cea6a",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "MiniMax M4：2.74T 参数，每百万 token 仅需 0.80 美元",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0za0ttVGJTV3dZQjl0RHRWUm9IQ3FFVHhvdjZNY1dNQkwwdHhNZS1MaFNkSXhaQ3ZrZk1FeHdNb2t5by1tWVA1M0Vjb20zVzVIQ2o1YmxmTEhGRm82R05xaXZpYW9Udw?oc=5",
-      "publishedAt": "2026-12-03T18:22:40.000Z",
-      "snippet": "MiniMax M4：2.74T 参数，每百万 token 仅需 0.80 美元 OrcaRouter",
-      "score": 5,
-      "tags": []
     },
     {
       "id": "c82729e9e5e156ef",
@@ -1318,28 +1413,6 @@
       ]
     },
     {
-      "id": "253a9d089b98d40f",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "MiniMax发布M4 API，输入每百万token仅0.80美元，权重尚未放出",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGdPSjJmamw5UUh1eU9pWGtwQk9oS1FWYVBPUl9iZE1FMjNqT1lqbFFtc1BFMURJeWlEUTNBR2N2OXU2MWRhNEktMFdzdzdLNzl3V0JBZ1QwT2phSnVwOXNYRi16bHBQZFplSU5rbEJOdklXWFZHcThKbXVPbE1oX2dYRjRZek56VHhPVnpR?oc=5",
-      "publishedAt": "2026-12-03T17:50:19.000Z",
-      "snippet": "MiniMax发布M4 API，输入每百万token仅0.80美元，权重尚未放出 Pasquale Pillitteri",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "4f80497b028f0dff",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "MiniMax M4 对比 GLM-5.5：只有一个模型有价目表",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NU041cEgtM3NobVJNZ19WUHJpN2ZFNkROSFpELTh5MUJVSWY5VTQ4VVFkYy0tS2Y3RkF5b1h4dm1BTXdieGYtdWJfYjRjaTg3NzRERzlLbUJPYkR6eTFvTWZEcFBCc2FWcnc?oc=5",
-      "publishedAt": "2026-12-03T16:51:02.000Z",
-      "snippet": "MiniMax M4 对比 GLM-5.5：只有一个模型有价目表 OrcaRouter",
-      "score": 5,
-      "tags": []
-    },
-    {
       "id": "ea2e199437d0861c",
       "domain": "github",
       "source": "hackernews",
@@ -1354,7 +1427,7 @@
       "id": "fa860da4b2d490fc",
       "domain": "github",
       "source": "hackernews",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "publishedAt": "2026-12-03T15:52:34.000Z",
       "snippet": "",
@@ -1384,17 +1457,6 @@
       "tags": []
     },
     {
-      "id": "a199eb44cf23b6db",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "MiniMax、月之暗面开始招聘具身智能人才",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2U3cVpkTzV0dS1QbDV1blh5eGloNUs2Yl9lYV9PVVo5LTBtczFUQTdnYjBsXzlLX2tXejNLazN3dnJUZUdBUTk4NUFSSHVIa3ZkcE85aHh4Q1h4Y25GSjh5LUlFNmpCdXZaSGp1dVpsQ2psd1FwbFBqelBSMk1aZjBQZGttU292TWljdQ?oc=5",
-      "publishedAt": "2026-12-03T09:03:00.000Z",
-      "snippet": "MiniMax、月之暗面开始招聘具身智能人才 Sohu",
-      "score": 5,
-      "tags": []
-    },
-    {
       "id": "e2dcf235c2c2be5b",
       "domain": "ai",
       "source": "hackernews",
@@ -1406,46 +1468,90 @@
       "tags": []
     },
     {
-      "id": "32a664d98254f441",
+      "id": "d6e3af2188d0664b",
       "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "消息称MiniMax、月之暗面开始招聘具身智能人才",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xWTE1THcxLUwyd292Wm9VVENadlBndFhxTUY2ai1VX0dQbWhWUjkyUHlCSFd4Z3BQRzVZRVdxYXNtSVk5R2R2RjAwRlU?oc=5",
-      "publishedAt": "2026-12-03T07:35:11.000Z",
-      "snippet": "消息称MiniMax、月之暗面开始招聘具身智能人才 凤凰网科技",
+      "source": "simonwillison",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "publishedAt": "2026-12-03T05:06:41.000Z",
+      "snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
       "score": 5,
       "tags": []
     },
     {
-      "id": "08f2ab467783d3d6",
+      "id": "6133c0663f33c663",
+      "domain": "ai",
+      "source": "hf_blog",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "publishedAt": "2026-12-03T05:01:31.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "00126c2abc88955b",
+      "domain": "publishing",
+      "source": "infodocket",
+      "title": "Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027",
+      "url": "https://www.infodocket.com/2026/12/02/roundup-ingram-content-group-is-for-sale/",
+      "publishedAt": "2026-12-03T04:20:00.000Z",
+      "snippet": "From the Ingram Content Group Release: Ingram Industries today confirmed that it is exploring the sale of Ingram Content Group (“Ingram”), a global leader in book wholesaling, print-on-demand, distribution, and digital services for the publishing industry. The process is targeted to be completed in the second half of 2027. Ingram Content Group is on solid […] The post Coverage Roundup: Ingram Industries Exploring Sale of Ingram Content Group; Process Targeted for Completion in Second Half of 2027 appeared first on Library Journal infoDOCKET .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "a641443d01e6772b",
       "domain": "vibe_coding",
-      "source": "hackernews",
-      "title": "Jeff Dean's startup raises $1.2B",
-      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
-      "publishedAt": "2026-12-03T04:29:02.000Z",
-      "snippet": "",
+      "source": "lobsters",
+      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "publishedAt": "2026-12-03T03:49:09.000Z",
+      "snippet": "Comments",
       "score": 5,
       "tags": []
     },
     {
-      "id": "5a7f5b49bf7679eb",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "Sanders Declares a National Emergency on AI",
-      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
-      "publishedAt": "2026-12-03T01:34:12.000Z",
-      "snippet": "",
+      "id": "5789905690a287e4",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "HTML esoterica - en-GB vs en_GB",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "publishedAt": "2026-12-03T02:49:30.000Z",
+      "snippet": "Comments",
       "score": 5,
       "tags": []
     },
     {
-      "id": "a35a5f01beb8bcc5",
+      "id": "280b51e2599d1417",
       "domain": "ai",
-      "source": "hackernews",
-      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
-      "publishedAt": "2026-12-03T00:23:12.000Z",
-      "snippet": "",
+      "source": "simonwillison",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "publishedAt": "2026-12-02T23:59:03.000Z",
+      "snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "2c3d52d137e8592c",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "NixOS specialisations",
+      "url": "https://nobe4.fr/posts/nixos-specialisations/",
+      "publishedAt": "2026-12-02T22:38:34.000Z",
+      "snippet": "Comments",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "35a4a0c48f0b5ca8",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "publishedAt": "2026-12-02T22:25:01.000Z",
+      "snippet": "Comments",
       "score": 5,
       "tags": []
     },
@@ -1459,19 +1565,6 @@
       "snippet": "Published by Servicio de publicaciones. Universidad Rey Juan Carlos Added to DOAJ on 2 Dec 2026 LCC Subject Category: History (General) and history of Europe: History (General): Medieval history | Language and Literature",
       "score": 5,
       "tags": []
-    },
-    {
-      "id": "284177c0015e0342",
-      "domain": "vibe_coding",
-      "source": "hackernews",
-      "title": "The New York Times is shutting down their API",
-      "url": "https://news.ycombinator.com/item?id=50736332",
-      "publishedAt": "2026-12-02T21:16:21.000Z",
-      "snippet": "From an email sent to developers: Hello, We appreciate your interest in our independent journalism. Unfortunately, we have decided to sunset our APIs as part of our commitment to protecting our intellectual property from unauthorized and unlicensed use. What this means for developers: • Effective today, we are no longer accepting new registrations through our Developer Portal. • Those with existing keys, including you if you are receiving this message, will have their accounts deleted starting on January 4, 2027. • Once your account is deleted, your API key will no longer function, impacting any project that utilizes the API key. If you are interested in seeking permission to use our journalism for commercial purposes, you can contact us here. We invite you to continue engaging with journalism from The New York Times through our official web address: nytimes.com. Best, The New York Times",
-      "score": 5,
-      "tags": [
-        "api"
-      ]
     },
     {
       "id": "4118e0dcc8ecb434",
@@ -1555,17 +1648,6 @@
       "tags": []
     },
     {
-      "id": "ba1c8b6f7f40eca5",
-      "domain": "github",
-      "source": "github_changelog",
-      "title": "Per-model token breakdown in the AI usage REST API",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
-      "publishedAt": "2026-12-02T18:22:05.000Z",
-      "snippet": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
-      "score": 5,
-      "tags": []
-    },
-    {
       "id": "93f375eab10a70d4",
       "domain": "publishing",
       "source": "doaj_added",
@@ -1573,17 +1655,6 @@
       "url": "https://doaj.org/toc/2949-6349?rss=",
       "publishedAt": "2026-12-02T18:10:22.000Z",
       "snippet": "Published by Russian Association of Computer Sciences in Sport Added to DOAJ on 2 Dec 2026 LCC Subject Category: Medicine: Internal medicine: Special situations and conditions: Sports medicine | Technology: Technology (General): Industrial engineering. Management engineering: Information technology",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "040f5b0facdc3a2b",
-      "domain": "github",
-      "source": "github_changelog",
-      "title": "Billing usage report API limited to the past 24 months",
-      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-      "publishedAt": "2026-12-02T16:31:54.000Z",
-      "snippet": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
       "score": 5,
       "tags": []
     },
@@ -1643,30 +1714,6 @@
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "publishedAt": "2026-12-02T15:06:47.000Z",
       "snippet": "",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "37c1147f43fcb821",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
-      "publishedAt": "2026-12-02T13:42:13.000Z",
-      "snippet": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
-      "score": 5,
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "id": "c4d4c4817d1f7222",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "Continuwuity v26.11.0",
-      "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
-      "publishedAt": "2026-12-02T13:26:41.000Z",
-      "snippet": "Comments",
       "score": 5,
       "tags": []
     },
@@ -1860,6 +1907,19 @@
       "tags": []
     },
     {
+      "id": "53136d89ef4107cf",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "publishedAt": "2026-12-01T00:04:32.000Z",
+      "snippet": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "score": 5,
+      "tags": [
+        "release"
+      ]
+    },
+    {
       "id": "fe2f89134b29509a",
       "domain": "publishing",
       "source": "retraction_watch",
@@ -2045,32 +2105,6 @@
       ]
     },
     {
-      "id": "ca05e7a652db9065",
-      "domain": "ai",
-      "source": "simonwillison",
-      "title": "Ladybird's first alpha release",
-      "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "publishedAt": "2026-11-23T21:46:35.000Z",
-      "snippet": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in from Ladybird's even more ambitious predecessor project SerenityOS . This morning the Ladybird project released their first alpha , which means you can now install the browser (on macOS or Linux) without having to compile it yourself! I've been trying it out today, and it's very impressive. It feels fast, the UI is lightweight and intuitive, and most of the websites I've tried to load in it have worked as they should. It looks like this (showing my video-compressor tool): Here's the process tree after I opened six tabs in one window and another tab in a second window (generated by this script , thanks Claude): Ladybird (72925) [240 MB] └── Hub (72926) [61 MB] ├── RequestServer (72927) [29 MB] ├── ProcessReaper (72928) [1 MB] ├── Compositor (72930) [123 MB] ├── RequestServer (72953) [36 MB] ├── WebContent (72984) [819 MB] ├── MediaServer (73006) [118 MB] ├── VideoDecoderServer (73007) [20 MB] ├── WebContent (73052) [144 MB] ├── WebContent (73057) [73 MB] ├── WebContent (73073) [166 MB] ├── WebContent (73094) [70 MB] ├── WebContent (73112) [116 MB] ├── RequestServer (73113) [27 MB] └── WebContent (73185) [60 MB] Ladybird runs different tabs in different processes, an isolation mechanism used by most browsers (well, technically Chrome uses a process-per-site). I tried Ladybird against several of my more advanced tool examples - like the video-compressor shown above, which runs ffmpeg compiled to WebAssembly. I had it resize its own screenshot using my image-resize tool . It happily runs my Pyodide REPL (Python compiled to WebAssembly) too.…",
-      "score": 5,
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "id": "c87aa8a81942f9b7",
-      "domain": "ai",
-      "source": "simonwillison",
-      "title": "llm-glm 0.1",
-      "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-      "publishedAt": "2026-11-23T20:19:15.000Z",
-      "snippet": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
-      "score": 5,
-      "tags": [
-        "release"
-      ]
-    },
-    {
       "id": "875060338ff11b2f",
       "domain": "ai",
       "source": "deepmind_blog",
@@ -2151,7 +2185,7 @@
       "title": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "publishedAt": null,
-      "snippet": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. [TypeScript] 969 stars today",
+      "snippet": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. [TypeScript] 966 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2164,7 +2198,7 @@
       "title": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
       "publishedAt": null,
-      "snippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. [Python] 512 stars today",
+      "snippet": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. [Python] 513 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2177,7 +2211,7 @@
       "title": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "publishedAt": null,
-      "snippet": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. [Shell] 399 stars today",
+      "snippet": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. [Shell] 402 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2190,7 +2224,7 @@
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "publishedAt": null,
-      "snippet": "Cursor plugin specification and official plugins [TypeScript] 287 stars today",
+      "snippet": "Cursor plugin specification and official plugins [TypeScript] 290 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2203,7 +2237,7 @@
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "publishedAt": null,
-      "snippet": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. [Python] 687 stars today",
+      "snippet": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. [Python] 689 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2216,7 +2250,7 @@
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "publishedAt": null,
-      "snippet": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [TypeScript] 493 stars today",
+      "snippet": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [TypeScript] 490 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2229,7 +2263,7 @@
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "publishedAt": null,
-      "snippet": "The only downloader you need. 下载器的集大成者。 [Python] 834 stars today",
+      "snippet": "The only downloader you need. 下载器的集大成者。 [Python] 833 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2242,7 +2276,7 @@
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "publishedAt": null,
-      "snippet": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ [Python] 588 stars today",
+      "snippet": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ [Python] 585 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2255,7 +2289,7 @@
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "publishedAt": null,
-      "snippet": "An agentic skills framework & software development methodology that works. [Shell] 906 stars today",
+      "snippet": "An agentic skills framework & software development methodology that works. [Shell] 904 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2268,7 +2302,7 @@
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "publishedAt": null,
-      "snippet": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [Python] 702 stars today",
+      "snippet": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [Python] 694 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2281,7 +2315,7 @@
       "title": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "publishedAt": null,
-      "snippet": "The open-source agent for CI/CD reliability. [Python] 366 stars today",
+      "snippet": "The open-source agent for CI/CD reliability. [Python] 365 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2294,10 +2328,75 @@
       "title": "toeverything/AFFiNE",
       "url": "https://github.com/toeverything/AFFiNE",
       "publishedAt": null,
-      "snippet": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. [TypeScript] 448 stars today",
+      "snippet": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. [TypeScript] 446 stars today",
       "score": 5,
       "tags": [
         "stars"
+      ]
+    },
+    {
+      "id": "14b96e8e32737ca2",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "刚刚，DeepSeek改写规则！不是所有模型都能开源",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS0kyUmdwZ2VWUnhLSFdVQVI3eTNfb0ZXQ3Z3Qld4STFKa2ZHbDJHUldYbldybXpTa0xoUWlocE5aYzlYanB0UEJYQndzd1RuaDAtU3BSNlpPWGpILXpLZm1lR05reFJQMWJkMjlkWlZCbjItb05qNWlLckg1X3BjUnZRM0dUc1RwemttWg?oc=5",
+      "publishedAt": "2026-12-04T03:56:07.000Z",
+      "snippet": "刚刚，DeepSeek改写规则！不是所有模型都能开源 Sohu",
+      "score": 4,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "3bb40ba3941d072f",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "DeepSeek披露AI系统性风险管理政策，设模型开源红线",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pb2tVUTNDazJTb0Z4eGhSbXJfOFBKRGNoUWlVZWxsMEluel9HZXhQVzVfdjhzTGJuRXFFVEhNOHhsMFN5bHNnbVJOeDQ?oc=5",
+      "publishedAt": "2026-12-04T02:38:17.000Z",
+      "snippet": "DeepSeek披露AI系统性风险管理政策，设模型开源红线 凤凰网科技",
+      "score": 4,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "63085deb05ab9a4d",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "千问Qwen4-35B-A3B正式开源",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRkVNeUZWbVVWWkVUbVpCX3RZU29SWWJocURpRjdXa2Vwd3haZTlsbDY1MFhaMl8yeTZjVWJ4S1ZYYTNWSG9vMU9Hc0w2SVkyTDcxM0RWUUJSb3piUnN2d2kwdWRSRThGQzBIN3g3QW9zWVk1bXVJbUJfalhlZ3VCQWRqcU1xQ1dQZjItYw?oc=5",
+      "publishedAt": "2026-12-04T02:30:00.000Z",
+      "snippet": "千问Qwen4-35B-A3B正式开源 Sohu",
+      "score": 4,
+      "tags": [
+        "千问"
+      ]
+    },
+    {
+      "id": "60720746919473fb",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "千问正式开源Qwen4-35B-A3B",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkFhT1FJamo5Mm9ud0R1LUcxWDhOUTg1dFg4dGtBYi1fN1ZTSEpXRGs3cXRieFktUzcxNi1aWkJhcVg1WS14Zk9tOTZnVHBEdVhIT1Y1ZFBGRUh5Zk1hNzBSb2lmTGRaZEJpamxrbXg3bHNxWVFPRDBKMUl2UWdsdjRRYVhGMkJiVDdF?oc=5",
+      "publishedAt": "2026-12-04T02:12:38.000Z",
+      "snippet": "千问正式开源Qwen4-35B-A3B Sohu",
+      "score": 4,
+      "tags": [
+        "千问"
+      ]
+    },
+    {
+      "id": "3abcc29639d79f8f",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源AI 风险管控文件； ChatGPT 周活用户超12 亿｜极客早知道",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wR2s4bDZDMWxjaEpLMkFfN2FwVDMzaHhZV0kyMkc3ZWJ1dmMxejR5V0FTNTZhaGRCTzJBWER5NFNEbnNqMnpuVUd5X0I?oc=5",
+      "publishedAt": "2026-12-04T00:49:20.000Z",
+      "snippet": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源AI 风险管控文件； ChatGPT 周活用户超12 亿｜极客早知道 极客公园",
+      "score": 4,
+      "tags": [
+        "deepseek"
       ]
     },
     {
@@ -2311,32 +2410,6 @@
       "score": 4,
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "id": "5b2dbb2e6b1a3e6f",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "【焦点复盘】三大指数全天缩量反弹，全市场超3800股飘红，DeepSeek开源引爆华为算力链",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBWWVVSEVOZTNUMVFHUzVLZWM0ODJrSHhxelFkZzFIZ3Jack9qSngyd1JCTHRCV1hOMThPQzZZcTVRWGdRZnlHbQ?oc=5",
-      "publishedAt": "2026-12-03T17:52:48.000Z",
-      "snippet": "【焦点复盘】三大指数全天缩量反弹，全市场超3800股飘红，DeepSeek开源引爆华为算力链 财联社",
-      "score": 4,
-      "tags": [
-        "deepseek"
-      ]
-    },
-    {
-      "id": "028db177f4a0ff81",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "MiniMax M4 对比 DeepSeek V4.1 Pro：只有一款有价格",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43UU9CUnpmNmNJSmtzVkRma29QN0gyaVM2eDAwMll4eXRVNnZzUGRFUHh3c0lwSmQyV2lLSEd5WmRCUU5XaE51QzlMaklyZkxnRjJUand0TmNXMUJLbnpuSlpGeWs0VDlHSHhySVhiRmFYVm5nQlEw?oc=5",
-      "publishedAt": "2026-12-03T17:49:24.000Z",
-      "snippet": "MiniMax M4 对比 DeepSeek V4.1 Pro：只有一款有价格 OrcaRouter",
-      "score": 4,
-      "tags": [
-        "deepseek"
       ]
     },
     {
@@ -2366,19 +2439,6 @@
       ]
     },
     {
-      "id": "23e4657f9af60824",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "Chinese AI Labs Turn To Google Gemini For Model Distillation",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGdkV2xaZ2RrblFFcERHRDdiZ2d3WE9KN3VtcFJSak5NLWhoa29SX25DcXFjZzIxLUhkMW92UDZVUkxMeU1Pa3ZLaVphMlBjbXdNRVV1TkZwNEwwcF9OTXU2S2d6NjlZU0xBMVRqS1RaWDJaMWlRWUpEd0FaRnhHSnlFWUh6T3IwWnhSWkg3V0x5TkdqOS1BSWtJYw?oc=5",
-      "publishedAt": "2026-12-03T14:42:24.000Z",
-      "snippet": "Chinese AI Labs Turn To Google Gemini For Model Distillation Dataconomy",
-      "score": 4,
-      "tags": [
-        "gemini"
-      ]
-    },
-    {
       "id": "df0725c7a1b3feea",
       "domain": "ai",
       "source": "google_news_ai",
@@ -2392,45 +2452,47 @@
       ]
     },
     {
-      "id": "2e070fc515881895",
+      "id": "bf9eab63284e1f79",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "SlowMist Finds Fake Qwen Model on Ollama Concealing Malware",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcmZnVHc5SXBXS21kbUhxR3NJYnJOamVZMjlvRXZ3SXdYd25Ua1AtenpzMWtSX3Y4YjJRR29KdTd5SW5qSW9tRjNMZEZtU1RBajFSNXN0VjIzSTBLRk55R0pkejVVSkk3c1hUa002ZUJqdklhWWtPTnBZM0QwbjdybmhaLUcwR0x5dnprT0JvNm91VmxldmFpNzFDMGxjTm5TWnR3ZzRlelkzRU5JN2ZULXVkOUJ4aE80MDl3WEJkaw?oc=5",
+      "publishedAt": "2026-12-03T08:35:49.000Z",
+      "snippet": "SlowMist Finds Fake Qwen Model on Ollama Concealing Malware TradingView",
+      "score": 4,
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "08f2ab467783d3d6",
       "domain": "vibe_coding",
       "source": "hackernews",
-      "title": "The Uberization of Software",
-      "url": "https://lsrx.net/blog/the-uberization-of-software",
-      "publishedAt": "2026-12-02T20:32:14.000Z",
+      "title": "Jeff Dean's startup raises $1.2B",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "publishedAt": "2026-12-03T04:29:02.000Z",
       "snippet": "",
       "score": 4,
       "tags": []
     },
     {
-      "id": "cd5cfcf9bf188425",
-      "domain": "vibe_coding",
+      "id": "5a7f5b49bf7679eb",
+      "domain": "ai",
       "source": "hackernews",
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "publishedAt": "2026-12-02T19:24:41.000Z",
+      "title": "Sanders Declares a National Emergency on AI",
+      "url": "https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/",
+      "publishedAt": "2026-12-03T01:34:12.000Z",
       "snippet": "",
       "score": 4,
       "tags": []
     },
     {
-      "id": "aa503f5f813cef1b",
-      "domain": "github",
+      "id": "a35a5f01beb8bcc5",
+      "domain": "ai",
       "source": "hackernews",
-      "title": "Truss: A programming language optimized for agent-written software",
-      "url": "https://github.com/finiteloop/truss",
-      "publishedAt": "2026-12-02T18:51:35.000Z",
-      "snippet": "",
-      "score": 4,
-      "tags": []
-    },
-    {
-      "id": "8dd012ebf70bfc3b",
-      "domain": "vibe_coding",
-      "source": "hackernews",
-      "title": "NPM crossed 1T monthly downloads in September",
-      "url": "https://jonchurch.com/npm-global-trend/",
-      "publishedAt": "2026-12-02T18:45:29.000Z",
+      "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+      "publishedAt": "2026-12-03T00:23:12.000Z",
       "snippet": "",
       "score": 4,
       "tags": []
@@ -3302,10 +3364,23 @@
       "title": "openvinotoolkit/openvino",
       "url": "https://github.com/openvinotoolkit/openvino",
       "publishedAt": null,
-      "snippet": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference [C++] 128 stars today",
+      "snippet": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference [C++] 126 stars today",
       "score": 4,
       "tags": [
         "stars"
+      ]
+    },
+    {
+      "id": "37c1147f43fcb821",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
+      "publishedAt": "2026-12-02T13:42:13.000Z",
+      "snippet": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
+      "score": 3,
+      "tags": [
+        "qwen"
       ]
     }
   ]
