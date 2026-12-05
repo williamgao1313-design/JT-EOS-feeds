@@ -1,150 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:35:00.182Z",
+  "generatedAt": "2026-12-05T13:33:21.311Z",
   "counts": {
-    "raw": 269,
-    "deduped": 267,
-    "kept": 267
+    "raw": 264,
+    "deduped": 261,
+    "kept": 261
   },
   "sources": [
     {
       "key": "hackernews",
       "ok": true,
       "status": 200,
-      "count": 29,
+      "count": 25,
       "error": null,
-      "ms": 456
+      "ms": 418
     },
     {
       "key": "show_hn",
-      "ok": true,
-      "status": 200,
-      "count": 9,
-      "error": null,
-      "ms": 1243
-    },
-    {
-      "key": "lobsters",
-      "ok": true,
-      "status": 200,
-      "count": 25,
-      "error": null,
-      "ms": 1474
-    },
-    {
-      "key": "github_trending",
-      "ok": true,
-      "status": 200,
-      "count": 11,
-      "error": null,
-      "ms": 2121
-    },
-    {
-      "key": "simonwillison",
-      "ok": true,
-      "status": 200,
-      "count": 30,
-      "error": null,
-      "ms": 1096
-    },
-    {
-      "key": "google_news_ai",
-      "ok": true,
-      "status": 200,
-      "count": 15,
-      "error": null,
-      "ms": 1559
-    },
-    {
-      "key": "google_news_ai_zh",
-      "ok": true,
-      "status": 200,
-      "count": 10,
-      "error": null,
-      "ms": 1371
-    },
-    {
-      "key": "google_news_onhold",
-      "ok": true,
-      "status": 200,
-      "count": 2,
-      "error": null,
-      "ms": 1265
-    },
-    {
-      "key": "google_news_retraction",
-      "ok": true,
-      "status": 200,
-      "count": 4,
-      "error": null,
-      "ms": 1276
-    },
-    {
-      "key": "infodocket",
-      "ok": true,
-      "status": 200,
-      "count": 10,
-      "error": null,
-      "ms": 1328
-    },
-    {
-      "key": "scholarly_kitchen",
-      "ok": true,
-      "status": 200,
-      "count": 15,
-      "error": null,
-      "ms": 1145
-    },
-    {
-      "key": "retraction_watch",
-      "ok": true,
-      "status": 200,
-      "count": 10,
-      "error": null,
-      "ms": 1082
-    },
-    {
-      "key": "doaj_added",
-      "ok": true,
-      "status": 200,
-      "count": 67,
-      "error": null,
-      "ms": 1926
-    },
-    {
-      "key": "doaj_blog",
-      "ok": true,
-      "status": 200,
-      "count": 3,
-      "error": null,
-      "ms": 1953
-    },
-    {
-      "key": "stm_assoc",
-      "ok": true,
-      "status": 200,
-      "count": 2,
-      "error": null,
-      "ms": 1848
-    },
-    {
-      "key": "openai_news",
-      "ok": true,
-      "status": 200,
-      "count": 8,
-      "error": null,
-      "ms": 1113
-    },
-    {
-      "key": "deepmind_blog",
-      "ok": true,
-      "status": 200,
-      "count": 4,
-      "error": null,
-      "ms": 1573
-    },
-    {
-      "key": "hf_blog",
       "ok": true,
       "status": 200,
       "count": 6,
@@ -152,12 +24,140 @@
       "ms": 1139
     },
     {
+      "key": "lobsters",
+      "ok": true,
+      "status": 200,
+      "count": 25,
+      "error": null,
+      "ms": 1190
+    },
+    {
+      "key": "github_trending",
+      "ok": true,
+      "status": 200,
+      "count": 14,
+      "error": null,
+      "ms": 2103
+    },
+    {
+      "key": "simonwillison",
+      "ok": true,
+      "status": 200,
+      "count": 30,
+      "error": null,
+      "ms": 1075
+    },
+    {
+      "key": "google_news_ai",
+      "ok": true,
+      "status": 200,
+      "count": 15,
+      "error": null,
+      "ms": 1620
+    },
+    {
+      "key": "google_news_ai_zh",
+      "ok": true,
+      "status": 200,
+      "count": 10,
+      "error": null,
+      "ms": 1425
+    },
+    {
+      "key": "google_news_onhold",
+      "ok": true,
+      "status": 200,
+      "count": 2,
+      "error": null,
+      "ms": 1310
+    },
+    {
+      "key": "google_news_retraction",
+      "ok": true,
+      "status": 200,
+      "count": 2,
+      "error": null,
+      "ms": 1244
+    },
+    {
+      "key": "infodocket",
+      "ok": true,
+      "status": 200,
+      "count": 10,
+      "error": null,
+      "ms": 1418
+    },
+    {
+      "key": "scholarly_kitchen",
+      "ok": true,
+      "status": 200,
+      "count": 15,
+      "error": null,
+      "ms": 1238
+    },
+    {
+      "key": "retraction_watch",
+      "ok": true,
+      "status": 200,
+      "count": 10,
+      "error": null,
+      "ms": 1090
+    },
+    {
+      "key": "doaj_added",
+      "ok": true,
+      "status": 200,
+      "count": 68,
+      "error": null,
+      "ms": 1841
+    },
+    {
+      "key": "doaj_blog",
+      "ok": true,
+      "status": 200,
+      "count": 3,
+      "error": null,
+      "ms": 1857
+    },
+    {
+      "key": "stm_assoc",
+      "ok": true,
+      "status": 200,
+      "count": 2,
+      "error": null,
+      "ms": 1934
+    },
+    {
+      "key": "openai_news",
+      "ok": true,
+      "status": 200,
+      "count": 8,
+      "error": null,
+      "ms": 1098
+    },
+    {
+      "key": "deepmind_blog",
+      "ok": true,
+      "status": 200,
+      "count": 4,
+      "error": null,
+      "ms": 1119
+    },
+    {
+      "key": "hf_blog",
+      "ok": true,
+      "status": 200,
+      "count": 6,
+      "error": null,
+      "ms": 1085
+    },
+    {
       "key": "deepseek_models",
       "ok": true,
       "status": 200,
       "count": 0,
       "error": null,
-      "ms": 1027
+      "ms": 1007
     },
     {
       "key": "deepseek_status",
@@ -165,7 +165,7 @@
       "status": 200,
       "count": 4,
       "error": null,
-      "ms": 2009
+      "ms": 2134
     },
     {
       "key": "github_changelog",
@@ -173,7 +173,7 @@
       "status": 200,
       "count": 5,
       "error": null,
-      "ms": 1108
+      "ms": 1126
     }
   ],
   "items": [
@@ -205,17 +205,30 @@
       ]
     },
     {
-      "id": "9be28865355161ec",
-      "domain": "ai",
-      "source": "openai_news",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "snippet": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "score": 8,
+      "id": "cdce3b85ea4f0475",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Rust, Post-Quantum Cryptography, and You",
+      "url": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
+      "publishedAt": "2026-12-05T08:24:22.000Z",
+      "snippet": "Comments",
+      "score": 7,
       "tags": [
-        "openai",
-        "anthropic"
+        "rust"
+      ]
+    },
+    {
+      "id": "b97f923eae6e70b5",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "【视频】豆包大模型上车，车机听懂人话？实测深蓝S07",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QNkJKa2c2azZmMjh5ZWhaNXJMcWd4SVl5czlJa1dnSFNGVnBmN21JWGhEcm9Vc3Z0SmVIZm9aMzJBdV9SbVRiVTBsbUxoQy1lczlNcWd3S1BSOUU?oc=5",
+      "publishedAt": "2026-12-05T06:14:46.000Z",
+      "snippet": "【视频】豆包大模型上车，车机听懂人话？实测深蓝S07 汽车之家",
+      "score": 7,
+      "tags": [
+        "豆包",
+        "大模型"
       ]
     },
     {
@@ -371,6 +384,90 @@
       "score": 7,
       "tags": [
         "retraction"
+      ]
+    },
+    {
+      "id": "9be28865355161ec",
+      "domain": "ai",
+      "source": "openai_news",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "snippet": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "score": 7,
+      "tags": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "id": "5aba5a272a9c84f5",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Revue Enseignements Transversaux (3085-4962)",
+      "url": "https://doaj.org/toc/3085-4962?rss=",
+      "publishedAt": "2026-12-05T08:11:49.000Z",
+      "snippet": "Published by Université Ibn Tofail, Kénitra Added to DOAJ on 5 Dec 2026 LCC Subject Category: Education",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "b255ab85802f1c44",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Software purpose built for Nix",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "publishedAt": "2026-12-05T07:57:55.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "01f16a06569c82fc",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "大模型长出身体：具身智能争夺战升级",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yc0xVdXJ5a2hDRUNkLVRDaVVmTEx4WkFxYWZaMGc2TW9malBxaWtVd0hLYVVvYnRxZTdSR0pZNHdOWGRkNzVXT2MtVGI?oc=5",
+      "publishedAt": "2026-12-05T07:56:06.000Z",
+      "snippet": "大模型长出身体：具身智能争夺战升级 凤凰网科技",
+      "score": 6,
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "id": "73f1e0c7f70ff8bf",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+      "publishedAt": "2026-12-05T07:20:33.000Z",
+      "snippet": "Comments",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "211cf5231f8acd8a",
+      "domain": "ai",
+      "source": "simonwillison",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "snippet": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. — Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai",
+      "score": 6,
+      "tags": []
+    },
+    {
+      "id": "82be662c792b664f",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "限制外部模型引争议，混元团队“躺枪”，腾讯道歉",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZUkZTNS1aYUpuMFNZR1pQRm1VTFl1c3QzeGlkcEh4QXp2U1hUc2oxV3JlMUFWMFQwWDNfU3RoWHE2Z0dsM2piVFlLOUI5N1hGdzVFTHRKQTMwQU5adE5vUTVrY0o?oc=5",
+      "publishedAt": "2026-12-05T04:45:00.000Z",
+      "snippet": "限制外部模型引争议，混元团队“躺枪”，腾讯道歉 观察者网",
+      "score": 6,
+      "tags": [
+        "混元"
       ]
     },
     {
@@ -643,16 +740,16 @@
       "tags": []
     },
     {
-      "id": "769b2336b28fc2b5",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "Measuring model capabilities for pacing the frontier",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
-      "publishedAt": "2026-12-04T19:45:35.000Z",
-      "snippet": "Measuring model capabilities for pacing the frontier Anthropic",
+      "id": "0140b2525e253ee9",
+      "domain": "vibe_coding",
+      "source": "show_hn",
+      "title": "Show HN: Plastic disk force chain simulator",
+      "url": "https://forcechains.jkool.dev/",
+      "publishedAt": "2026-12-04T19:15:57.000Z",
+      "snippet": "I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process. You can add disks or increase pressure and see how the force redistibutes itself through the pile.",
       "score": 6,
       "tags": [
-        "anthropic"
+        "show hn"
       ]
     },
     {
@@ -728,32 +825,6 @@
       ]
     },
     {
-      "id": "93cde6d4b41468d5",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdC1YSVl1SDNBbkgzU2dDbnVMZmxmdmpULW11NF82NmllQkp4RWlRNlBrWTlqV0NiWVM3cXV1T3dpekNHenJQbFItX3RMODhRUGxmTTl3Q2xFYmxUNXYwMFFDY0c2ZUNfQ25WUHdxZ1VYczdNa0xDUm9nMEtnTWxnQ3VtTmsweEwwblY0VEJXSnRmNXlyRVNj0gGXAUFVX3lxTE50LVhJWXVIM0FuSDNTZ0NudUxmbGZ2alQtbXU0XzY2aWVCSnhFaVE2UGtZOWpXQ2JZUzdxdXVPd2l6Q0d6clBsUi1fdEw4OFFQbGZNOXdDbEVibFQ1djAwUUNjRzZlQ19DblZQd3FnVVhzN01rTENSb2cwS2dNbGdDdW1OazB4TDBuVjRUQldKdGY1eXJFU2M?oc=5",
-      "publishedAt": "2026-12-04T16:37:31.000Z",
-      "snippet": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model MarkTechPost",
-      "score": 6,
-      "tags": [
-        "mistral"
-      ]
-    },
-    {
-      "id": "e0c5c9c80945644c",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "Mistral unveils Clipstral, an open-weight multimodal embedding model for visual search",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KdFBtUkJMTW5KS2VDMGhNQzNpTloyeUl3aktMeFRVVXdxWHkxQ2Jxa1ExYUp4bTRoM3ZmaHotclpmVURBN3BHNlZKN28wektNNGVWZWhwVmQ0MFBHdEpGRFcxY0VDY3h1em1CSG9IMHBETmlXVFBZZXR2eGJUVDQ?oc=5",
-      "publishedAt": "2026-12-04T16:09:20.000Z",
-      "snippet": "Mistral unveils Clipstral, an open-weight multimodal embedding model for visual search Crypto Briefing",
-      "score": 6,
-      "tags": [
-        "mistral"
-      ]
-    },
-    {
       "id": "f59a5ae1cd0275a5",
       "domain": "ai",
       "source": "hf_blog",
@@ -765,16 +836,29 @@
       "tags": []
     },
     {
-      "id": "2fd65856863ffd8d",
+      "id": "c8c3c73fb4fa9937",
       "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "腾讯HR内部发帖：取消外部模型限额，抱歉让混元团队躺枪",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNNldMV1NNUG45Q2VnejJPcWNIYTVzVW1qRXc1c2dUdDNSYkFZTllVNmY4Tmw2TWYyUGU3MXJJQ1o4SzRVQ2FGTnJXaENmOEtvZGc?oc=5",
-      "publishedAt": "2026-12-04T14:48:43.000Z",
-      "snippet": "腾讯HR内部发帖：取消外部模型限额，抱歉让混元团队躺枪 Sohu",
+      "source": "google_news_ai",
+      "title": "Mistral’s Crashtral puts a physics model inside an engineering-agent preview",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlVHY0N6Z2IyaDIxeVVnTXNPMDVDSkpNbkV6SzVuX1lVQmZtZ1hBZkhMemZkNjQtTnE4eVMwblo1MTFwUjkxSThydFNNaElQdW9iLUEtSDBKd3VZQnFOUUZNc1BPeWt3MW9kMjE1YmRrd3NSb2tQMWlRczVDclF0UTZuN3MtaGR4U3FpWWdpM1AtYUh6b2FBSEZ1RVJSUQ?oc=5",
+      "publishedAt": "2026-12-04T15:07:53.000Z",
+      "snippet": "Mistral’s Crashtral puts a physics model inside an engineering-agent preview Forkast News",
       "score": 6,
       "tags": [
-        "混元"
+        "mistral"
+      ]
+    },
+    {
+      "id": "ee5423c7e8241497",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Mistral’s New AI Model Predicts Car Crashes With Millimeter-Level Precision",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWJIX25vWG5jaExSa2lldWlhNzFGSkdOVldlaGlzT0dnX2hhcy1tajgwcFlQSkxhR3RrNU5uNVdKWUJseDZ6TUdlVGU5OVBwSHZtOTVJa3FFNFNVZEd2Rk5HX214Q0NPMlpRQmdRY3pEOS0wRlc0S19sc25nYmRsWFhsYTFwVWhxNzNBckh0Y2U1TEFwSG9GYTRMZTQxRXpTZkhfT0ZtTWU3dVA2Q1JJdE9NZVRYMkxwSXlPeEcyRUFYQQ?oc=5",
+      "publishedAt": "2026-12-04T14:10:11.000Z",
+      "snippet": "Mistral’s New AI Model Predicts Car Crashes With Millimeter-Level Precision Tech Times",
+      "score": 6,
+      "tags": [
+        "mistral"
       ]
     },
     {
@@ -798,74 +882,6 @@
       "url": "https://www.infodocket.com/2026/12/04/esoteric-books-imax-reels-and-leonard-cohens-fedora-inside-canadas-gigantic-doomsday-library-a-visit-inside-the-university-of-torontos-offsite-storage-facility/",
       "publishedAt": "2026-12-04T13:39:15.000Z",
       "snippet": "From The Guardian: Off the highways and side streets of north Toronto, past fields and slivers of forest, sits a hulking concrete structure. Inside is a tightly controlled microclimate – a near-constant 17C with a relative humidity of 40% – and an everpresent electric hum that settles over its storage racks. [Clip] When the University […] The post “Esoteric Books, IMAX Reels and Leonard Cohen’s Fedora: Inside Canada’s Gigantic ‘Doomsday’ Library” (A Visit Inside the University of Toronto Libraries Offsite Storage Facility) appeared first on Library Journal infoDOCKET .",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "6e0c83c96869b25d",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "An OS with no threads - The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "publishedAt": "2026-12-04T12:13:36.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "a7e106742901b982",
-      "domain": "publishing",
-      "source": "scholarly_kitchen",
-      "title": "Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026",
-      "url": "https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/",
-      "publishedAt": "2026-12-04T10:30:09.000Z",
-      "snippet": "Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed. The post Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026 appeared first on The Scholarly Kitchen .",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "89d0e8d5ce5f3a29",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "字节调整AI产品组织：赵祺出任豆包负责人并整合飞书等团队",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrQzYwdW56SUFoQ3RscTJ1WlQ2bGlIRHZvNTgtRmxmbU80dWxScEY3NGFhUnR0Uk04Z1ZiNE5UeHBvVm02YWFUdkl3MzZrRDRsQVJ1VA?oc=5",
-      "publishedAt": "2026-12-04T10:10:15.000Z",
-      "snippet": "字节调整AI产品组织：赵祺出任豆包负责人并整合飞书等团队 虎嗅网",
-      "score": 6,
-      "tags": [
-        "豆包"
-      ]
-    },
-    {
-      "id": "0f44ea49369da8e8",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "Odin Just Broke Its ABI (On Purpose)",
-      "url": "https://youtu.be/OC0j7A2hn3A",
-      "publishedAt": "2026-12-04T09:24:24.000Z",
-      "snippet": "Comments",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "e4cf7bdc2b802f71",
-      "domain": "publishing",
-      "source": "doaj_added",
-      "title": "Journal of Psychiatry & Neuroscience (1180-4882, 1488-2434)",
-      "url": "https://doaj.org/toc/1488-2434?rss=",
-      "publishedAt": "2026-12-04T09:17:08.000Z",
-      "snippet": "Published by Canadian Science Publishing Added to DOAJ on 4 Dec 2026 LCC Subject Category: Medicine: Internal medicine: Neurosciences. Biological psychiatry. Neuropsychiatry: Neurology. Diseases of the nervous system: Psychiatry",
-      "score": 6,
-      "tags": []
-    },
-    {
-      "id": "732cd23e2944a332",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "What are you doing this weekend?",
-      "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
-      "publishedAt": "2026-12-04T09:15:28.000Z",
-      "snippet": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
       "score": 6,
       "tags": []
     },
@@ -921,20 +937,6 @@
       ]
     },
     {
-      "id": "368999dc3b99d6b5",
-      "domain": "vibe_coding",
-      "source": "show_hn",
-      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
-      "url": "https://github.com/hyscaler/HyScribe",
-      "publishedAt": "2026-12-03T12:28:00.000Z",
-      "snippet": "",
-      "score": 6,
-      "tags": [
-        "rust",
-        "show hn"
-      ]
-    },
-    {
       "id": "702f3f34385b3000",
       "domain": "ai",
       "source": "openai_news",
@@ -955,20 +957,6 @@
       "snippet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "score": 6,
       "tags": []
-    },
-    {
-      "id": "374a62d121ebc5ea",
-      "domain": "vibe_coding",
-      "source": "show_hn",
-      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-      "url": "https://github.com/dellarb/registreasy",
-      "publishedAt": "2026-12-03T04:53:34.000Z",
-      "snippet": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that pushes images and one for the read-only account your other hosts use to pull them. You can also allow pulls without a password if that suits your setup.",
-      "score": 6,
-      "tags": [
-        "cli",
-        "show hn"
-      ]
     },
     {
       "id": "8e188fa8690f7f8a",
@@ -1089,6 +1077,66 @@
       ]
     },
     {
+      "id": "611cc6c637164faa",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "publishedAt": null,
+      "snippet": "Skills for Real Engineers. Straight from my .agents directory. [Shell] 1117 stars today",
+      "score": 6,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "5a5a2c827a244da8",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax M4 发布，2.74 万亿参数的原生多模态模型 - OSCHINA - 开源 × AI · 开发者生态社区",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKczByNTh4NXNXaGVfMWlIRHMyWm52RE5jTTI5V3YzVXFEZE96SVZWa3ozRDVQNnFBNi1XN2ltaE53di1faS0zMVJxUQ?oc=5",
+      "publishedAt": "2026-12-05T11:02:11.000Z",
+      "snippet": "MiniMax M4 发布，2.74 万亿参数的原生多模态模型 - OSCHINA - 开源 × AI · 开发者生态社区 OSCHINA",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "4e44d04548cd5c8f",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "DeepSeek、MiniMax、Kimi跑步入局！为何基模厂商全都盯上了机器人？",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FU1FHbXhYNEpSckl0YVNkTDEwd1JPX0JCMXBLVEEzZXlVQ3F6cXVHVXBIMmxhempPVjB1Zk1mdFhtcnBrRDVDSzBySi1VUQ?oc=5",
+      "publishedAt": "2026-12-05T10:28:36.000Z",
+      "snippet": "DeepSeek、MiniMax、Kimi跑步入局！为何基模厂商全都盯上了机器人？ 雷科技",
+      "score": 5,
+      "tags": [
+        "deepseek",
+        "kimi"
+      ]
+    },
+    {
+      "id": "95232daea31588f4",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "MiniMax一度涨近48%，华为算力概念股再度走强",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFEwbGVnWDdZT1pCYXgxVmNOV2hXSjkwUzFfeVNjSG5oZXFIaVFuLV9VaWszSmZyem91OXJyTXN4UFJPS2JQaGpWZTBPUERRSm1iWjBodjZYSWgxZ1IxanFRV2g5dWpoMGxIdk55LWtqLVhfcXZkMnB5cHFKeEtOZGpn?oc=5",
+      "publishedAt": "2026-12-05T10:25:00.000Z",
+      "snippet": "MiniMax一度涨近48%，华为算力概念股再度走强 新浪网",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "be125383e909f723",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "publishedAt": "2026-12-05T04:34:53.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
       "id": "08bcc2e15d8bf503",
       "domain": "ai",
       "source": "google_news_ai",
@@ -1103,13 +1151,13 @@
       ]
     },
     {
-      "id": "e2a70c34aab74427",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "GLM-5.4 与 MiniMax M3.1 Flash：单任务成本相差 10 倍",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NRVdtZmNUR1hRQVM0dE5KRDRsMklHNDh3azJ4WWU1X29zM3g0TWUtaHVseE5fcTRjSnlpVVlsdmVpNy01R3d4bTUtcTJ6SGhJd1MwRzlrUnRWaHFOVGhlVGdMQ1dUVEVfbEtMZ09vSW1fV1FQ?oc=5",
-      "publishedAt": "2026-12-04T23:26:57.000Z",
-      "snippet": "GLM-5.4 与 MiniMax M3.1 Flash：单任务成本相差 10 倍 OrcaRouter",
+      "id": "ebd7418920a06e2b",
+      "domain": "vibe_coding",
+      "source": "hackernews",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "publishedAt": "2026-12-05T01:02:50.000Z",
+      "snippet": "",
       "score": 5,
       "tags": []
     },
@@ -1125,13 +1173,13 @@
       "tags": []
     },
     {
-      "id": "ff662aa564a4a8ef",
+      "id": "80eb19ba669e97a9",
       "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "MiniMax发布原生多模态模型M4界面新闻37分钟前12月3日晚，MiniMa",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PMXpGYS1iT3RFNWZTQ1ZLcVI0Y3UyVTVUQUFxTlgzV0p2WVdfbHpROTg2Z1o5eDhhRFdsXzc3ODgwOVNmY2VJYlFUSUU4VTZVYndyREg0TFQyM1gxaFB3ZTI0alp2eXJEUjJv?oc=5",
-      "publishedAt": "2026-12-04T19:45:48.000Z",
-      "snippet": "MiniMax发布原生多模态模型M4界面新闻37分钟前12月3日晚，MiniMa 财富号",
+      "source": "google_news_ai",
+      "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcWxfWE5WQlAwR0dqN3ZpNlNmVW50aXdKU081Q0pBb1ItOTRnN3RmYzJMUExpQVZsWUx0MWdHTzJVUmxyQVBUVW5hUTRjNHBuNzRVN2tGTzZTVVRwS3RlRG1PQm4tOTZqVVl4Xzc0cHZwXzZ3X3lRbXpVbXVyRkJxUzVCM2syb19jVlJpTXMxMVo5X1FKQjZkX0pkM2FaUUk3R3dHTWlVaTkxZ1RtRExmYl95TzBXVHFPcHYxR2dDRGVEUE5tM3VtbFVYdm0yR1ZpMmhEWjRUMFRBd0Rh?oc=5",
+      "publishedAt": "2026-12-04T19:44:49.000Z",
+      "snippet": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops VentureBeat",
       "score": 5,
       "tags": []
     },
@@ -1142,6 +1190,28 @@
       "title": "C64 3D first person game written in assembly by an LLM",
       "url": "https://github.com/needlestack/lest-c64",
       "publishedAt": "2026-12-04T19:33:25.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "71a611feff57cf03",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "publishedAt": "2026-12-04T19:20:57.000Z",
+      "snippet": "",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "7e56e301b0d1dd53",
+      "domain": "ai",
+      "source": "hackernews",
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "publishedAt": "2026-12-04T18:44:07.000Z",
       "snippet": "",
       "score": 5,
       "tags": []
@@ -1180,17 +1250,6 @@
       "tags": []
     },
     {
-      "id": "2c77da37ce690952",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "新一代M4模型发布，MINIMAX狂飙40%！港股通信息技术ETF 华宝（159131）标的指数涨超2%",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjRUQlBfQ0t0c25Td3l5UVpfbGYtbDZMTkwyT0pfbHNLczNIbmNWTVAzeGtMZzdsc3BmSDlnenhHS1BTVVpiRkpvLXNJdW5KNmhuelVZQklram4zWmdDWW44TVlidC1PbmlGMk9QdzBKQWw2dlZ6ZjR0SHYtT2NtOG5CNjJyU1YtSG9Uam9jOXdJeGNGMjJfYkl2YUxZb0FVbFFLRA?oc=5",
-      "publishedAt": "2026-12-04T16:25:08.000Z",
-      "snippet": "新一代M4模型发布，MINIMAX狂飙40%！港股通信息技术ETF 华宝（159131）标的指数涨超2% 新浪财经",
-      "score": 5,
-      "tags": []
-    },
-    {
       "id": "a25d8414268e08d9",
       "domain": "ai",
       "source": "hackernews",
@@ -1224,57 +1283,57 @@
       "tags": []
     },
     {
-      "id": "284177c0015e0342",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "Ask HN: What non-AI products are you working on?",
-      "url": "https://news.ycombinator.com/item?id=50760079",
-      "publishedAt": "2026-12-04T12:52:27.000Z",
-      "snippet": "Many products don't need AI feature at all.",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "66c3fc7577f8c452",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
-      "publishedAt": "2026-12-04T07:33:49.000Z",
-      "snippet": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping OrcaRouter",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "9f9a3c8ca2cb7e5c",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "publishedAt": "2026-12-04T07:24:44.000Z",
-      "snippet": "",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "e942951f95a3e2df",
+      "id": "6e0c83c96869b25d",
       "domain": "vibe_coding",
-      "source": "hackernews",
-      "title": "Future of Software Is Open Source",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
-      "publishedAt": "2026-12-04T06:34:56.000Z",
-      "snippet": "",
+      "source": "lobsters",
+      "title": "An OS with no threads - The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "publishedAt": "2026-12-04T12:13:36.000Z",
+      "snippet": "Comments",
       "score": 5,
       "tags": []
     },
     {
-      "id": "b6136d8f1fcd45c8",
+      "id": "a7e106742901b982",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/04/guest-post-youve-signed-an-oa-agreement-now-what-reflections-from-charleston-2026/",
+      "publishedAt": "2026-12-04T10:30:09.000Z",
+      "snippet": "Signing a transformative agreement is just the beginning. Ashley Mabbitt reports on a Charleston Conference discussion about the practical challenges libraries face once the contract is signed. The post Guest Post — You’ve Signed an OA Agreement, Now What? Reflections from Charleston 2026 appeared first on The Scholarly Kitchen .",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "0f44ea49369da8e8",
       "domain": "vibe_coding",
-      "source": "hackernews",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "publishedAt": "2026-12-04T05:16:56.000Z",
-      "snippet": "",
+      "source": "lobsters",
+      "title": "Odin Just Broke Its ABI (On Purpose)",
+      "url": "https://youtu.be/OC0j7A2hn3A",
+      "publishedAt": "2026-12-04T09:24:24.000Z",
+      "snippet": "Comments",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "e4cf7bdc2b802f71",
+      "domain": "publishing",
+      "source": "doaj_added",
+      "title": "Journal of Psychiatry & Neuroscience (1180-4882, 1488-2434)",
+      "url": "https://doaj.org/toc/1488-2434?rss=",
+      "publishedAt": "2026-12-04T09:17:08.000Z",
+      "snippet": "Published by Canadian Science Publishing Added to DOAJ on 4 Dec 2026 LCC Subject Category: Medicine: Internal medicine: Neurosciences. Biological psychiatry. Neuropsychiatry: Neurology. Diseases of the nervous system: Psychiatry",
+      "score": 5,
+      "tags": []
+    },
+    {
+      "id": "732cd23e2944a332",
+      "domain": "vibe_coding",
+      "source": "lobsters",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
+      "publishedAt": "2026-12-04T09:15:28.000Z",
+      "snippet": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
       "score": 5,
       "tags": []
     },
@@ -1288,19 +1347,6 @@
       "snippet": "Comments",
       "score": 5,
       "tags": []
-    },
-    {
-      "id": "7e1471cce3de4d31",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "publishedAt": "2026-12-04T04:14:12.000Z",
-      "snippet": "",
-      "score": 5,
-      "tags": [
-        "openai"
-      ]
     },
     {
       "id": "f7f903a076864a4c",
@@ -1323,19 +1369,6 @@
       "snippet": "Published by Prince of Songklay University Added to DOAJ on 4 Dec 2026 LCC Subject Category: Social Sciences",
       "score": 5,
       "tags": []
-    },
-    {
-      "id": "e9feffab6e1cd008",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "publishedAt": "2026-12-04T00:23:05.000Z",
-      "snippet": "",
-      "score": 5,
-      "tags": [
-        "claude"
-      ]
     },
     {
       "id": "6a18d11961681168",
@@ -1459,34 +1492,12 @@
       "tags": []
     },
     {
-      "id": "8942f1de8e001e2e",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
-      "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
-      "publishedAt": "2026-12-03T18:47:42.000Z",
-      "snippet": "Comments",
-      "score": 5,
-      "tags": []
-    },
-    {
       "id": "6922056e4aca24d6",
       "domain": "vibe_coding",
       "source": "lobsters",
       "title": "Rex is now available to everyone",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "publishedAt": "2026-12-03T18:37:43.000Z",
-      "snippet": "Comments",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "2192c3332bcac6c9",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "Why x86 is unfathomably bloated",
-      "url": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
-      "publishedAt": "2026-12-03T17:15:25.000Z",
       "snippet": "Comments",
       "score": 5,
       "tags": []
@@ -1639,19 +1650,6 @@
       "tags": []
     },
     {
-      "id": "629ff86d5cafd40d",
-      "domain": "vibe_coding",
-      "source": "show_hn",
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-      "publishedAt": "2026-12-03T08:07:51.000Z",
-      "snippet": "",
-      "score": 5,
-      "tags": [
-        "show hn"
-      ]
-    },
-    {
       "id": "7da8bc8d6fd11a6d",
       "domain": "publishing",
       "source": "stm_assoc",
@@ -1672,19 +1670,6 @@
       "snippet": "Published by Elaris Publications Limited Added to DOAJ on 3 Dec 2026 LCC Subject Category: Science: Mathematics: Instruments and machines: Electronic computers. Computer science | Technology: Electrical engineering. Electronics. Nuclear engineering: Electronics: Computer engineering. Computer hardware",
       "score": 5,
       "tags": []
-    },
-    {
-      "id": "ac0f4374e68beaf7",
-      "domain": "vibe_coding",
-      "source": "show_hn",
-      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
-      "url": "https://github.com/adriantips/boltossource",
-      "publishedAt": "2026-12-03T06:51:12.000Z",
-      "snippet": "hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im bad at ui and react design lol), all of the rest is written by hand from me. Im hoping to get some support with it and i would love suggestions on what i should add next. the domain is boltos.dev, and github is at github.com/adriantips/boltossource. thank you.",
-      "score": 5,
-      "tags": [
-        "show hn"
-      ]
     },
     {
       "id": "d6e3af2188d0664b",
@@ -1808,17 +1793,6 @@
       "tags": []
     },
     {
-      "id": "f248a652eb6df127",
-      "domain": "vibe_coding",
-      "source": "lobsters",
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "publishedAt": "2026-12-02T16:29:47.000Z",
-      "snippet": "Comments",
-      "score": 5,
-      "tags": []
-    },
-    {
       "id": "cdaaec070894c20f",
       "domain": "publishing",
       "source": "doaj_added",
@@ -1837,17 +1811,6 @@
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "publishedAt": "2026-12-02T15:06:47.000Z",
       "snippet": "",
-      "score": 5,
-      "tags": []
-    },
-    {
-      "id": "35b64e07f91651de",
-      "domain": "publishing",
-      "source": "scholarly_kitchen",
-      "title": "Ask the Chefs: How Do You Stay Informed and Access Information Networks?",
-      "url": "https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/",
-      "publishedAt": "2026-12-02T10:30:13.000Z",
-      "snippet": "Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally? The post Ask the Chefs: How Do You Stay Informed and Access Information Networks? appeared first on The Scholarly Kitchen .",
       "score": 5,
       "tags": []
     },
@@ -2070,19 +2033,6 @@
       "tags": []
     },
     {
-      "id": "14c32c23011266ee",
-      "domain": "ai",
-      "source": "simonwillison",
-      "title": "datasette-charts 0.2a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-      "publishedAt": "2026-11-24T06:07:19.000Z",
-      "snippet": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible. Following a link to a chart opens it with the suggestions collapsed for that visit. On table pages the panel now sits below the \"4,235 rows where country = CHN\" line. The \"Data\" table under each chart has been replaced by Copy TSV and Copy CSV buttons. Removed the \"Chart this data\" item from the table, view and query action menus. More space between lines in chart tooltips. Tags: datasette , visualization , datasette-charts",
-      "score": 5,
-      "tags": [
-        "release"
-      ]
-    },
-    {
       "id": "875060338ff11b2f",
       "domain": "ai",
       "source": "deepmind_blog",
@@ -2120,39 +2070,52 @@
       ]
     },
     {
-      "id": "4eabeb70ad6e759a",
+      "id": "118c93b4e4b799a3",
       "domain": "github",
       "source": "github_trending",
-      "title": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
       "publishedAt": null,
-      "snippet": "TradingAgents: Towards Agentic Finance Research [TypeScript] 215 stars today",
+      "snippet": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) [Python] 388 stars today",
       "score": 5,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "611cc6c637164faa",
+      "id": "339f446deb320df4",
       "domain": "github",
       "source": "github_trending",
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
       "publishedAt": null,
-      "snippet": "Skills for Real Engineers. Straight from my .agents directory. [Shell] 694 stars today",
+      "snippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [TypeScript] 513 stars today",
       "score": 5,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "65ce77bf15fb4e0f",
+      "id": "52e8811037e69f72",
       "domain": "github",
       "source": "github_trending",
-      "title": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
       "publishedAt": null,
-      "snippet": "[Python] 297 stars today",
+      "snippet": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [C++] 787 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "6561e2d4e24c126e",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "publishedAt": null,
+      "snippet": "Bitcoin Core integration/staging tree [C++] 309 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2165,7 +2128,7 @@
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "publishedAt": null,
-      "snippet": "Cursor plugin specification and official plugins [TypeScript] 279 stars today",
+      "snippet": "Cursor plugin specification and official plugins [TypeScript] 276 stars today",
       "score": 5,
       "tags": [
         "stars"
@@ -2178,36 +2141,101 @@
       "title": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "publishedAt": null,
-      "snippet": "The Open Standard for Generative UI [TypeScript] 231 stars today",
+      "snippet": "The Open Standard for Generative UI [TypeScript] 969 stars today",
       "score": 5,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "490e8a54f3a11de8",
+      "id": "c45dfc0f474974b2",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "publishedAt": null,
+      "snippet": "Chrome DevTools for coding agents [TypeScript] 346 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "df22fb9c8ab5fbda",
+      "domain": "github",
+      "source": "github_trending",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "publishedAt": null,
+      "snippet": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. 687 stars today",
+      "score": 5,
+      "tags": [
+        "stars"
+      ]
+    },
+    {
+      "id": "a0a47b57afa56020",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "AI robot given a gun: OpenAI model fired in 21 of 30 test runs",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3JRekRkMnUzdDdPNkF2T3M5Vm9ScElmdW5XNWlWZ3FBQTlUODh4N2Y0MHFqTWhuNlNLY0dYV0dpeHplclk0aHRTVVp6M2ZyeWtGcDI3ZC1rZlZfZGNudGNsY2hZQmhlRGRFbFNKSUtYaTRIMUtjMHR3ZGgzMVczMUZNUVZYUUs3Zjcza1pfajFTdXFha295YUhPb3V5bGNBR0tMMHd0aXNWelhMamlDQmVaY0I3Q2tUMHRz?oc=5",
+      "publishedAt": "2026-12-05T11:02:20.000Z",
+      "snippet": "AI robot given a gun: OpenAI model fired in 21 of 30 test runs Around Prague",
+      "score": 4,
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "76098ce535016f71",
       "domain": "ai",
       "source": "google_news_ai_zh",
-      "title": "🔻草？ #DeepSeek发布AI系统性风险管理政策##热点聚焦# ​​​​",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JV0NQWHlWX1ZPdTIxZDdnU1ZZbDcxdEhpN0Vkd2dZQ096WmtZQmFnbWhheTJhVFQybTIwUklpOVI0TmFhcFZ0WlcwX2sxWE40c0l6TlE4TkRHeVhvQTNVTjdEcw?oc=5",
-      "publishedAt": "2026-12-05T01:50:00.000Z",
-      "snippet": "🔻草？ #DeepSeek发布AI系统性风险管理政策##热点聚焦# ​​​​ 新浪网",
+      "title": "DeepSeek 发布开源 AI 风险管控文件 - OSCHINA - 开源 × AI · 开发者生态社区",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IaXp3bzdWUzZJLTVERWFaVkphOHM1RVRYM2V0c3MyYzYwTmlLRF83WV9oci04VDUxZFhoNmpBdE1FS0loeE96YXJJWQ?oc=5",
+      "publishedAt": "2026-12-05T11:02:11.000Z",
+      "snippet": "DeepSeek 发布开源 AI 风险管控文件 - OSCHINA - 开源 × AI · 开发者生态社区 OSCHINA",
       "score": 4,
       "tags": [
         "deepseek"
       ]
     },
     {
-      "id": "19587b111da0adcb",
+      "id": "c600d5f001fa7f79",
       "domain": "ai",
       "source": "google_news_ai_zh",
-      "title": "SubQ Savant 对比 DeepSeek V4.1 Pro：仅一方已交付",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUUnY0ck5vLWh3dllvWHpJa3M2WmpqbDNzSTVNWkJ4WmgzaUZ4dGtpZjNSZGJMdGMwdTlkU1ByR1d6T3dGZzMzWTlRd3RqZFdtNC1uSG45LUZhOGRiUkZWQjUtSkYxcEhhcTM3Y2VaMGdyME83LTlscA?oc=5",
-      "publishedAt": "2026-12-04T23:56:49.000Z",
-      "snippet": "SubQ Savant 对比 DeepSeek V4.1 Pro：仅一方已交付 OrcaRouter",
+      "title": "浙江省司法厅联合千问办公发布“法问”智能体 让公共法律服务触手可及",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zTUtCVllNeEE4S2VOWVJ2TEpjLTBFUnFHVF9PTmNzQnZ4VXRUYzh1LXBoZWRiS0lEeGgxdEhfeHNOLWJmLXppOHFzcHVOU08xdmNhazBYR24?oc=5",
+      "publishedAt": "2026-12-05T09:55:00.000Z",
+      "snippet": "浙江省司法厅联合千问办公发布“法问”智能体 让公共法律服务触手可及 驱动之家",
       "score": 4,
       "tags": [
-        "deepseek"
+        "千问"
+      ]
+    },
+    {
+      "id": "371187730eb8b46a",
+      "domain": "ai",
+      "source": "google_news_ai_zh",
+      "title": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhcTRkY1dlS1F1Ul9jZy14d3BTM3hFd2ZVdkowT1R1VFptQzFaX0FHQ3FWRFFWbW9BY1pRZmQ4Y1hGanFoSEhhS2RkOTM?oc=5",
+      "publishedAt": "2026-12-05T07:17:17.000Z",
+      "snippet": "浙江省司法厅联合千问办公发布“法问”智能体，支持多种法律服务 凤凰网科技",
+      "score": 4,
+      "tags": [
+        "千问"
+      ]
+    },
+    {
+      "id": "11f14370887f7117",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Ai2 Molmo 3 Vision Model Beats Gemini 4 Argon on Depth in Own Tests; Code Not Yet Posted",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcm9ZNnBGU1RMRFpBZ1RscGJiOVRDOEdLS0RsRzROTDJTX2ZtQmc5VkZJYzQxekdqMnA5UWlZbGdJS2p5c0RtRU5iZVRvZUhGVEM2UW9zNGRibUFTU1dZZWI4TC1BeUU4eFhNcF9GOWtLblBHUFBBOEkwMGJTaVVqMW9XcVlmbjF5VWJKdVl6aDVhSzhaRTJEcmk4UHVmTER4RUtERWZUNGdNQm5raVhSYWtYeFNjREdEdkVfQVJDcDNGaVZveGdUMUx6bzdvSkVuT0E?oc=5",
+      "publishedAt": "2026-12-05T06:47:00.000Z",
+      "snippet": "Ai2 Molmo 3 Vision Model Beats Gemini 4 Argon on Depth in Own Tests; Code Not Yet Posted Tech Times",
+      "score": 4,
+      "tags": [
+        "gemini"
       ]
     },
     {
@@ -2224,112 +2252,24 @@
       ]
     },
     {
-      "id": "de233f68ec44d1ef",
+      "id": "284177c0015e0342",
       "domain": "ai",
-      "source": "google_news_ai",
-      "title": "DeepSeek opens Huawei inference code for its V4.1 Flash model",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVBMWkNtVzhSQk84ZU9oeWtDR1V4c0R5VTlxanF5ZlBNdFpGeTROdnFfVkhBQ1F4MEI4eDBKRDRmQmk1d3BnQUJuZEdabXlueWxPTUY5N0xwa2dTT1BoX3FtbVUzeXVnUGQ0dkEydzdJQkRGM1NVRVRsT0V1UkJZZHNlVzRHd3dhNmJqRmNCSUUwN2F1U2o4OXNBUDNVVHI0UHVRN2VocUFmWlU3MWdMZw?oc=5",
-      "publishedAt": "2026-12-04T12:42:19.000Z",
-      "snippet": "DeepSeek opens Huawei inference code for its V4.1 Flash model RuntimeWire",
-      "score": 4,
-      "tags": [
-        "deepseek"
-      ]
-    },
-    {
-      "id": "51e3f890127736f7",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "新模型利好撞上 OpenAI 利空，MiniMax盘中巨震30%，反弹叙事还在吗？",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRnF4cklvZklxdndfR3hLN002eHJYMkc2VWtiVEZ2cmo1VXppQ09ZNHpHWjBzeHJpMmpSejcyeVJDVDFSU3ZRZmk5YkMyQUNzTGp3STBpMlBES0IwMjZVOVhNN2tEN21nUTN2cjlVdXBHQlRyZGVtUEk3SjdVbXJMMVNvd3hra3J4dUlBTA?oc=5",
-      "publishedAt": "2026-12-04T11:39:10.000Z",
-      "snippet": "新模型利好撞上 OpenAI 利空，MiniMax盘中巨震30%，反弹叙事还在吗？ Sohu",
-      "score": 4,
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "id": "2915052430982117",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
-      "publishedAt": "2026-12-04T10:17:36.000Z",
-      "snippet": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor The Decoder",
-      "score": 4,
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "id": "f1d28f0c59e74253",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "DeepSeek Sets Limits on Open-Weight AI Releases",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
-      "publishedAt": "2026-12-04T09:15:00.000Z",
-      "snippet": "DeepSeek Sets Limits on Open-Weight AI Releases Technology Org",
-      "score": 4,
-      "tags": [
-        "deepseek"
-      ]
-    },
-    {
-      "id": "0d4db41946b415be",
-      "domain": "github",
       "source": "hackernews",
-      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "publishedAt": "2026-12-04T04:17:06.000Z",
-      "snippet": "",
+      "title": "Ask HN: What non-AI products are you working on?",
+      "url": "https://news.ycombinator.com/item?id=50760079",
+      "publishedAt": "2026-12-04T12:52:27.000Z",
+      "snippet": "Many products don't need AI feature at all.",
       "score": 4,
       "tags": []
     },
     {
-      "id": "9251b3b38eb2d76c",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "publishedAt": "2026-12-04T02:12:12.000Z",
-      "snippet": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-      "score": 4,
-      "tags": []
-    },
-    {
-      "id": "c647f85a71641aca",
-      "domain": "ai",
-      "source": "google_news_ai",
-      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
-      "publishedAt": "2026-12-04T01:51:48.000Z",
-      "snippet": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap VentureBeat",
-      "score": 4,
-      "tags": [
-        "gemini",
-        "qwen"
-      ]
-    },
-    {
-      "id": "5ef0573e1b30f06a",
-      "domain": "vibe_coding",
-      "source": "hackernews",
-      "title": "Am I a developer or just a good Googler? (2013)",
-      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-      "publishedAt": "2026-12-04T01:49:01.000Z",
-      "snippet": "",
-      "score": 4,
-      "tags": []
-    },
-    {
-      "id": "c03e51589550a8c1",
-      "domain": "ai",
-      "source": "hackernews",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "publishedAt": "2026-12-04T00:55:48.000Z",
-      "snippet": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains. Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.",
+      "id": "35b64e07f91651de",
+      "domain": "publishing",
+      "source": "scholarly_kitchen",
+      "title": "Ask the Chefs: How Do You Stay Informed and Access Information Networks?",
+      "url": "https://scholarlykitchen.sspnet.org/2026/12/02/ask-the-chefs-how-do-you-stay-informed-and-access-information-networks/",
+      "publishedAt": "2026-12-02T10:30:13.000Z",
+      "snippet": "Access to information networks is unevenly distributed, often requiring conference travel, seniority, or simply knowing the right people. So we asked the Chefs: What's your advice for someone trying to build their way into information circles? How do you stay informed, formally and informally? The post Ask the Chefs: How Do You Stay Informed and Access Information Networks? appeared first on The Scholarly Kitchen .",
       "score": 4,
       "tags": []
     },
@@ -2972,17 +2912,6 @@
       "tags": []
     },
     {
-      "id": "39653bc4e0f19b7e",
-      "domain": "publishing",
-      "source": "google_news_retraction",
-      "title": "MedPeer 出席 2026 国际科技期刊出版前沿论坛，打造期刊智能出版新方案",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83Zm1ZV1RhcGltMjdwcU1hTXJibkJndkE2a21teTBNeGtxQ1RmU0c2Zy12eHpmSmpNeFRwSWJuYk1vSGduaUVrSjF3MHFINVE?oc=5",
-      "publishedAt": "2026-11-27T03:44:52.000Z",
-      "snippet": "MedPeer 出席 2026 国际科技期刊出版前沿论坛，打造期刊智能出版新方案 凤凰网",
-      "score": 4,
-      "tags": []
-    },
-    {
       "id": "a7a5da90cc7db6cc",
       "domain": "ai",
       "source": "simonwillison",
@@ -3170,92 +3099,107 @@
       "tags": []
     },
     {
-      "id": "db76bbf6df27b69a",
-      "domain": "publishing",
-      "source": "google_news_retraction",
-      "title": "青海一高校教师论文被同事两次冒用，校方通报：李某某等4人学术不端，已处理",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjMHZwdUJjbV82RzVHVUZuUjZWR2ZPU0VpQXZFZ3licUMzOFRINkdLa0hRTEpFcUxZV19vNmxpMU92SFVJTHAzTTR0ZURvdGRlVTVXZzFR?oc=5",
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "snippet": "青海一高校教师论文被同事两次冒用，校方通报：李某某等4人学术不端，已处理 wap.xinmin.cn",
-      "score": 4,
-      "tags": []
-    },
-    {
-      "id": "151ae9a0021bcd1b",
+      "id": "0018c7230a351e8b",
       "domain": "github",
       "source": "github_trending",
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "title": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
       "publishedAt": null,
-      "snippet": "Autonomous Hacking Agent for Red Team [Python] 28 stars today",
+      "snippet": "A guide on how to use the Figma MCP server [Python] 7 stars today",
       "score": 4,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "339f446deb320df4",
+      "id": "6d06c2c9eb1c98c9",
       "domain": "github",
       "source": "github_trending",
-      "title": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
+      "title": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
       "publishedAt": null,
-      "snippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [TypeScript] 66 stars today",
+      "snippet": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. [TypeScript] 156 stars today",
       "score": 4,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "6561e2d4e24c126e",
+      "id": "8f1be69c2327365d",
       "domain": "github",
       "source": "github_trending",
-      "title": "bitcoin/bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
       "publishedAt": null,
-      "snippet": "Bitcoin Core integration/staging tree [C++] 49 stars today",
+      "snippet": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [Python] 175 stars today",
       "score": 4,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "92c169589954a0ea",
+      "id": "da8bc3914a8ce47f",
       "domain": "github",
       "source": "github_trending",
-      "title": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
       "publishedAt": null,
-      "snippet": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty [Kotlin] 135 stars today",
+      "snippet": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar [Python] 75 stars today",
       "score": 4,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "9cd3e541d212ddb1",
+      "id": "de71191f9f44a5d0",
       "domain": "github",
       "source": "github_trending",
-      "title": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
       "publishedAt": null,
-      "snippet": "🎓 Um caminho para a educação autodidata em Ciência da Computação! 59 stars today",
+      "snippet": "LLM inference in C/C++ [C++] 169 stars today",
       "score": 4,
       "tags": [
         "stars"
       ]
     },
     {
-      "id": "c45dfc0f474974b2",
-      "domain": "github",
-      "source": "github_trending",
-      "title": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "publishedAt": null,
-      "snippet": "Chrome DevTools for coding agents [TypeScript] 158 stars today",
-      "score": 4,
+      "id": "2915052430982117",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
+      "publishedAt": "2026-12-04T10:17:36.000Z",
+      "snippet": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor The Decoder",
+      "score": 3,
       "tags": [
-        "stars"
+        "qwen"
+      ]
+    },
+    {
+      "id": "f1d28f0c59e74253",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "DeepSeek Sets Limits on Open-Weight AI Releases",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
+      "publishedAt": "2026-12-04T09:15:00.000Z",
+      "snippet": "DeepSeek Sets Limits on Open-Weight AI Releases Technology Org",
+      "score": 3,
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "cb47484f9d3bff00",
+      "domain": "ai",
+      "source": "google_news_ai",
+      "title": "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDU5TG44MEZSb1JWQUoxby04SndDRmJ2WVVpZVlQMFlkTHZWTjJIVnNBUmFxUHBoYVpkd3cwRlhGRDdHM0hZcG1SX2xlSXVQZHF4ajQxWG5abWdNU2JHOGZVR01ZT2lSQTJZaXo4bkMwUG1vd0FpVl91dTMyYURTeFlSRFc2R0FTSEJmUkVFMHJsLUpRRVhJMVcyUDFwZnhsaHpHcEExMVlzUWowVVRZ?oc=5",
+      "publishedAt": "2026-12-04T07:55:00.000Z",
+      "snippet": "DeepSeek Sets Risk-Based Conditions For Future Open-Weight Model Releases The Information",
+      "score": 3,
+      "tags": [
+        "deepseek"
       ]
     },
     {
@@ -3269,19 +3213,6 @@
       "score": 3,
       "tags": [
         "gemini"
-      ]
-    },
-    {
-      "id": "3abcc29639d79f8f",
-      "domain": "ai",
-      "source": "google_news_ai_zh",
-      "title": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源AI 风险管控文件； ChatGPT 周活用户超12 亿｜极客早知道",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wR2s4bDZDMWxjaEpLMkFfN2FwVDMzaHhZV0kyMkc3ZWJ1dmMxejR5V0FTNTZhaGRCTzJBWER5NFNEbnNqMnpuVUd5X0I?oc=5",
-      "publishedAt": "2026-12-04T00:49:20.000Z",
-      "snippet": "MiniMax M4 旗舰模型发布；DeepSeek 发布开源AI 风险管控文件； ChatGPT 周活用户超12 亿｜极客早知道 极客公园",
-      "score": 3,
-      "tags": [
-        "deepseek"
       ]
     },
     {
